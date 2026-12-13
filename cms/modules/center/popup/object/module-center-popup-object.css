@@ -1,0 +1,540 @@
+.moduleCenterPopupObject {
+    height: 97%;
+    overflow: auto;
+}
+
+.moduleCenterPopupObject::-webkit-scrollbar {
+    width: 4px;
+}
+
+.moduleCenterPopupObject::-webkit-scrollbar-track {
+    background: #c3c3c3;
+}
+
+.moduleCenterPopupObject::-webkit-scrollbar-thumb {
+    background: #8c8c8c;
+    border-radius: 4px;
+}
+
+.moduleCenterPopupObjectLeft {
+    width: 215px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: fixed;
+    gap: 10px;
+}
+
+.moduleCenterPopupObjectBubble {
+    margin-top: 8px;
+    overflow: hidden;
+    width: 200px;
+    border-radius: 12px;
+    background: var(--grey);
+}
+
+.moduleCenterPopupObjectBubbleTitleBox {
+    height: 45px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+}
+
+.moduleCenterPopupObjectBubbleTypeRounder {
+    margin-left: 10px;
+    height: 25px;
+    width: 25px;
+    border-radius: 50%;
+    background: var(--grey-dark);
+    padding: 3px;
+}
+
+.moduleCenterPopupObjectBubbleText {
+    width: 140px;
+    margin-left: 6px;
+    font-size: 120%;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+}
+
+.moduleCenterPopupObjectBubbleImageBox {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 8px;
+    image-rendering: pixelated;
+}
+
+.moduleCenterPopupObjectBubbleImageBoxBadge {
+    height: 84px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+    image-rendering: pixelated;
+    transform: scale(2);
+}
+
+.moduleCenterPopupObjectMonopolyRounder {
+    position: relative;
+    top: 21px;
+    left: 99px;
+    width: 20px;
+    height: 20px;
+    background-color: #178FFF;
+    border-radius: 25px;
+    color: var(--white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+}
+
+.moduleCenterPopupObjectBubbleMonopoly {
+    height: 39px;
+    width: 200px;
+    border-radius: 8px;
+    background: #75BDFF;
+    display: flex;
+    align-items: center;
+}
+
+.moduleCenterPopupObjectBubbleMonopolyAvatar {
+    display: flex;
+    width: 55px;
+    margin-left: -10px;
+    margin-top: 33px;
+    align-items: center;
+    z-index: 1;
+    image-rendering: pixelated;
+}
+
+.moduleCenterPopupObjectBubbleMonopolyText {
+    height: 20px;
+    width: 140px;
+    font-size: 16px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    color: var(--white-forced);
+}
+
+.moduleCenterPopupObjectInformationRounder {
+    position: relative;
+    top: 34px;
+    left: 99px;
+    width: 20px;
+    height: 20px;
+    background-color: #000000;
+    border-radius: 25px;
+    color: var(--white-forced);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+}
+
+.moduleCenterPopupObjectBubbleInformation {
+    height: 65px;
+    width: 200px;
+    border-radius: 8px;
+    background: var(--grey);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 12px;
+}
+
+.moduleCenterPopupObjectBubbleInformationText {
+    width: 90%;
+}
+
+.moduleCenterPopupObjectRight {
+    margin-left: 215px;
+    width: calc(100% - 215px);
+    display: flex;
+    justify-content: center;
+}
+
+.moduleCenterPopupObjectRightContainer {
+    width: 96%;
+}
+
+.moduleCenterPopupObjectAuctionBubble {
+    margin-top: 8px;
+    height: 168px;
+    width: 100%;
+    border-radius: 12px;
+    background: var(--grey-light);
+    display: flex;
+    justify-content: center;
+}
+
+.moduleCenterPopupObjectAuctionBubbleContainer {
+    width: 95%;
+    display: flex;
+    flex-direction: column;
+}
+
+.moduleCenterPopupObjectAuctionBubbleBoxTitle {
+    height: 45px;
+    display: flex;
+    align-items: center;
+}
+
+.moduleCenterPopupObjectAuctionBubbleBoxTitleIcon {
+    height: 24px;
+    width: 24px;
+    background: url(../../../../assets/img/center/navigation/icon_auction.png) no-repeat;
+    background-size: contain;
+    image-rendering: pixelated;
+}
+
+.moduleCenterPopupObjectAuctionBubbleBoxTitleText {
+    margin-left: 5px;
+    font-size: 19px;
+    color: var(--black);
+}
+
+.moduleCenterPopupObjectAuctionBubbleBoxPrice {
+    height: 50px;
+    width: 100%;
+    gap: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.moduleCenterPopupObjectAuctionButtonDiamonds {
+    width: 50%;
+    height: 43px;
+    border-radius: 8px;
+    background-color: #75BDFF;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.moduleCenterPopupObjectAuctionButtonDiamondsIcon {
+    margin-left: 10px;
+    margin-right: 8px;
+    height: 24px;
+    width: 24px;
+    background: url(../../../../assets/img/center/diamonds24.png) no-repeat;
+    background-size: contain;
+    image-rendering: pixelated;
+}
+
+.moduleCenterPopupObjectAuctionButtonDiamondsText {
+    color: var(--white-forced);
+    font-size: 110%;
+}
+
+.moduleCenterPopupObjectAuctionButtonTime {
+    width: 50%;
+    height: 43px;
+    border-radius: 8px;
+    background: #F9CF00;
+    color: var(--white-forced);
+    font-size: 17px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.moduleCenterPopupObjectAuctionButtonTimeIcon {
+    margin-left: 10px;
+    margin-right: 8px;
+    height: 24px;
+    width: 24px;
+    background: url(../../../../assets/img/center/time.png);
+    image-rendering: pixelated;
+}
+
+.moduleCenterPopupObjectAuctionButtonTimeText {
+    color: var(--black-forced);
+    font-size: 110%;
+}
+
+.moduleCenterPopupObjectAuctionBubbleBoxBuy {
+    height: 73px;
+    display: flex;
+    align-items: center;
+}
+
+.moduleCenterPopupObjectAuctionBigButton {
+    margin-top: 8px;
+    height: 111px;
+    background: #A1E477;
+    min-width: 105px;
+    border-width: 0 0 4px 0;
+    border-style: solid;
+    border-color: rgba(0, 0, 0, 0.2);
+    border-radius: 13px 13px 13px 13px;
+    display: flex;
+    flex-direction: column;
+}
+
+.moduleCenterPopupObjectAuctionBigButton:hover {
+    cursor: pointer;
+    opacity: 0.7;
+}
+
+.moduleCenterPopupObjectAuctionBigButtonHeigh {
+    height: 40px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.moduleCenterPopupObjectAuctionBigButtonIcon {
+    margin-left: 14px;
+    margin-right: 12px;
+    height: 24px;
+    width: 24px;
+    background: url(../../../../assets/img/center/navigation/icon_market.png) no-repeat;
+    background-size: contain;
+    image-rendering: pixelated;
+}
+
+.moduleCenterPopupObjectAuctionBigButtonTitle {
+    font-size: 110%;
+    color: var(--white-forced);
+    text-shadow: rgb(103 146 76) 1px 0, rgb(103 146 76) -1px 0, rgb(103 146 76) 0 2px, rgb(103 146 76) -1px 0, rgb(103 146 76) 1px 1px, rgb(103 146 76) 0 -1px, rgb(103 146 76) 1px 2px, rgb(103 146 76) -1px -1px, rgb(103 146 76) 1px -1px, rgb(103 146 76) -1px 2px, rgb(103 146 76) -1px 1px;
+}
+
+.moduleCenterPopupObjectAuctionBigButtonDown {
+    height: calc(100% - 40px);
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.moduleCenterPopupObjectAuctionBigButtonPrice {
+    font-size: 140%;
+    color: var(--white-forced);
+    text-shadow: rgb(103 146 76) 1px 0, rgb(103 146 76) -1px 0, rgb(103 146 76) 0 2px, rgb(103 146 76) -1px 0, rgb(103 146 76) 1px 1px, rgb(103 146 76) 0 -1px, rgb(103 146 76) 1px 2px, rgb(103 146 76) -1px -1px, rgb(103 146 76) 1px -1px, rgb(103 146 76) -1px 2px, rgb(103 146 76) -1px 1px;
+    margin-right: 8px;
+}
+
+.moduleCenterPopupObjectBannerValue {
+    margin-top: 8px;
+    height: 39px;
+    background-color: #F9CF00;
+    border-radius: 8px;
+    display: flex;
+}
+
+.moduleCenterPopupObjectBannerValueLeftBox {
+    width: 50%;
+    display: flex;
+    align-items: center;
+}
+
+.moduleCenterPopupObjectBannerValueLeft {
+    width: 75%;
+    margin-left: 10px;
+    font-size: 130%;
+    color: var(--white-forced);
+    text-shadow: 1px 0 #6f4b07, -1px 0 #6f4b07, 0 2px #6f4b07, -1px 0 #6f4b07, 1px 1px #6f4b07, 0 -1px #6f4b07, 1px 2px #6f4b07, -1px -1px #6f4b07, 1px -1px #6f4b07, -1px 2px #6f4b07, -1px 1px #6f4b07;
+    display: flex;
+    align-items: center;
+}
+
+.moduleCenterPopupObjectBannerValueRightBox {
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.moduleCenterPopupObjectBannerDiamondIcon {
+    width: 30px;
+    height: 24px;
+    background: url(../../../../assets/img/center/diamonds_18.png) no-repeat;
+    background-size: contain;
+    image-rendering: pixelated;
+}
+
+.moduleCenterPopupObjectBannerValueTextLeft {
+    margin-left: 2px;
+    font-size: 130%;
+    color: var(--white-forced);
+    text-shadow: 1px 0 #6f4b07, -1px 0 #6f4b07, 0 2px #6f4b07, -1px 0 #6f4b07, 1px 1px #6f4b07, 0 -1px #6f4b07, 1px 2px #6f4b07, -1px -1px #6f4b07, 1px -1px #6f4b07, -1px 2px #6f4b07, -1px 1px #6f4b07;
+    display: flex;
+    align-items: center;
+}
+
+.moduleCenterPopupObjectBannerValueRight {
+    width: 68px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    margin-right: 15px;
+}
+
+.moduleCenterPopupObjectOwnerBody {
+    gap: 8px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.moduleCenterPopupObjectOwnerContainer {
+    height: 45px;
+    width: calc(33% - 4px);
+    cursor: pointer;
+
+}
+
+.moduleCenterPopupObjectOwnerBubble {
+    height: 34px;
+    width: 100%;
+    background-color: var(--grey);
+    border-radius: 8px;
+    display: flex;
+}
+
+.moduleCenterPopupObjectOwnerAvatar {
+    display: flex;
+    margin-left: -8px;
+    margin-top: 34px;
+    align-items: center;
+    image-rendering: pixelated;
+}
+
+.moduleCenterPopupObjectBubbleOwner {
+    width: 80px;
+    overflow: hidden;
+    margin-top: 2px;
+    margin-left: -8px;
+}
+
+.moduleCenterPopupObjectBubbleNumber {
+    position: relative;
+    top: -12px;
+    left: 47px;
+    width: 38px;
+    height: 20px;
+    background-color: rgb(0, 177, 255);
+    border-radius: 25px;
+    color: var(--white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+}
+
+.moduleCenterPopupObjectTitleBox {
+    height: 45px;
+    display: flex;
+    align-items: center;
+}
+
+.moduleCenterPopupObjectTitle {
+    font-size: 19px;
+}
+
+.moduleCenterPopupObjectFamilyContainer {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.moduleCenterPopupObjectFamilyBubble {
+    height: 58px;
+    position: relative;
+    width: 58px;
+    background: var(--grey);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.moduleCenterPopupObjectFamilyIcon {
+    position: absolute;
+    margin-top: -50px;
+    margin-left: -50px;
+}
+
+.moduleCenterPopupObjectEconomyContainer {
+    height: 40px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.moduleCenterPopupObjectEconomyBox {
+    width: 48%;
+    height: 34px;
+    border-radius: 12px;
+    background: var(--grey);
+    display: flex;
+    align-items: center;
+}
+
+.moduleCenterPopupObjectEconomyBoxtext {
+    margin-left: 7px;
+    font-size: 95%;
+}
+
+.moduleCenterPopupObjectInput {
+    width: 100%;
+    border: 1px solid #eaeaea;
+    border-radius: 10px;
+    margin-right: 10px;
+    padding: 10px;
+    font-size: 18px;
+}
+
+.moduleCenterPopupObjectInputs {
+    display: flex;
+}
+
+.moduleCenterPopupObjectButton {
+    height: 44px;
+    width: 174px;
+    background: #A1E477;
+    min-width: 105px;
+    border-width: 0 0 4px 0;
+    border-style: solid;
+    border-color: rgba(0, 0, 0, 0.2);
+    border-radius: 13px 13px 13px 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.moduleCenterPopupObjectButton:hover {
+    opacity: 0.7;
+    cursor: pointer;
+}
+
+.moduleCenterPopupObjectButtonText {
+    font-size: 125%;
+    color: var(--white-forced);
+    text-shadow: rgb(103 146 76) 1px 0, rgb(103 146 76) -1px 0, rgb(103 146 76) 0 2px, rgb(103 146 76) -1px 0, rgb(103 146 76) 1px 1px, rgb(103 146 76) 0 -1px, rgb(103 146 76) 1px 2px, rgb(103 146 76) -1px -1px, rgb(103 146 76) 1px -1px, rgb(103 146 76) -1px 2px, rgb(103 146 76) -1px 1px;
+}
+
+.moduleCenterPopupObjectVisitRoom {
+    margin-top: 8px;
+    height: 50px;
+    width: 100%;
+    border-radius: 8px;
+    background: #f174a4;
+    color: white;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.moduleCenterPopupObjectVisitRoom:hover {
+    opacity: 0.7;
+    cursor: pointer;
+}

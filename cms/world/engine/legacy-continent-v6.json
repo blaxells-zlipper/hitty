@@ -1,0 +1,851 @@
+{
+    "version": 6,
+    "size": 1280,
+    "chunkSize": 32,
+    "viewRadius": 1,
+    "seed": "hitty-continent-v1",
+    "terrain": {
+        "grass": "country_grass",
+        "stone": "xmas11_stonefloor",
+        "garden": "fantasy_c22_cobblestonefloor",
+        "dirt": "kasja_sghibli_l_dirt",
+        "sand": "tiki_sand",
+        "snow": "xmas_c15_snow",
+        "soil": "country_soil",
+        "arid": "wildwest_floor2"
+    },
+    "biomes": {
+        "forest": {
+            "label": "Bosque Verde",
+            "ground": "grass",
+            "trail": "soil",
+            "treeChance": 86,
+            "treeGrid": 3,
+            "maxDecor": 94,
+            "secondaryChance": 54,
+            "feature": "woodland",
+            "buildingChance": 30,
+            "trees": [
+                "env_tree1",
+                "env_tree3",
+                "env_tree4",
+                "easter_c17_tree",
+                "easter_c22_tree",
+                "tree_1",
+                "tree_2"
+            ],
+            "plants": [
+                "easter_c17_raspbush",
+                "easter_c17_blkberrybush",
+                "bush_1",
+                "bush_2",
+                "habbox_dream_c24_moss"
+            ],
+            "details": [
+                "eco_mush1",
+                "eco_mush2",
+                "country_log",
+                "dino_c15_log",
+                "mushroom_c21_crackableB",
+                "autumn15_stump",
+                "nature18_spar_tronc"
+            ],
+            "rocks": [
+                "anc_mossyrock",
+                "rela_rock",
+                "rela_stone",
+                "dino_c15_rocksmall",
+                "jp_c22_rock"
+            ],
+            "animals": [
+                "autumn15_squirrel",
+                "hygge_r18_fox",
+                "uni_owl"
+            ],
+            "buildings": [
+                "easter_c24_cottage"
+            ],
+            "roadside": [
+                "picnic_chair"
+            ],
+            "landmarks": [
+                "easter_c20_foresttree",
+                "dino_c15_tree2"
+            ],
+            "water": [
+                "garden_pond",
+                "autumn_r20_pond"
+            ],
+            "waterside": [
+                "saposs_h17_sapos"
+            ],
+            "camp": [
+                "tent_beige",
+                "fall_c23_campfire",
+                "easter_c20_campingessentials",
+                "picnic_chair"
+            ],
+            "settlement": [
+                "country_well",
+                "wildwest_crate"
+            ],
+            "wildlife": [
+                17,
+                4
+            ]
+        },
+        "woodland": {
+            "label": "Bosque Antiguo",
+            "ground": "grass",
+            "trail": "soil",
+            "treeChance": 94,
+            "treeGrid": 3,
+            "maxDecor": 100,
+            "secondaryChance": 62,
+            "feature": "woodland",
+            "buildingChance": 18,
+            "trees": [
+                "tree_1",
+                "tree_2",
+                "env_tree1",
+                "env_tree3",
+                "easter_c17_tree",
+                "easter_c22_tree"
+            ],
+            "plants": [
+                "bush_1",
+                "bush_2",
+                "habbox_dream_c24_moss"
+            ],
+            "details": [
+                "eco_mush1",
+                "eco_mush2",
+                "country_log",
+                "dino_c15_log",
+                "mushroom_c21_crackableB",
+                "autumn15_stump",
+                "nature18_spar_tronc"
+            ],
+            "rocks": [
+                "anc_mossyrock",
+                "rela_rock",
+                "rela_stone",
+                "dino_c15_rocksmall",
+                "jp_c22_rock"
+            ],
+            "animals": [
+                "autumn15_squirrel",
+                "hygge_r18_fox",
+                "uni_owl"
+            ],
+            "buildings": [
+                "easter_c24_cottage"
+            ],
+            "roadside": [
+                "picnic_chair"
+            ],
+            "landmarks": [
+                "anc_talltree",
+                "easter_c20_foresttree",
+                "dino_c15_tree2"
+            ],
+            "water": [
+                "autumn_r20_pond",
+                "garden_pond"
+            ],
+            "waterside": [
+                "saposs_h17_sapos"
+            ],
+            "camp": [
+                "tent_beige",
+                "fall_c23_campfire",
+                "easter_c20_campingessentials",
+                "picnic_chair"
+            ],
+            "settlement": [
+                "wildwest_crate"
+            ],
+            "wildlife": [
+                4,
+                17
+            ]
+        },
+        "meadow": {
+            "label": "Praderas del Sur",
+            "ground": "grass",
+            "trail": "dirt",
+            "treeChance": 28,
+            "treeGrid": 4,
+            "maxDecor": 60,
+            "secondaryChance": 65,
+            "feature": "meadow",
+            "buildingChance": 48,
+            "trees": [
+                "easter_c17_tree",
+                "easter_c22_tree",
+                "eco_tree1",
+                "eco_tree2",
+                "easter_c17_peartree",
+                "easter_c17_appletree"
+            ],
+            "plants": [
+                "easter_c17_raspbush",
+                "easter_c17_blkberrybush",
+                "easter_c17_floweringbush",
+                "garden_lupin1",
+                "garden_lupin2",
+                "garden_lupin3"
+            ],
+            "details": [
+                "country_log",
+                "autumn15_stump"
+            ],
+            "rocks": [
+                "rela_rock",
+                "rela_stone"
+            ],
+            "animals": [
+                "easter_c22_agrias1"
+            ],
+            "buildings": [
+                "easter_c24_cottage",
+                "easter_c24_cottage2"
+            ],
+            "roadside": [
+                "picnic_chair"
+            ],
+            "landmarks": [
+                "country_well"
+            ],
+            "water": [
+                "garden_pond"
+            ],
+            "waterside": [
+                "saposs_h17_sapos"
+            ],
+            "camp": [
+                "tent_beige",
+                "fall_c23_campfire",
+                "easter_c20_campingessentials",
+                "picnic_chair"
+            ],
+            "settlement": [
+                "country_well",
+                "country_scarecrow",
+                "wildwest_crate",
+                "easter_c18_hutch"
+            ],
+            "wildlife": [
+                10,
+                17
+            ]
+        },
+        "park": {
+            "label": "Jardines de la plaza",
+            "ground": "grass",
+            "trail": "stone",
+            "treeChance": 43,
+            "treeGrid": 4,
+            "maxDecor": 65,
+            "secondaryChance": 72,
+            "feature": "garden",
+            "buildingChance": 60,
+            "trees": [
+                "eco_tree1",
+                "eco_tree2",
+                "easter_c17_peartree",
+                "easter_c17_appletree",
+                "easter_c22_tree"
+            ],
+            "plants": [
+                "easter_c17_floweringbush",
+                "easter_c17_strawbsbush",
+                "garden_flowerbed",
+                "garden_lupin1",
+                "garden_lupin2",
+                "garden_lupin3",
+                "garden_lupin4",
+                "garden_lupin5",
+                "garden_mursu",
+                "garden_mursu2",
+                "garden_mursu3",
+                "garden_mursu4"
+            ],
+            "details": [
+                "garden_birdbath",
+                "garden_basket",
+                "picnic_basket"
+            ],
+            "rocks": [
+                "rela_rock"
+            ],
+            "animals": [
+                "easter_c22_agrias1"
+            ],
+            "buildings": [
+                "easter_c24_cottage2"
+            ],
+            "roadside": [
+                "picnic_chair",
+                "archi_23_concrete_bench_01"
+            ],
+            "landmarks": [
+                "rare_fountain"
+            ],
+            "water": [
+                "garden_pond"
+            ],
+            "waterside": [
+                "easter_c22_agrias1"
+            ],
+            "camp": [
+                "picnic_chair",
+                "picnic_basket"
+            ],
+            "settlement": [
+                "country_well",
+                "garden_birdbath",
+                "garden_flowerbed"
+            ],
+            "wildlife": [
+                1,
+                21
+            ]
+        },
+        "ruins": {
+            "label": "Ruinas del Este",
+            "ground": "dirt",
+            "trail": "garden",
+            "treeChance": 13,
+            "treeGrid": 5,
+            "maxDecor": 70,
+            "secondaryChance": 44,
+            "feature": "ruins",
+            "buildingChance": 30,
+            "trees": [
+                "env_tree2",
+                "tree_2"
+            ],
+            "plants": [
+                "bush_2",
+                "habbox_dream_c24_moss"
+            ],
+            "details": [
+                "anc_ele_rock",
+                "anc_bones",
+                "hp_ruin",
+                "anc_pyramid_block"
+            ],
+            "rocks": [
+                "kasja_g_rock1",
+                "kasja_g_rock3",
+                "kasja_g_rock5",
+                "kasja_g_rock6",
+                "anc_mossyrock"
+            ],
+            "animals": [
+                "uni_owl"
+            ],
+            "buildings": [
+                "tent_beige"
+            ],
+            "roadside": [
+                "picnic_chair"
+            ],
+            "landmarks": [
+                "anc_trophy_sstone",
+                "hp_ruin"
+            ],
+            "water": [],
+            "waterside": [],
+            "camp": [
+                "tent_beige",
+                "fall_c23_campfire",
+                "easter_c20_campingessentials",
+                "picnic_chair"
+            ],
+            "settlement": [
+                "wildwest_crate",
+                "easter_c20_campingessentials"
+            ],
+            "wildlife": [
+                21
+            ]
+        },
+        "desert": {
+            "label": "Desierto Dorado",
+            "ground": "sand",
+            "trail": "arid",
+            "treeChance": 6,
+            "treeGrid": 5,
+            "maxDecor": 46,
+            "secondaryChance": 38,
+            "feature": "oasis",
+            "buildingChance": 36,
+            "trees": [
+                "wildwest_tree"
+            ],
+            "plants": [
+                "wildwest_cactus1",
+                "wildwest_cactus2",
+                "easter_c22_barrelcactus"
+            ],
+            "details": [
+                "wildwest_weed",
+                "wildwest_longhorn",
+                "anc_bones"
+            ],
+            "rocks": [
+                "kasja_g_rock2",
+                "kasja_g_rock3",
+                "rela_stone"
+            ],
+            "animals": [
+                "wildwest_snake_orange"
+            ],
+            "buildings": [
+                "tent_beige",
+                "india_r20_exotictent"
+            ],
+            "roadside": [
+                "wildwest_pump"
+            ],
+            "landmarks": [],
+            "water": [
+                "garden_pond"
+            ],
+            "waterside": [
+                "easter_c22_fanpalm",
+                "easter_c22_roundpalm"
+            ],
+            "camp": [
+                "tent_beige",
+                "easter_c20_campingessentials",
+                "wildwest_crate"
+            ],
+            "settlement": [
+                "wildwest_pump",
+                "wildwest_crate"
+            ],
+            "wildlife": [
+                9
+            ]
+        },
+        "snow": {
+            "label": "Cumbres Nevadas",
+            "ground": "snow",
+            "trail": "stone",
+            "treeChance": 54,
+            "treeGrid": 4,
+            "maxDecor": 65,
+            "secondaryChance": 40,
+            "feature": "mountain",
+            "buildingChance": 24,
+            "trees": [
+                "xmas2011_tree1",
+                "xmas2011_tree3",
+                "xmas2011_tree4",
+                "winter_r24_snowtree"
+            ],
+            "plants": [],
+            "details": [
+                "xmas2011_snowlog"
+            ],
+            "rocks": [
+                "xmas2011_rock1",
+                "xmas2011_rock2"
+            ],
+            "animals": [
+                "xmas_r20_owl"
+            ],
+            "buildings": [
+                "tent_beige"
+            ],
+            "roadside": [],
+            "landmarks": [],
+            "water": [],
+            "waterside": [],
+            "camp": [
+                "tent_beige",
+                "fall_c23_campfire",
+                "easter_c20_campingessentials"
+            ],
+            "settlement": [
+                "easter_c20_campingessentials"
+            ],
+            "wildlife": [
+                4
+            ]
+        }
+    },
+    "plaza": {
+        "center": 640,
+        "radius": 28,
+        "roadHalfWidth": 4,
+        "benches": "archi_23_concrete_bench_01",
+        "lamps": "modrn_lamp",
+        "centerY": 400
+    },
+    "placement": {
+        "decorationSpacing": 3,
+        "reservedPlotSize": 5,
+        "chunkBorderMargin": 1,
+        "terrainHeightMaximum": 0.01,
+        "terrainMustBeWalkable": true,
+        "settlementSpacing": 2,
+        "maximumDecorPerChunk": 100,
+        "trailWidth": 2,
+        "trailClearance": 1,
+        "maximumLandmarksPerChunk": 1
+    },
+    "paths": [
+        {
+            "name": "Circuito de los bosques",
+            "points": [
+                [
+                    640,
+                    280
+                ],
+                [
+                    576,
+                    280
+                ],
+                [
+                    576,
+                    230
+                ],
+                [
+                    472,
+                    230
+                ],
+                [
+                    472,
+                    200
+                ],
+                [
+                    352,
+                    200
+                ],
+                [
+                    352,
+                    240
+                ],
+                [
+                    192,
+                    240
+                ],
+                [
+                    192,
+                    400
+                ]
+            ]
+        },
+        {
+            "name": "Refugios del norte",
+            "points": [
+                [
+                    640,
+                    80
+                ],
+                [
+                    472,
+                    80
+                ],
+                [
+                    472,
+                    50
+                ],
+                [
+                    312,
+                    50
+                ],
+                [
+                    312,
+                    110
+                ],
+                [
+                    128,
+                    110
+                ],
+                [
+                    128,
+                    400
+                ]
+            ]
+        },
+        {
+            "name": "Ruta oriental de montaña",
+            "points": [
+                [
+                    640,
+                    80
+                ],
+                [
+                    824,
+                    80
+                ],
+                [
+                    824,
+                    114
+                ],
+                [
+                    952,
+                    114
+                ],
+                [
+                    952,
+                    230
+                ],
+                [
+                    896,
+                    230
+                ],
+                [
+                    896,
+                    400
+                ]
+            ]
+        },
+        {
+            "name": "Bosque occidental y caseríos",
+            "points": [
+                [
+                    128,
+                    400
+                ],
+                [
+                    128,
+                    500
+                ],
+                [
+                    184,
+                    500
+                ],
+                [
+                    184,
+                    600
+                ],
+                [
+                    336,
+                    600
+                ],
+                [
+                    336,
+                    674
+                ],
+                [
+                    640,
+                    674
+                ]
+            ]
+        },
+        {
+            "name": "Praderas y caravanas",
+            "points": [
+                [
+                    640,
+                    560
+                ],
+                [
+                    784,
+                    560
+                ],
+                [
+                    784,
+                    624
+                ],
+                [
+                    896,
+                    624
+                ],
+                [
+                    896,
+                    520
+                ],
+                [
+                    1112,
+                    520
+                ],
+                [
+                    1152,
+                    520
+                ],
+                [
+                    1152,
+                    400
+                ]
+            ]
+        },
+        {
+            "name": "Caravanas del desierto",
+            "points": [
+                [
+                    1152,
+                    400
+                ],
+                [
+                    1152,
+                    280
+                ],
+                [
+                    1104,
+                    280
+                ],
+                [
+                    1104,
+                    200
+                ],
+                [
+                    1224,
+                    200
+                ],
+                [
+                    1224,
+                    114
+                ],
+                [
+                    952,
+                    114
+                ]
+            ]
+        },
+        {
+            "name": "Ruta de las ruinas",
+            "points": [
+                [
+                    640,
+                    280
+                ],
+                [
+                    792,
+                    280
+                ],
+                [
+                    792,
+                    314
+                ],
+                [
+                    928,
+                    314
+                ],
+                [
+                    928,
+                    400
+                ]
+            ]
+        },
+        {
+            "name": "Ruta del sur",
+            "points": [
+                [
+                    336,
+                    674
+                ],
+                [
+                    336,
+                    744
+                ],
+                [
+                    520,
+                    744
+                ],
+                [
+                    640,
+                    744
+                ],
+                [
+                    824,
+                    744
+                ],
+                [
+                    824,
+                    700
+                ],
+                [
+                    1016,
+                    700
+                ],
+                [
+                    1120,
+                    700
+                ],
+                [
+                    1120,
+                    520
+                ]
+            ]
+        },
+        {
+            "name": "Acceso al Bosque Verde",
+            "points": [
+                [
+                    640,
+                    280
+                ],
+                [
+                    632,
+                    280
+                ]
+            ]
+        },
+        {
+            "name": "Estación de las ruinas",
+            "points": [
+                [
+                    896,
+                    400
+                ],
+                [
+                    896,
+                    396
+                ]
+            ]
+        }
+    ],
+    "width": 1280,
+    "height": 800,
+    "portals": [
+        {
+            "code": "plaza",
+            "name": "Plaza Central",
+            "x": 644,
+            "y": 404
+        },
+        {
+            "code": "forest",
+            "name": "Bosque Verde",
+            "x": 632,
+            "y": 280
+        },
+        {
+            "code": "snow",
+            "name": "Cumbres Nevadas",
+            "x": 640,
+            "y": 80
+        },
+        {
+            "code": "woodland",
+            "name": "Bosque Antiguo",
+            "x": 128,
+            "y": 400
+        },
+        {
+            "code": "ruins",
+            "name": "Ruinas del Este",
+            "x": 896,
+            "y": 396
+        },
+        {
+            "code": "desert",
+            "name": "Desierto Dorado",
+            "x": 1152,
+            "y": 400
+        },
+        {
+            "code": "meadow",
+            "name": "Praderas del Sur",
+            "x": 640,
+            "y": 680
+        }
+    ]
+}

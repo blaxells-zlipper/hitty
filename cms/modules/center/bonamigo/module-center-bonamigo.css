@@ -1,0 +1,266 @@
+.moduleCenterBonamigoContainer {
+    height: 97%;
+    overflow: auto;
+    padding: 8px 12px 0 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.moduleCenterBonamigoHeader {
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.moduleCenterBonamigoTitleBox {
+    height: 44px;
+    width: 200px;
+    border-radius: 8px;
+    background: rgb(242, 164, 15);
+    border: 2px solid rgba(0, 0, 0, 0.15);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.moduleCenterBonamigoTitleText {
+    color: var(--white-forced);
+    font-size: 160%;
+    text-shadow: 1px 0 #6f4b07, -1px 0 #6f4b07, 0 2px #6f4b07, -1px 0 #6f4b07, 1px 1px #6f4b07, 0 -1px #6f4b07, 1px 2px #6f4b07, -1px -1px #6f4b07, 1px -1px #6f4b07, -1px 2px #6f4b07, -1px 1px #6f4b07;
+}
+
+.moduleCenterBonamigoPriceContainer {
+    display: flex;
+    gap: 8px;
+}
+
+.moduleCenterBonamigoPriceBox {
+    height: 44px;
+    padding: 0 12px;
+    border-radius: 12px;
+    border-bottom: 4px solid rgba(0, 0, 0, .15);
+    background: #87f255;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.moduleCenterBonamigoPriceBox:hover {
+    cursor: pointer;
+    opacity: 0.8;
+}
+
+.moduleCenterBonamigoDiamondsPriceBox {
+    height: 44px;
+    padding: 0 12px;
+    border-radius: 12px;
+    border-bottom: 4px solid rgba(0, 0, 0, .15);
+    background: rgb(107 178 244);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.moduleCenterBonamigoDiamondsPriceBox:hover {
+    cursor: pointer;
+    opacity: 0.8;
+}
+
+.moduleCenterBonamigoPriceText {
+    color: var(--white-forced);
+    font-size: 22px;
+    text-shadow: 1px 0 #157e2e, -1px 0 #157e2e, 0 2px #157e2e, -1px 0 #157e2e, 1px 1px #157e2e, 0 -1px #157e2e, 1px 2px #157e2e, -1px -1px #157e2e, 1px -1px #157e2e, -1px 2px #157e2e, -1px 1px #157e2e;
+}
+
+.moduleCenterBonamigoPriceDiamondsText {
+    color: var(--white-forced);
+    font-size: 22px;
+    text-shadow: 1px 0 #4e76a6, -1px 0 #4e76a6, 0 2px #4e76a6, -1px 0 #4e76a6, 1px 1px #4e76a6, 0 -1px #4e76a6, 1px 2px #4e76a6, -1px -1px #4e76a6, 1px -1px #4e76a6, -1px 2px #4e76a6, -1px 1px #4e76a6;
+}
+
+.moduleCenterBonamigoPriceIcon {
+    height: 22px;
+    width: 22px;
+    background: url(../../../assets/img/center/citycash_yellow.png) no-repeat;
+    background-size: contain;
+    image-rendering: pixelated;
+}
+
+.moduleCenterBonamigoPriceDiamondsIcon {
+    height: 26px;
+    width: 28px;
+    background: url(../../../assets/img/center/diamonds.png) no-repeat;
+    background-size: contain;
+    image-rendering: pixelated;
+}
+
+.moduleCenterBonamigoDisabled {
+    height: 46px;
+    width: 310px;
+    border-radius: 16px;
+    background: rgb(62 210 248);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    color: var(--white-forced);
+}
+
+.moduleCenterBonamigoBubbleBox {
+    display: inline-flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 10px;
+}
+
+.moduleCenterBonamigoBubble {
+    width: calc(25% - 12px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.moduleCenterBonamigoBubbleNull {
+    border-radius: 12px;
+    border: 2px solid #a5a5a5;
+}
+
+.moduleCenterBonamigoBubbleFurni {
+    border-radius: 12px;
+    border: 2px solid #aae6ff;
+}
+
+.moduleCenterBonamigoBubbleFurniUltime {
+    border-radius: 12px;
+    border: 2px solid #ff88ae;
+}
+
+.moduleCenterBonamigoBubbleCityCash {
+    border-radius: 12px;
+    border: 2px solid #ffdc80;
+}
+
+.moduleCenterBonamigoBubbleDiamonds {
+    border-radius: 12px;
+    border: 2px solid #caf4d7;
+}
+
+.moduleCenterBonamigoBubbleSelected {
+    box-shadow: 0 0 100px 25px #ffc700;
+}
+
+.moduleCenterBonamigostarsIcon {
+    position: relative;
+    top: -15px;
+    height: 39px;
+    width: 45px;
+    image-rendering: pixelated;
+}
+
+.moduleCenterBonamigoOneStarIcon {
+    background: url(../../../assets/img/center/bonamigo/bonamigo_one.png) no-repeat;
+    background-size: contain;
+}
+
+.moduleCenterBonamigoTwoStarsIcon {
+    background: url(../../../assets/img/center/bonamigo/bonamigo_two.png) no-repeat;
+    background-size: contain;
+}
+
+.moduleCenterBonamigoThreeStarsIcon {
+    background: url(../../../assets/img/center/bonamigo/bonamigo_three.png) no-repeat;
+    background-size: contain;
+}
+
+.moduleCenterBonamigoBubbleCenter {
+    position: relative;
+    height: 140px;
+    margin-top: -15px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.moduleCenterBonamigoImage {
+    width: 1px;
+    height: 1px;
+    background: var(--white);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    image-rendering: pixelated;
+    /* filter: grayscale(100%); */
+}
+
+.moduleCenterBonamigoImageStar {
+    position: absolute;
+    width: 107px;
+    height: 112px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    image-rendering: pixelated;
+}
+
+.moduleCenterBonamigoImageStarBlue {
+    background: url(../../../assets/img/center/bonamigo/bonamigo.png) -112px -2px;
+}
+
+.moduleCenterBonamigoImageStarPink {
+    background: url(../../../assets/img/center/bonamigo/bonamigo.png) -223px -2px;
+}
+
+.moduleCenterBonamigoIconNull {
+    width: 112px;
+    height: 112px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url(../../../assets/img/center/bonamigo/loose.png);
+    image-rendering: pixelated;
+}
+
+.moduleCenterBonamigoIconCityCash {
+    width: 107px;
+    height: 112px;
+    background: url(../../../assets/img/center/bonamigo/bonamigo.png) -332px -2px;
+    image-rendering: pixelated;
+}
+
+.moduleCenterBonamigoIconDiamonds {
+    width: 107px;
+    height: 112px;
+    background: url(../../../assets/img/center/bonamigo/bonamigo.png) -2px -2px;
+    image-rendering: pixelated;
+}
+
+.moduleCenterBonamigoBubbleDown {
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--black);
+    font-size: 118%;
+    text-align: center;
+    padding: 0 0 8px 0;
+}
+
+.moduleCenterBonamigoPricePlayText {
+    margin-top: 8px;
+    color: var(--white-forced);
+    font-size: 135%;
+    text-shadow: 1px 0 #6f4b07, -1px 0 #6f4b07, 0 2px #6f4b07, -1px 0 #6f4b07, 1px 1px #6f4b07, 0 -1px #6f4b07, 1px 2px #6f4b07, -1px -1px #6f4b07, 1px -1px #6f4b07, -1px 2px #6f4b07, -1px 1px #6f4b07;
+}
+
+@media (min-width: 1330px) {
+    .webContainer .moduleCenterBonamigoBubble {
+        width: calc(20% - 12px);
+    }
+}

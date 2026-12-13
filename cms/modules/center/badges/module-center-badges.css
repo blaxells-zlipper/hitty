@@ -1,0 +1,197 @@
+.moduleCenterBadge {
+    height: 98%;
+    width: 100%;
+    overflow: auto;
+}
+
+.moduleCenterBadgeContainer {
+    width: calc(100% - 28px);
+    overflow: hidden;
+    column-gap: 14px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 0 14px;
+    margin-top: 10px;
+}
+
+.moduleCenterBadgeBubbles {
+    margin-top: 10px;
+    position: relative;
+    height: 368px;
+    background-color: var(--grey);
+    border-radius: 17px;
+    margin-bottom: 18px;
+    transition: 0.1s;
+    grid-row-start: 1;
+    grid-row-end: 3;
+}
+
+.moduleCenterBadgeBubbles:hover {
+    opacity: 0.9;
+    transform: scale(0.95);
+    cursor: pointer;
+}
+
+.moduleCenterBadgeMysteryBoxTitle {
+    height: 15%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.moduleCenterBadgeMysteryTitle {
+    font-size: 180%;
+    color: #5e5e5e;
+}
+
+.moduleCenterBadgeMysteryBoxImage {
+    height: 35%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.moduleCenterBadgeMysteryImage {
+    height: 116px;
+    width: 144px;
+    background: url(../../../assets/img/center/mystery_box.png) no-repeat;
+    image-rendering: pixelated;
+}
+
+.moduleCenterBadgeMysteryBoxInformation {
+    height: 38%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.moduleCenterBadgeMysteryInformation {
+    height: 80%;
+    width: 90%;
+    border-radius: 17px;
+    background: rgb(255 255 255 / 68%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.moduleCenterBadgeMysteryText {
+    width: 90%;
+}
+
+.moduleCenterBadgeMysteryBoxPrice {
+    height: 12%;
+    background-color: #FEDA74;
+    border-width: 1px 0 4px 0;
+    border-style: solid;
+    border-color: rgba(0, 0, 0, 0.2);
+    border-radius: 0 0 13px 13px;
+}
+
+.moduleCenterBadgeMysteryPrice {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.moduleCenterBadgeBubblesLittle {
+    position: relative;
+    height: 175px;
+    background: var(--grey);
+    border-radius: 17px;
+    margin-bottom: 18px;
+    transition: 0.1s;
+}
+
+.moduleCenterBadgeBubblesLittle:hover {
+    opacity: 0.9;
+    transform: scale(0.95);
+    cursor: pointer;
+}
+
+.moduleCenterBadgeAmount {
+    position: absolute;
+    background-color: white;
+    border-radius: 25px;
+    color: #42b3c4;
+    top: 5px;
+    right: 8px;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 118%;
+}
+
+.moduleCenterBadgePictureBox {
+    position: relative;
+    height: 75%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    align-content: center;
+}
+
+.moduleCenterBadgePicture {
+    display: flex;
+    width: 50px;
+    justify-content: center;
+    align-items: center;
+}
+
+.moduleCenterBadgePrice {
+    height: 25%;
+    background-color: #FEDA74;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    border-width: 1px 0 4px 0;
+    border-style: solid;
+    border-color: rgba(0, 0, 0, 0.2);
+    border-radius: 0 0 13px 13px;
+}
+
+.moduleCenterBadgePriceBox {
+    display: flex;
+    align-items: center;
+}
+
+.moduleCenterBadgePriceBoxCityCashIcon {
+    height: 24px;
+    width: 24px;
+    background: url(../../../assets/img/center/citycash_yellow.png) no-repeat;
+    background-size: contain;
+    image-rendering: pixelated;
+}
+
+.moduleCenterBadgePriceBoxDiamondsIcon {
+    height: 24px;
+    width: 24px;
+    background: url(../../../assets/img/center/diamonds24.png) no-repeat;
+    background-size: contain;
+    image-rendering: pixelated;
+}
+
+.moduleCenterBadgePriceBoxText {
+    position: relative;
+    left: 10px;
+    width: 50px;
+    font-size: 130%;
+    color: var(--white-forced);
+    text-shadow: 1px 0 #7c6933, -1px 0 #7c6933, 0 2px #7c6933, -1px 0 #7c6933, 1px 1px #7c6933, 0 -1px #7c6933, 1px 2px #7c6933, -1px -1px #7c6933, 1px -1px #7c6933, -1px 2px #7c6933, -1px 1px #7c6933;
+}
+
+.moduleCenterBadgePriceBoxText.Other {
+    left: 0;
+    width: 170px;
+    text-align: center;
+}
+
+@media (min-width: 1330px) {
+    .webContainer .moduleCenterBadgeContainer {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}

@@ -1,0 +1,136 @@
+.verifyCenter {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    width: 100% !important;
+}
+
+.verify {
+    width: auto;
+    border-radius: 20px;
+    padding: 20px;
+    border: 1px solid var(--city-grey-contour);
+    background: var(--city-white);
+    display: flex;
+    flex-direction: column;
+}
+
+.verifyInput {
+    border: 1px solid var(--city-grey-dark);
+    padding: 10px;
+    font-size: 16px;
+    color: black;
+    border-radius: 8px;
+}
+
+.verifyBox {
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.verifyLabel {
+    font-size: 18px;
+}
+
+.verifyFormBox {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.verifySecret {
+    background: var(--city-grey);
+    width: fit-content;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.verifyBanner {
+    width: 100%;
+    height: 78px;
+    border-radius: 15px;
+    background: #0095F6;
+    display: flex;
+}
+
+.verifyButton {
+    font-size: 20px;
+    background: #00E07D;
+    border-radius: 14px;
+    color: #FFF;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 9px;
+    border: none;
+    font-family: ubuntu x, sans-serif;
+    width: 41%;
+    min-width: 190px;
+}
+
+.verifyButton:hover {
+    opacity: 0.7;
+    cursor: pointer;
+}
+
+.verifyButtonBlue {
+    background: #0095F6;
+}
+
+.verifyButtonGreen {
+    background: #00E07D;
+}
+
+.verifyButtonDisconnect {
+    margin-top: 10px;
+    width: 100%;
+    height: 50px;
+    background: red;
+    font-family: 'habbofont', 'Ubuntu X', sans-serif !important;
+    color: white !important;
+    font-size: 20px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+}
+
+.verifyButtonDisconnect:hover {
+    cursor: pointer;
+    opacity: 0.7;
+}
+
+.verifySeparator {
+    margin-top: 12px;
+    margin-bottom: 10px;
+    height: 1px;
+    background: #B4B4B4;
+}
+
+.verifyBannerLeft {
+    width: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.verifyBannerIcon {
+    height: 51px;
+    width: 40px;
+    background: url(../../assets/img/pin/icon_pin.png) no-repeat;
+    background-size: contain;
+}
+
+.verifyBannerRight {
+    width: calc(100% - 80px);
+    color: white;
+    font-size: 24px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}

@@ -1,0 +1,166 @@
+.moduleCenterInventoryRichess {
+    margin-top: 8px;
+    height: calc(100% - 12px);
+    overflow: auto;
+}
+
+.moduleCenterInventoryRichessContainer {
+    width: calc(100% - 23px);
+    margin-left: 12px;
+    margin-bottom: 4px;
+}
+
+.moduleCenterInventoryRichessInformationBox {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 10px;
+}
+
+.moduleCenterInventoryRichessInformationBoxEconomy {
+    width: 50%;
+    height: 52px;
+    border-radius: 8px;
+    background: #F9CF00;
+    display: flex;
+    align-items: center;
+}
+
+.moduleCenterInventoryRichessInformationEconomyText {
+    font-size: 125%;
+    color: var(--white-forced);
+    margin-left: 12px;
+    text-shadow: 1px 0 #6f4b07, -1px 0 #6f4b07, 0 2px #6f4b07, -1px 0 #6f4b07, 1px 1px #6f4b07, 0 -1px #6f4b07, 1px 2px #6f4b07, -1px -1px #6f4b07, 1px -1px #6f4b07, -1px 2px #6f4b07, -1px 1px #6f4b07;
+}
+
+.moduleCenterInventoryRichessInformationBoxRichess {
+    width: 50%;
+    height: 52px;
+    border-radius: 8px;
+    display: flex;
+    background: var(--grey);
+    align-items: center;
+}
+
+.moduleCenterInventoryRichessInformationBoxLeft {
+    width: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.moduleCenterInventoryRichessInformationBoxRight {
+    width: calc(100% - 60px);
+}
+
+.moduleCenterInventoryRichessInformationText {
+    font-size: 125%;
+    color: var(--white-forced);
+    text-shadow: 1px 0 #494747, -1px 0 #494747, 0 2px #494747, -1px 0 #494747, 1px 1px #494747, 0 -1px #494747, 1px 2px #494747, -1px -1px #494747, 1px -1px #494747, -1px 2px #494747, -1px 1px #494747;
+}
+
+.moduleCenterInventoryRichessInformationBubble {
+    width: 40px;
+    height: 39px;
+    border-radius: 100px;
+    background: #F9CF00;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.moduleCenterInventoryRichessCityCash {
+    border-radius: 12px;
+    margin-bottom: 8px;
+    background: #72d5ff;
+    padding: 12px;
+}
+
+.moduleCenterInventoryRichessCityCashIcon {
+    height: 30px;
+    width: 35px;
+    background: url(../../../../assets/img/center/inventory/icon_citycash.png) no-repeat;
+    background-size: contain;
+    image-rendering: pixelated;
+}
+
+.moduleCenterInventoryRichessCityCashTitle {
+    margin-left: 5px;
+    font-size: 19px;
+    color: var(--white);
+    margin-bottom: 4px;
+}
+
+.moduleCenterInventoryRichessCityCashButton {
+    height: 44px;
+    width: 174px;
+    background: #38a4b8;
+    min-width: 105px;
+    border-width: 0 0 4px 0;
+    border-style: solid;
+    border-color: rgba(0, 0, 0, 0.2);
+    border-radius: 13px 13px 13px 13px;
+    color: var(--white-forced);
+    font-family: habbofont,ubuntu x,sans-serif;
+    font-size: 19px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.moduleCenterInventoryRichessCityCashButton:hover {
+    opacity: 0.7;
+    cursor: pointer;
+}
+
+.moduleCenterInventoryRichessIcon {
+    margin-left: 10px;
+    height: 24px;
+    width: 24px;
+}
+
+.moduleCenterInventoryRichessDiamondsBrutIcon {
+    background: url(../../../../assets/img/center/diamonds24.png) no-repeat;
+    background-size: contain;
+}
+
+.moduleCenterInventoryRichessRareDiamondsIcon {
+    background: url(../../../../assets/img/center/richess/icon_rare_diamonds.png) no-repeat;
+}
+
+.moduleCenterInventoryRichessBadgeDiamondsIcon {
+    background: url(../../../../assets/img/center/richess/icon_badge_diamonds.png) no-repeat;
+}
+
+.moduleCenterInventoryRichessRareIcon {
+    background: url(../../../../assets/img/center/richess/icon_rare.png) no-repeat;
+}
+
+.moduleCenterInventoryRichessDiamondsIcon {
+    background: url(../../../../assets/img/center/richess/icon_badge.gif) no-repeat;
+}
+
+.moduleCenterInventoryRichessValueText {
+    font-size: 19px;
+}
+
+.moduleCenterInventoryRichessBubbleContainer {
+    gap: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 8px;
+    margin-bottom: 12px
+}
+
+.moduleCenterInventoryRichessBubble {
+    height: 38px;
+    flex-basis: calc(50% - 6px);
+    border-radius: 14px;
+    background: var(--grey);
+    gap: 10px;
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+}

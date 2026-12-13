@@ -1,0 +1,102 @@
+{
+  "clothing": {
+    "count": 1073,
+    "available": 1033
+  },
+  "electronics": {
+    "count": 374,
+    "available": 365
+  },
+  "games": {
+    "count": 697,
+    "available": 580
+  },
+  "food": {
+    "count": 923,
+    "available": 916
+  },
+  "art": {
+    "count": 1830,
+    "available": 1754
+  },
+  "machinery": {
+    "count": 423,
+    "available": 413
+  },
+  "water": {
+    "count": 585,
+    "available": 557
+  },
+  "doors": {
+    "count": 859,
+    "available": 734
+  },
+  "animals": {
+    "count": 3265,
+    "available": 3097
+  },
+  "trees": {
+    "count": 382,
+    "available": 363
+  },
+  "plants": {
+    "count": 1362,
+    "available": 1324
+  },
+  "logs": {
+    "count": 57,
+    "available": 55
+  },
+  "camping": {
+    "count": 84,
+    "available": 84
+  },
+  "roadside": {
+    "count": 1177,
+    "available": 1139
+  },
+  "chairs": {
+    "count": 5136,
+    "available": 4989
+  },
+  "tables": {
+    "count": 1500,
+    "available": 1463
+  },
+  "walls": {
+    "count": 1827,
+    "available": 1749
+  },
+  "floors": {
+    "count": 4011,
+    "available": 3940
+  },
+  "tabletop": {
+    "count": 1340,
+    "available": 1298
+  },
+  "lights": {
+    "count": 877,
+    "available": 856
+  },
+  "rocks": {
+    "count": 489,
+    "available": 443
+  },
+  "structures": {
+    "count": 375,
+    "available": 363
+  },
+  "containers": {
+    "count": 976,
+    "available": 953
+  },
+  "wallobjects": {
+    "count": 1167,
+    "available": 1130
+  },
+  "objects": {
+    "count": 25586,
+    "available": 24328
+  }
+}

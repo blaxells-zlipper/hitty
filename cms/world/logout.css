@@ -1,0 +1,12 @@
+@font-face{font-family:HityLogout;src:url('/world/assets/habbo-rpg-v2/Ubuntu-R.ttf');font-weight:400;font-display:swap}
+@font-face{font-family:HityLogout;src:url('/world/assets/habbo-rpg-v2/Ubuntu-b.ttf');font-weight:700;font-display:swap}
+.world-logout-dialog{box-sizing:border-box;width:min(410px,calc(100vw - 32px));padding:18px;border:14px solid transparent;border-image:url('/world/assets/habbo-rpg-exact/chat-panel.png') 30 fill stretch;background:#1b2732;color:#fff;font-family:HityLogout,Ubuntu,sans-serif;box-shadow:0 12px 40px #0008}
+.world-logout-dialog::backdrop{background:#07131cc4}
+.world-logout-dialog header{display:flex;align-items:center;justify-content:space-between;gap:15px;padding-bottom:14px;border-bottom:2px solid #070f16;box-shadow:0 1px #627485}
+.world-logout-dialog h2{margin:0;font-size:23px;text-shadow:1px 2px #000}
+.logout-close{width:29px;height:29px;flex-shrink:0;border:2px solid #080e13;border-radius:4px;background:#cb4839;box-shadow:inset 0 2px #ef9a78;color:#fff;font:700 22px HityLogout,sans-serif;cursor:pointer}
+.logout-message{display:flex;align-items:center;gap:20px;padding:21px 0 15px}.logout-message img{width:31px;height:58px;object-fit:contain;image-rendering:pixelated}.logout-message p{margin:0;color:#cad9e4;font-size:16px;line-height:1.6}
+.world-logout-dialog footer{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.world-logout-dialog footer button{padding:11px 8px;border:2px solid #080e14;border-radius:4px;font:700 15px HityLogout,Ubuntu,sans-serif;cursor:pointer;box-shadow:inset 0 2px #fff5,0 2px #0007}
+.logout-cancel{background:#344b5d;color:#fff}.logout-confirm{background:linear-gradient(#ffe578,#ffc52a);color:#24200c}
+.world-logout-dialog button:focus-visible{outline:2px solid #ffdf58;outline-offset:3px}.world-logout-dialog button:disabled{opacity:.55;cursor:wait}.logout-status{color:#ffac96;font-size:14px;line-height:1.5}

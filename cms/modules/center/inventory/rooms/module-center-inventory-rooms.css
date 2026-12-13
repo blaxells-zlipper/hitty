@@ -1,0 +1,83 @@
+.moduleCenterInventoryRoom {
+    height: calc(100% - 12px);
+    width: 100%;
+    background: var(--white);
+    overflow: auto;
+    margin-top: 12px;
+}
+
+.moduleCenterInventoryRoomContainer {
+    width: calc(100% - 16px);
+    height: 98%;
+    left: 16px;
+    position: relative;
+    display: inline-flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 4px;
+}
+
+.moduleCenterInventoryRoomBubbles {
+    width: calc(24% - 5px);
+    height: 192px;
+    background: var(--grey);
+    border-radius: 17px;
+    margin-bottom: 3px;
+}
+
+.moduleCenterInventoryRoomBubbles:hover {
+    opacity: 0.7;
+    cursor: pointer;
+}
+
+.moduleCenterInventoryRoomTitleBox {
+    height: 40px;
+    display: flex;
+    align-items: center;
+}
+
+.moduleCenterInventoryRoomTitle {
+    font-size: 108%;
+    margin-left: 10px;
+    width: 130px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.moduleCenterInventoryRoomBodyBox {
+    display: flex;
+    margin-top: 2px;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.moduleCenterInventoryRoomImage {
+    overflow: hidden;
+}
+
+.moduleCenterInventoryButton {
+    margin-top: 5px;
+    height: 35px;
+    width: 100%;
+    background: rgb(137 194 201);
+    border-radius: 0 0 17px 17px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.moduleCenterInventoryButtonText {
+    font-size: 100%;
+    color: var(--white-forced);
+}
+
+.moduleCenterInventoryButtonIcon {
+    margin-left: 8px;
+    height: 24px;
+    width: 24px;
+    background: url(../../../../assets/img/center/diamonds24.png) no-repeat;
+    background-size: contain;
+    image-rendering: pixelated;
+}

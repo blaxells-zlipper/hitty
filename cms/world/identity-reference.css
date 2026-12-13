@@ -1,0 +1,28 @@
+/* Class and horse windows share the in-game sprite kit and Habbo type. */
+@font-face{font-family:HityDialog;src:url('/world/assets/habbo-rpg-v2/Ubuntu-R.ttf') format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:HityDialog;src:url('/world/assets/habbo-rpg-v2/Ubuntu-b.ttf') format('truetype');font-weight:700;font-display:swap}
+.class-entry,.identity-shade{font-family:HityDialog,Ubuntu,Arial,sans-serif;color:#fff}
+.class-entry{background:radial-gradient(ellipse at 50% 30%,#3b6174,#101f2b 75%)}
+.identity-shade{background:#07121ac4;backdrop-filter:blur(3px)}
+.identity-dialog{box-sizing:border-box;width:min(590px,94vw);padding:20px 22px 24px;border:13px solid transparent;border-image:url('/world/assets/habbo-rpg-v2/panel-steel.svg') 12 fill stretch;background:none;border-radius:0;box-shadow:0 12px 45px #0009;color:#fff;font-family:HityDialog,Ubuntu,sans-serif}
+.identity-dialog header{margin:0 0 18px;padding:0 0 14px;border-bottom:2px solid #070e14;box-shadow:0 1px #55758b;min-height:44px}
+.identity-dialog h1,.identity-dialog h2{font:700 27px HityDialog,Ubuntu,sans-serif!important;line-height:1.2;margin:0;color:#fff;text-shadow:2px 2px #000}
+.identity-intro{font:16px HityDialog,Ubuntu,sans-serif;color:#c2dce9;line-height:1.5;margin:0 0 22px}
+.class-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.class-options button{position:relative;min-height:235px;padding:18px 10px 16px;border:8px solid transparent;border-image:url('/world/assets/habbo-rpg-v2/slot-steel.svg') 12 fill stretch;background:none;border-radius:0;box-shadow:none;display:flex;flex-direction:column;gap:13px;align-items:center;cursor:pointer;color:#fff;font-family:HityDialog,Ubuntu,sans-serif}
+.class-options button:hover,.class-options button:focus-visible{border-image-source:url('/world/assets/habbo-rpg-v2/slot-gold.svg');filter:brightness(1.14);outline:none}
+.class-options img{width:100px;height:100px;object-fit:contain;image-rendering:auto}
+.class-options button[data-class=warrior] img{content:url('/world/assets/habbo-rpg-v2/icon-shield.png?v=2')}
+.class-options button[data-class=mage] img{content:url('/world/assets/habbo-rpg-v2/icon-arcane.png?v=2')}
+.class-options strong{font:700 23px HityDialog,Ubuntu,sans-serif;color:#ffe366;text-shadow:1px 2px #000}.class-options span{font:14px HityDialog,Ubuntu,sans-serif;color:#bdd6e7}
+.identity-dialog label{font:700 15px HityDialog,Ubuntu,sans-serif;color:#e8f6ff;margin:18px 0 8px}
+.identity-dialog input{width:100%;box-sizing:border-box;padding:13px 15px;border:3px solid #070d13;border-radius:6px;background:#edf4f5;box-shadow:inset 0 2px #fff,0 1px #5b7c91;color:#223b49;font:18px HityDialog,Ubuntu,sans-serif}
+.identity-dialog input:focus-visible{outline:2px solid #ffda36;outline-offset:3px}
+.identity-submit{width:100%;margin-top:20px;padding:13px;border:3px solid #080d13!important;border-radius:5px;background:linear-gradient(#fff187 0 8%,#ffdd35 8% 54%,#f5bc1b 54% 92%,#b8780c 92%)!important;box-shadow:inset 0 0 0 1px #fff29a,0 2px #000!important;color:#182329!important;font:700 18px HityDialog,Ubuntu,sans-serif!important;cursor:pointer;text-shadow:0 1px #fff2a2!important}
+.identity-submit:hover{filter:brightness(1.12)}
+.horse-preview{padding:12px;border:2px solid #3c6178;border-radius:6px;background:#122431;display:flex;gap:18px;align-items:center;margin-bottom:18px}
+.horse-preview img{content:url('/world/assets/habbo-rpg-v2/icon-horse.png?v=2');width:100px;height:100px;object-fit:contain;image-rendering:auto;flex-shrink:0}
+.horse-preview p{font:16px HityDialog,Ubuntu,sans-serif;color:#c6dfec;line-height:1.6;margin:0}
+.identity-status{font:14px HityDialog,Ubuntu,sans-serif;color:#ffe27c;line-height:1.4;min-height:18px;margin:14px 0 0}
+.identity-dialog .world-map-close{width:33px!important;height:34px!important;flex-shrink:0;font:700 25px HityDialog,sans-serif!important;background:linear-gradient(#f5886a,#c8412b)!important;box-shadow:inset 0 1px #ffbca0,0 2px #000;border:3px solid #080d13!important;border-radius:5px;color:#fff;padding:0}
+@media(max-width:540px){.identity-dialog{padding:15px 10px 20px}.identity-dialog h1,.identity-dialog h2{font-size:23px!important}.class-options{gap:10px}.class-options button{min-height:205px;padding:12px 4px}.class-options img{width:80px;height:80px}.class-options strong{font-size:20px}.class-options span{font-size:12px}.horse-preview{gap:10px}.horse-preview img{width:78px;height:78px}.horse-preview p{font-size:14px}}

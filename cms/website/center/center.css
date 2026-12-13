@@ -1,0 +1,8 @@
+.mobile .centerFloater {
+    display: none;
+}
+
+.mobile .centerCenter {
+    margin-left: 0;
+    width: 100%;
+}

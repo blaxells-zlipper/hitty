@@ -1,0 +1,128 @@
+.moduleCenterValueRare {
+    height: calc(100% - 10px);
+    width: 100%;
+    background: var(--white);
+    overflow: auto;
+    margin-top: 10px;
+    overflow-x: hidden;
+}
+
+.moduleCenterValueRareContainer {
+    width: calc(100% - 13px);
+    margin-left: 12px;
+}
+
+.moduleCenterValueRareBubbles {
+    position: relative;
+    width: calc(33.333% - 10px);
+    background: var(--grey);
+    border-radius: 17px;
+    margin-right: 10px;
+    opacity: 0;
+    margin-bottom: 10px;
+}
+
+.moduleCenterValueRareBubbles:hover {
+    opacity: 0.7 !important;
+    cursor: pointer;
+}
+
+.moduleCenterValueRareHeaderBox {
+    height: 40px;
+}
+
+.moduleCenterValueRareIcon {
+    height: 22px;
+    width: 22px;
+    position: absolute;
+    border-radius: 50%;
+    background: var(--grey-dark);
+    padding: 3px;
+    top: 6px;
+    left: 8px;
+}
+
+.moduleCenterValueRareTitle {
+    position: absolute;
+    font-size: 118%;
+    left: 42px;
+    width: 76%;
+    top: 9px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.moduleCenterValueRareImage {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.moduleCenterValueRareFooterBox {
+    height: 60px;
+    display: flex;
+}
+
+.moduleCenterValueRareQuantityBox {
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.moduleCenterValueRareTextQuantity {
+    margin-left: 8px;
+    color: #404ACD;
+}
+
+.moduleCenterValueRareTextExemplary {
+    margin-left: 8px;
+}
+
+.moduleCenterValueRarePriceC {
+    margin-right: 2px;
+    font-size: 130%;
+    display: flex;
+    align-items: center;
+}
+
+.moduleCenterValueRarePriceImageC {
+    margin-left: 5px;
+    width: 30px;
+    height: 23px;
+    background: url(../../../../assets/img/center/classique.png) no-repeat;
+    background-size: contain;
+    image-rendering: pixelated;
+}
+
+.moduleCenterValueRarePriceBox {
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.moduleCenterValueRarePriceD {
+    margin-right: 5px;
+    font-size: 130%;
+    display: flex;
+    align-items: center;
+}
+
+.moduleCenterValueRarePriceImageD {
+    margin-left: 5px;
+    width: 30px;
+    height: 29px;
+    background: url(../../../../assets/img/center/diamonds.png) no-repeat;
+    image-rendering: pixelated;
+}
+
+@media (min-width: 1330px) {
+    .webContainer .moduleCenterValueRareBubbles {
+        width: calc(20% - 12px);
+        margin-right: 12px;
+        margin-bottom: 12px;
+    }
+}

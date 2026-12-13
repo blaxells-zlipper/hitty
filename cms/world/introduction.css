@@ -1,0 +1,24 @@
+.intro-track {
+    box-sizing: border-box; padding: 7px; width: min(880px,calc(100vw - 16px));
+    max-height: calc(100dvh - 20px); background: #202f3a; color: #f6f8f4;
+    border: 7px solid transparent;
+    border-image: url('/world/assets/hitty-map/dock-panel.png') 7 fill / 7px / 0 stretch;
+    clip-path: polygon(8px 0,calc(100% - 8px) 0,100% 8px,100% calc(100% - 8px),calc(100% - 8px) 100%,8px 100%,0 calc(100% - 8px),0 8px);
+}
+.intro-track::backdrop { background: #050d14b5; }
+.intro-track > header { position: sticky; top: 0; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 10px; background: linear-gradient(#344f62,#192b37); z-index: 2; }
+.intro-track h2 { margin: 0; font-size: 18px; }
+.intro-track > header button { width: 32px; height: 32px; background: #a83727; color: #fff; border: 1px solid #ff9d88; font-size: 20px; cursor: pointer; }
+.intro-track-content { padding: 9px; }
+.intro-track-overview { display: grid; grid-template-columns: 1fr auto; gap: 7px; padding: 12px; color: #e7eef2; background: #183746; }
+.intro-track progress { width: 100%; accent-color: #e8b550; }
+.intro-track-overview progress { grid-column: 1/-1; }
+.intro-track-tasks { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; }
+.intro-track-tasks article { display: grid; align-content: start; min-width: 0; padding: 10px; background: #e6edf1; color: #192d38; border-bottom: 3px solid #7a92a1; }
+.intro-track-tasks article > header { display: flex; align-items: center; gap: 6px; }
+.intro-track-tasks img { width: 24px; height: 24px; object-fit: contain; image-rendering: pixelated; }
+.intro-track-tasks h3 { margin: 0; font-size: 15px; }
+.intro-track-tasks p { margin: 6px 0 10px; font-size: 13px; }
+.intro-track-tasks ul { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.intro-track-tasks li { display: grid; grid-template-columns: auto minmax(28px,1fr) 70px auto; align-items: center; gap: 6px; font-size: 11px; }
+@media (max-width: 600px) { .intro-track-tasks { grid-template-columns: minmax(0,1fr); } }

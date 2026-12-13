@@ -1,0 +1,148 @@
+/* Shared visual language with the native Friends screen. Mobile support only. */
+html.mobileApp.mobileAppPage.mobileAppSupport :is(.forumDataActivity,.forumViewText) { color: #555 !important; }
+html.mobileApp.mobileAppPage.mobileAppSupport .forumInformation { border: 0 !important; border-radius: 0 !important; background: transparent !important; padding: 0 !important; }
+html.mobileApp.mobileAppPage.mobileAppSupport .forumSupportNewsBox { border-radius: 4px !important; }
+@font-face { font-family: Volter; src: url('./fonts/volter.ttf') format('truetype'); font-display: swap; }
+@font-face { font-family: VolterBold; src: url('./fonts/volter-bold.ttf') format('truetype'); font-display: swap; font-weight: 700; }
+html.mobileApp.mobileAppPage.mobileAppSupport body,
+html.mobileApp.mobileAppPage.mobileAppSupport .webBody,
+html.mobileApp.mobileAppPage.mobileAppSupport .CompPopup .popupContent {
+  background: #ececec !important;
+  color: #111;
+  font-family: Volter, sans-serif;
+  font-size: 13px;
+  line-height: 1.65;
+}
+html.mobileApp.mobileAppPage.mobileAppSupport :is(.forumInformationContainerText, .forumPostWriteBubble, .cguContainer .content, .moduleHelpPopupContainer, .forumTopicsBubble) {
+  font-family: Volter, sans-serif !important;
+  font-size: 13px !important;
+  line-height: 1.65 !important;
+  overflow-wrap: anywhere;
+}
+html.mobileApp.mobileAppPage.mobileAppSupport :is(h1,h2,h3,.forumInformationContainerTitle,.forumTitle,.forumTopicsTitle) {
+  font-family: VolterBold, sans-serif !important;
+  font-weight: 700;
+  font-size: 15px !important;
+  line-height: 1.6 !important;
+}
+html.mobileApp.mobileAppPage.mobileAppSupport :is(p,li) { font-family: inherit; font-size: inherit; line-height: inherit; }
+html.mobileApp.mobileAppPage.mobileAppSupport :is(.forumHeader a,.forumCreate .buttons .publish,.forumPostWriteBubble a,.mobileSupportTerms,.forumTopicsBubble button) {
+  font-family: VolterBold, sans-serif !important;
+  font-size: 12px !important;
+  line-height: 1.5 !important;
+  border-radius: 4px !important;
+  min-height: 42px;
+  box-sizing: border-box;
+}
+html.mobileApp.mobileAppPage.mobileAppSupport .forumHeader { gap: 10px !important; margin-bottom: 14px !important; }
+html.mobileApp.mobileAppPage.mobileAppSupport .forumHeader a {
+  background: #ddd !important;
+  border: 1px solid #888 !important;
+  box-shadow: inset 0 1px #fff;
+  color: #111 !important;
+  padding: 10px !important;
+}
+html.mobileApp.mobileAppPage.mobileAppSupport .forumInformationContainer {
+  background: #f3f3f3 !important;
+  border: 1px solid #aaa !important;
+  border-radius: 4px !important;
+  padding: 14px !important;
+  margin-top: 14px !important;
+}
+html.mobileApp.mobileAppPage.mobileAppSupport .forumInformationContainerTitle { margin-bottom: 12px; }
+html.mobileApp.mobileAppPage.mobileAppSupport .forumSupportNewsBoxBubble {
+  border-radius: 4px !important;
+  border: 1px solid #888;
+  box-sizing: border-box;
+}
+html.mobileApp.mobileAppPage.mobileAppSupport .forumSupportNewsBoxBubble :is(a,span,div) {
+  font-family: VolterBold, sans-serif !important;
+  font-size: 11px !important;
+  line-height: 1.5 !important;
+}
+html.mobileApp.mobileAppPage.mobileAppSupport .mobileSupportBackbar,
+html.mobileApp.mobileAppPage.mobileAppSupport .CompPopup .popupHead {
+  background: #218fb7 !important;
+  border-bottom: 3px solid #107799 !important;
+  color: #fff !important;
+  text-shadow: none !important;
+  font-family: VolterBold, sans-serif !important;
+  font-size: 13px !important;
+  min-height: 54px !important;
+  align-items: center !important;
+}
+html.mobileApp.mobileAppPage.mobileAppSupport .CompPopup .popupHeadTitle {
+  font-family: VolterBold, sans-serif !important;
+  font-size: 13px !important;
+  line-height: 1.5;
+}
+html.mobileApp.mobileAppPage.mobileAppSupport .CompPopup .popupContent {
+  padding: 14px !important;
+  padding-bottom: 0 !important;
+  flex: 1;
+  min-height: 0;
+}
+html.mobileApp.mobileAppPage.mobileAppSupport .moduleHelpPopupContainer { padding: 0 0 14px !important; }
+html.mobileApp.mobileAppPage.mobileAppSupport :is(.forumCreate .title,.forumCreate .select,textarea,input,select) {
+  font-family: Volter, sans-serif !important;
+  font-size: 13px !important;
+  border-radius: 4px !important;
+}
+html.mobileApp.mobileAppPage.mobileAppSupport :is(.forumCreate .title,.forumCreate .select) {
+  min-height: 46px;
+  background: white;
+  border: 1px solid #888 !important;
+}
+html.mobileApp.mobileAppPage.mobileAppSupport :is(.forumPostWriteBubble,.forumTopicsBubble) {
+  border: 1px solid #888 !important;
+  border-radius: 4px !important;
+  background: #f3f3f3 !important;
+}
+html.mobileApp.mobileAppPage.mobileAppSupport .forumTopicsBubble:nth-child(even) { background: #e7e7e7 !important; }
+html.mobileApp.mobileAppPage.mobileAppSupport :is(.forumSHeaderBubbleText,.forumDataTitle,.forumDataActivity,.forumViewText,.forumPostWriteBoxButton,.forumPostWriteBubbleButtons,.EmptyText,.EmptyButton) {
+  font-family: Volter, sans-serif !important;
+  font-size: 12px !important;
+  line-height: 1.6 !important;
+}
+html.mobileApp.mobileAppPage.mobileAppSupport :is(.forumPostWriteBoxButton,.EmptyButton) {
+  font-family: VolterBold, sans-serif !important;
+  border: 1px solid #0c5c80 !important;
+  border-radius: 4px !important;
+  background: #218fb7 !important;
+  min-height: 42px;
+  padding: 12px !important;
+  box-sizing: border-box;
+}
+html.mobileApp.mobileAppPage.mobileAppSupport .forumPostWriteBoxButton { margin-left: auto !important; }
+/* Head-only images must not inherit the offset used for full-body figures. */
+html.mobileAppSupport .forumAvatarBubble {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  box-sizing: border-box !important;
+  padding: 3px !important;
+}
+html.mobileAppSupport .forumAvatarBubble > img {
+  position: static !important;
+  inset: auto !important;
+  transform: none !important;
+  margin: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;
+  object-position: center !important;
+}
+html.mobileApp.mobileAppPage.mobileAppSupport .hitty-editor-wrapper { border: 1px solid #888 !important; border-radius: 4px !important; box-shadow: none !important; }
+html.mobileApp.mobileAppPage.mobileAppSupport .hitty-editor-toolbar { background: #d8d8d8 !important; border-bottom: 1px solid #888; }
+html.mobileApp.mobileAppPage.mobileAppSupport .hitty-editor-content { font-family: Volter, sans-serif !important; font-size: 13px !important; line-height: 1.65 !important; background: #fff !important; color: #111 !important; }
+html.mobileApp.mobileAppPage.mobileAppSupport .hitty-editor-btn { min-width: 32px; height: 32px; border-radius: 3px; }
+html.mobileApp.mobileAppPage.mobileAppSupport .mobileSupportTerms {
+  background: #218fb7 !important;
+  border: 1px solid #0c5c80 !important;
+  padding: 12px !important;
+}
+html.mobileApp.mobileAppPage.mobileAppSupport :is(.forumCreate .buttons .publish,.forumPostReply .publish) {
+  background: #218fb7 !important;
+  color: white !important;
+  margin-left: auto !important;
+}

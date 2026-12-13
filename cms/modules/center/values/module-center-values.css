@@ -1,0 +1,102 @@
+.moduleCenterValue {
+    height: 100%;
+}
+
+.moduleCenterValueHighMenu {
+    padding: 0 18px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+}
+
+.moduleCenterValueHighMenuSearchBox {
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+}
+
+.moduleCenterValueHighMenuSearchBoxIcon {
+    position: relative;
+    height: 18px;
+    width: 18px;
+    top: 2px;
+    margin-right: 11px;
+    background: url(../../../assets/img/chat/icon_search.png) no-repeat;
+    background-size: contain;
+    image-rendering: pixelated;
+}
+
+.moduleCenterValueHighMenuSearchBar {
+    border: 0;
+    background: 0 0;
+    width: 100%;
+    height: 100%;
+    font-size: 125%;
+}
+
+.moduleCenterValueHighMenuSeparatorBar {
+    position: relative;
+    width: 1px;
+    height: 20px;
+    background: var(--grey);
+}
+
+.moduleCenterValueHighMenuBox {
+    position: relative;
+    display: flex;
+    gap: 24px;
+    margin-left: auto;
+    align-items: center;
+}
+
+.moduleCenterValueHighMenuButton {
+    height: 32px;
+    width: auto;
+    font-size: 140%;
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+
+.moduleCenterValueHighMenuButton:hover {
+    cursor: pointer;
+    opacity: 0.7;
+}
+
+.moduleCenterValueHighMenuButton[selected] {
+    border-bottom: 5px solid #dcdcdc;
+}
+
+.moduleCenterValueHighMenuButtonIconFurni {
+    width: 35px;
+    height: 30px;
+    background: url(../../../assets/img/center/valeurs_items.png) no-repeat;
+    image-rendering: pixelated;
+}
+
+.moduleCenterValueHighMenuButtonIconBadge {
+    width: 35px;
+    height: 30px;
+    background: url(../../../assets/img/center/valeurs_badges.png) no-repeat;
+    image-rendering: pixelated;
+}
+
+.moduleCenterValueHighMenuButtonText {
+    position: relative;
+}
+
+.moduleCenterValueHighMenuBarBox {
+    padding: 0 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.moduleCenterValueHighMenuBar {
+    width: 100%;
+    border-bottom: 1px solid var(--grey);
+}
+
+.moduleCenterValueContent {
+    height: calc(100% - 60px);
+}

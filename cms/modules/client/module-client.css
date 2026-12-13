@@ -1,0 +1,81 @@
+.ModuleClient iframe {
+    height: 100%;
+    top: 0;
+    left: 0;
+    background: var(--city-black);
+    width: 100%;
+    border: 0;
+    z-index: 99;
+    position: fixed;
+}
+
+.ModuleClient .Connected {
+    height: 100%;
+    width: 100%;
+    background: #484848;
+    display: flex;
+    position: absolute;
+    align-items: center;
+    justify-content: center;
+}
+
+.ModuleClientMenuBox {
+    position: fixed;
+    z-index: 99999999;
+    left: 180px;
+}
+
+.ModuleClientMenuButtonBox {
+    margin-top: 10px;
+    display: flex;
+    gap: 10px;
+}
+
+.ModuleClientMenuButtonNotifications {
+    height: 24px;
+    width: 24px;
+    background: #da0000;
+    border-radius: 100%;
+    color: var(--city-white-forced);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@media (max-width: 800px) {
+    .ModuleClientMenuReduce {
+        width: 54px !important;
+    }
+}
+
+.ModuleClientMenuReduce {
+    transition: .1s;
+    background-color: #3a3832;
+    position: fixed;
+    width: 443px;
+    height: 20px;
+    top: 85px;
+    border-radius: 0 0 8px 8px;
+    z-index: 2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.ModuleClientMenuReduce.closed {
+    top: 10px;
+    border-radius: 8px;
+}
+
+.ModuleClientMenuReduceClose {
+    transform: rotate(90deg);
+    position: absolute;
+    height: 10px;
+    width: 7px;
+    background: url(../../assets/img/client/sellroom.png) -18px 0;
+}
+
+.ModuleClientMenuReduce.closed > .ModuleClientMenuReduceClose {
+    transform: rotate(-90deg);
+}

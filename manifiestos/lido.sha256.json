@@ -1,0 +1,34 @@
+{
+  "module": "lido",
+  "algorithm": "SHA-256",
+  "files": {
+    "cliente-nitro/assets/css/lido.css": "eec822b261c673d37c4e75152800d6b5240958c9045461e85a0c9650e6e1c1e9",
+    "cliente-nitro/assets/js/lido-avatar-frames.js": "9031d2ea15b2e47e109c217f0debf4d50f039ce704bb35e5d7b702342d28b743",
+    "cliente-nitro/assets/js/lido-config.js": "9c0201a425fd390029da0ad33860f25f539321d9791a068ad17d0c68edd09c1e",
+    "cliente-nitro/assets/js/lido-dive-motion.js": "9a892917fbafb84c68bc66af1132ffa94ff3fa11ea9d1df92cd0569ed52cf20e",
+    "cliente-nitro/assets/js/lido-geometry.js": "02fd06457f21b04d857279333314b1002eaebf8c4bc1d2c4e560f2204b39b633",
+    "cliente-nitro/assets/js/lido-motion.js": "b1965fa37bc9bc95bf1e4ae0958f8e96e01bd6d396c69efa014f2ebc26044729",
+    "cliente-nitro/assets/js/lido-renderer.js": "274b130db15477cb8f059ac3126736e5c5a254d5f9876fc935f0ff08556963b8",
+    "cliente-nitro/assets/js/lido-sprites.js": "5ec41897f7ddde80fe9021537184e977e758b445bac14d71db305951532a7222",
+    "cliente-nitro/assets/js/lido-window.js": "c7f3a2e68488efe5a70566a86282e8f4d281cb8c252dd771dd5b16a08f436bbc",
+    "cliente-nitro/assets/js/lido.js": "924c28f89a72d3255ec6b8894376233de9c93efb0b06f54a9793f843272dc20f",
+    "cliente-nitro/assets/lido/atlas.png": "d3280f3cbd09e78dab13660a4169de2285928ada56a15b4527b8c0a70eeeee2c",
+    "cliente-nitro/assets/lido/manifest.json": "904fe0ba00e0ba8dc709bbed0062badc1a2060f801f2f38c78b251d5b3d603e2",
+    "cliente-nitro/assets/lido/thumbnail.png": "5d9994e476b9be63e10048728ecc171b638cabf6a780b553ddb4ce2b135c5e93",
+    "cms/lido-api.php": "601385b7ac218c164806429b1849451f0dc511261d3d513db06a64b73b4cef88",
+    "cms/world/engine/Lido.php": "83f9eddee660fc94905e680eff95c4c9d5f41be9a02d93d64a6d2434b4fbb2df",
+    "emulador/plugins/lido/build.ps1": "77f3f80f32a7d4718c6dbdcacbc873e19e8459f07c345f6f744265304ab570c8",
+    "emulador/plugins/lido/plugin.json": "e529827a0b93ae766edff6645c1e1daff72104dd1c9cb02c99b954cad0999df4",
+    "emulador/plugins/lido/src/com/hitty/lido/LidoDive.java": "a02dacae1860faacfcda4cef5832dffc8de267c35c25b64e99610ad4d98aa6d6",
+    "emulador/plugins/lido/src/com/hitty/lido/LidoGame.java": "2f1db64361a38bfbcc7ec256f083ffb4b185051b5d6830813a3bea07dbf500b7",
+    "emulador/plugins/lido/src/com/hitty/lido/LidoPlugin.java": "c0a63149ecbdd5e719e3bddfab27c3d041f3123de5af74f9e7b72ed43901a098",
+    "emulador/plugins/lido/src/com/hitty/lido/LidoTerrain.java": "800387f5d2d6c3b17d8d49e8becf253cc5a3669dfca98bca2157556f79265e8b"
+  },
+  "release_artifact": {
+    "release": "web-v2",
+    "archive": "hitty-arcturus.tar.gz",
+    "path": "Pack Habboworld/Arcturus EMU 3.5.4 FR 2025/plugins/HittyLido.jar",
+    "sha256": "785def76dc1e8306398320880b95f6f400cfb837e637187ff1c686b4c565461b"
+  },
+  "source_release": "web-v2"
+}

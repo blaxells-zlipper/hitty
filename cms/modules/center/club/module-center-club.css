@@ -1,0 +1,192 @@
+.moduleCenterClub {
+    height: 96%;
+    overflow: auto;
+    padding: 8px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.moduleCenterClubBoxBase {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.moduleCenterClubAvatarBox {
+    height: 80px;
+    width: 60%;
+    border-radius: 12px;
+    background: var(--grey-light);
+    overflow: hidden;
+    display: flex;
+}
+
+.moduleCenterClubAvatar {
+    margin-top: -30px;
+}
+
+.moduleCenterClubAvatarBoxLeft {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.moduleCenterClubAvatarBoxLeftTitle {
+    font-size: 135%;
+}
+
+.moduleCenterClubAvatarBoxLeftInfo {
+    font-size: 110%;
+}
+
+.moduleCenterClubButton {
+    height: 76px;
+    width: 40%;
+    background: #A1E477;
+    border-width: 0 0 4px 0;
+    border-style: solid;
+    border-color: rgba(0, 0, 0, 0.2);
+    border-radius: 13px 13px 13px 13px;
+    gap: 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: var(--white-forced);
+    text-shadow: rgb(103, 146, 76) 1px 0, rgb(103, 146, 76) -1px 0, rgb(103, 146, 76) 0 2px, rgb(103, 146, 76) -1px 0, rgb(103, 146, 76) 1px 1px, rgb(103, 146, 76) 0 -1px, rgb(103, 146, 76) 1px 2px, rgb(103, 146, 76) -1px -1px, rgb(103, 146, 76) 1px -1px, rgb(103, 146, 76) -1px 2px, rgb(103, 146, 76) -1px 1px;
+}
+
+.moduleCenterClubButton:hover {
+    opacity: 0.7;
+    cursor: pointer;
+}
+
+.moduleCenterClubButtonTextJoin {
+    font-size: 130%;
+}
+
+.moduleCenterClubButtonTextPrice {
+    display: flex;
+    font-size: 150%;
+    gap: 10px;
+    align-items: center;
+}
+
+.moduleCenterClubButtonTextPriceImage {
+    height: 22px;
+    width: 22px;
+    background: url(../../../assets/img/center/citycash_yellow.png) no-repeat;
+    background-size: contain;
+    image-rendering: pixelated;
+}
+
+.moduleCenterClubContainer {
+    margin-top: 4px;
+    gap: 12px;
+    flex-wrap: wrap;
+    display: flex;
+}
+
+.moduleCenterClubBubble {
+    height: 180px;
+    width: calc(33.333% - 8px);
+    background: var(--grey-light);
+    color: var(--black-text);
+    border-radius: 11px;
+    display: inline;
+    overflow: hidden;
+}
+
+.moduleCenterClubBubbleTitle {
+    font-size: 125%;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    margin-left: 10px;
+}
+
+.moduleCenterClubBubbleImageContainer {
+    display: flex;
+    justify-content: center;
+}
+
+.moduleCenterClubBubbleImageBox {
+    margin-top: 3px;
+    height: 70px;
+    width: 195px;
+    display: flex;
+    border-radius: 20px;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.moduleCenterClubBubbleImage {
+    height: 70px;
+    width: 198px;
+    image-rendering: pixelated;
+}
+
+.moduleCenterClubBubbleImage1 {
+    background: url(../../../assets/img/center/club/1.png);
+}
+
+.moduleCenterClubBubbleImage2 {
+    background: url(../../../assets/img/center/club/2.png);
+}
+
+.moduleCenterClubBubbleImage3 {
+    background: url(../../../assets/img/center/club/3.png);
+}
+
+.moduleCenterClubBubbleImage4 {
+    background: url(../../../assets/img/center/club/4.png);
+}
+
+.moduleCenterClubBubbleImage5 {
+    background: url(../../../assets/img/center/club/5.png?1);
+}
+
+.moduleCenterClubBubbleImage6 {
+    background: url(../../../assets/img/center/club/6.png);
+}
+
+.moduleCenterClubBubbleImage7 {
+    background: url(../../../assets/img/center/club/7.png);
+}
+
+.moduleCenterClubBubbleImage8 {
+    background: url(../../../assets/img/center/club/8.png);
+}
+
+.moduleCenterClubBubbleImage9 {
+    background: url(../../../assets/img/center/club/9.png);
+}
+
+.moduleCenterClubBubbleImage10 {
+    background: url(../../../assets/img/center/club/10.png);
+}
+
+.moduleCenterClubBubbleImage11 {
+    background: url(../../../assets/img/center/club/11.png);
+}
+
+.moduleCenterClubBubbleImage12 {
+    background: url(../../../assets/img/center/club/12.png);
+}
+
+.moduleCenterClubBubbleDescription {
+    margin-top: 5px;
+    padding: 0 8px;
+    display: flex;
+    align-items: center;
+}
+
+@media (min-width: 1330px) {
+    .webContainer .moduleCenterClubBubble {
+        width: calc(25% - 9px);
+    }
+}

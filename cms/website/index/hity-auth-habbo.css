@@ -1,0 +1,63 @@
+/* Guest portal: the client's Volter fonts, Habbo blue and yellow, paired themes. */
+@font-face{font-family:HityVolter;src:url('/assets/mobile/fonts/volter.ttf') format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:HityVolter;src:url('/assets/mobile/fonts/volter-bold.ttf') format('truetype');font-weight:700;font-display:swap}
+@font-face{font-family:HityInput;src:url('/assets/fonts/ubuntu-condensed.ttf') format('truetype');font-display:swap}
+.webBody.hityGuestPortal{--page:#d7eef4;--panel:#fffdf4;--surface:#e7f3f6;--image:#c4e5ec;--ink:#193e50;--muted:#506f7b;--line:#7faebc;--accent:#167da2;--header:#b8e4ee;--input:#fff;--shadow:#274c652b;margin:0!important;background:var(--page)!important;color:var(--ink);font-family:HityVolter,sans-serif;min-height:100svh}
+.black .webBody.hityGuestPortal{--page:#102633;--panel:#183b4c;--surface:#124154;--image:#0e2b3b;--ink:#f0f8fb;--muted:#b0d1dd;--line:#35677e;--accent:#76d3f0;--header:#205770;--input:#102e40;--shadow:#06182066}
+.hityGuestPortal::before{opacity:.22!important;filter:none}.black .hityGuestPortal::before{opacity:.19!important}
+.hityGuestPortal .webContainer{padding-bottom:0!important}.hityGuestPortal [hidden]{display:none!important}
+.webBody .hityMmoPage,.webBody .hityMmoPage *{box-sizing:border-box;line-height:1.5}
+.hityMmoPage{max-width:1300px;margin:0 auto;min-height:100svh;padding:18px 24px 24px;display:flex;flex-direction:column;justify-content:center;font:12px HityVolter,sans-serif}
+.hityMmoPage button,.hityMmoPage input{font:inherit}.hityMmoPage button{cursor:pointer;color:inherit}.hityMmoPage img{image-rendering:pixelated}
+.hityMmoPage button:focus-visible,.hityMmoPage a:focus-visible{outline:3px solid #e7b825;outline-offset:3px}
+.hityPortalTools{display:flex;justify-content:flex-end;margin-bottom:12px;height:30px}
+#authThemeToggle{display:flex;align-items:center;gap:8px;padding:4px 10px;border:1px solid var(--line);border-radius:4px;background:var(--panel);box-shadow:0 2px var(--shadow);font-size:10px;min-height:30px}
+#authThemeIcon{width:20px;height:20px}
+.hityMainGrid{display:grid;grid-template-columns:minmax(0,1.28fr) minmax(390px,.92fr);gap:24px;width:100%;height:min(700px,calc(100svh - 84px));min-height:560px}
+.hityShowcaseSide,.hityAuthSide{min-width:0;min-height:0}
+.hityWoWFrame{height:100%;border:2px solid var(--line);border-radius:6px;background:var(--panel);box-shadow:0 4px 0 var(--shadow),inset 0 1px #ffffff55;overflow:hidden}
+.hityShowcaseSide .hityWoWFrame{display:flex;flex-direction:column}
+.hityShowcaseHeader{display:flex;gap:12px;align-items:center;padding:18px 20px 16px;background:var(--header);border-bottom:2px solid var(--line);box-shadow:inset 0 2px #ffffff2b;flex-shrink:0}
+.hityShowcaseTitleBox{flex:1;min-width:0}.hityShowcaseTitleBox h1{margin:0 0 8px;font:bold 24px HityVolter,sans-serif;line-height:1.25;color:var(--ink)}
+.hityShowcaseTitleBox p{margin:0;font-size:10px;color:var(--muted)}.hityMmoEmblem{width:34px;height:34px}
+.hityShowcaseBody{padding:16px;display:flex;flex:1;min-height:0;flex-direction:column;gap:12px}
+.hitySceneDisplay{flex:1;min-height:0;display:flex;flex-direction:column;background:var(--image);border:1px solid var(--line);border-radius:3px;overflow:hidden}
+.webBody .hitySceneImage{width:100%;flex:1;height:0;min-height:120px;display:block;object-fit:contain;transition:opacity .15s ease}
+.hitySceneOverlay{padding:15px 16px;background:var(--surface);border-top:1px solid var(--line);flex-shrink:0}
+.hitySceneTag{display:block;color:var(--accent);font-size:9px;font-weight:bold;text-transform:uppercase;margin-bottom:7px}
+.hitySceneHeading{margin:0 0 8px;font:bold 16px HityVolter,sans-serif;line-height:1.4;color:var(--ink)}
+.hitySceneDesc{margin:0;font-size:10px;line-height:1.8!important;color:var(--muted)}
+.hitySceneThumbRow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px;flex-shrink:0}
+.hitySceneThumbBtn{min-width:0;display:flex;flex-direction:column;align-items:center;gap:6px;padding:9px 2px;border:1px solid var(--line);border-radius:3px;background:var(--surface);box-shadow:inset 0 1px #ffffff55,0 2px var(--shadow);font-size:9px!important;color:var(--muted)!important}
+.hitySceneThumbBtn:hover{border-color:var(--accent)}.hitySceneThumbBtn.active{background:#ffdc57;border-color:#b68721;color:#443006!important;box-shadow:inset 0 2px #fff0a2,0 2px #bd8c2266}
+.webBody .hitySceneThumbIcon{width:32px;height:26px;object-fit:cover;border-radius:2px}
+.hityAuthCard{display:flex;flex-direction:column}
+.hityAuthTabs{display:grid;grid-template-columns:1fr 1fr;gap:0;padding:0;background:var(--header);border-bottom:2px solid var(--line);flex-shrink:0}
+.hityTabBtn{display:flex;align-items:center;justify-content:center;gap:8px;padding:16px 8px;min-height:56px;border:0;background:transparent;font:bold 12px HityVolter,sans-serif!important;color:var(--muted)!important;box-shadow:inset 0 1px #ffffff33}
+.hityTabBtn img{width:21px;height:21px}.hityTabBtn.active{background:var(--panel);color:var(--ink)!important;box-shadow:inset 0 -4px #ffd747}.hityTabBtn:hover{color:var(--ink)!important}
+.hityAuthBody{display:flex;flex:1;min-height:0;flex-direction:column;justify-content:center;padding:24px 28px}
+.hityWelcomeSlideshow{margin:0 0 25px;display:flex;min-height:34px;align-items:center;justify-content:center}
+#authWelcomeText{margin:0;text-align:center;color:var(--accent);font:bold 12px HityVolter,sans-serif;opacity:1;transition:opacity .32s ease}
+#authWelcomeText.is-fading{opacity:0}
+.hityFormPanel{display:none}.hityFormPanel.active{display:block}
+.hityFormGroup{margin-bottom:18px}.hityFieldLabel{display:block;font:bold 10px HityVolter,sans-serif;color:var(--ink);margin:0 0 8px}
+.hityInputWrap{display:flex;align-items:center;gap:10px;min-height:48px;padding:0 12px;background:var(--input);border:1px solid var(--line);border-radius:3px;box-shadow:inset 0 2px var(--shadow)}
+.hityInputWrap:focus-within{border-color:var(--accent);outline:2px solid var(--accent);outline-offset:1px}
+.hityInput{width:100%;min-width:0;flex:1;border:0;outline:0;background:none;color:var(--ink);font:19px HityInput,sans-serif!important;min-height:46px;padding:8px 0}
+.hityInput::placeholder{color:var(--muted);opacity:.8}.hityInput:-webkit-autofill{-webkit-text-fill-color:var(--ink)}
+.hityInputIcon{width:22px;height:22px;object-fit:contain!important;flex:0 0 22px}
+.hityInputAvatar{width:36px;height:38px;flex:0 0 36px;background-size:64px 64px;background-position:center -9px;background-repeat:no-repeat;image-rendering:pixelated}
+.hityExtraRow{display:flex;justify-content:flex-end;margin:0 0 24px}.hityForgotLink,.hitySwitchFooter button{border:0;background:none;padding:0;font:10px HityVolter,sans-serif!important;color:var(--accent)!important;text-decoration:underline;text-underline-offset:3px}
+.hityMmoBtn{width:100%;display:flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:9px 10px;border:2px solid #ae801c;border-radius:4px;background:#ffd747;box-shadow:inset 0 3px #ffec92,inset 0 -3px #e5b82e,0 3px var(--shadow);color:#3b2b09!important;font:bold 12px HityVolter,sans-serif!important}
+.hityMmoBtn img{width:24px;height:24px}.hityMmoBtn:hover{background:#ffe377}.hityMmoBtn:active{transform:translateY(1px)}.hityBtnLoading{pointer-events:none;opacity:.65}
+.hitySwitchFooter{margin-top:24px;padding-top:18px;border-top:1px solid var(--line);font-size:9px;color:var(--muted);text-align:center}
+.hitySwitchFooter button{font-weight:bold!important;display:block;width:100%;margin-top:8px}
+.hityRegisterIntro{margin:0 0 17px;color:var(--muted);text-align:center;font-size:10px}
+.hityCheckboxRow{display:flex;align-items:flex-start;gap:8px;margin:0 0 20px;color:var(--muted);font-size:9px;line-height:1.7!important}
+.hityCheckboxRow input{width:15px;height:15px;margin:0;accent-color:#1785a4;flex:0 0 15px}.hityCheckboxRow a{color:var(--accent)!important;text-decoration:underline!important}
+.hityAuthAlert{display:none;padding:10px 12px;border-radius:3px;margin:0 0 16px;font-size:10px;border:1px solid}.hityAuthAlert.error{background:#ffe5db;color:#87311f;border-color:#bd6c50}.hityAuthAlert.success{background:#d3f2d9;color:#245d36;border-color:#62a575}
+@media(max-height:780px) and (min-width:901px){.hityShowcaseHeader{padding:14px 18px}.hityShowcaseTitleBox h1{font-size:20px}.hityAuthBody{padding:18px 24px}.hityWelcomeSlideshow{margin-bottom:16px;min-height:28px}.hityFormGroup{margin-bottom:13px}.hityInputWrap{min-height:44px}.hityInput{min-height:42px}.hitySwitchFooter{margin-top:18px;padding-top:13px}.hityExtraRow{margin-bottom:18px}.hityRegisterIntro{margin-bottom:13px}.hitySceneOverlay{padding:12px 14px}.hityCheckboxRow{margin-bottom:15px}}
+@media(max-width:1100px){.hityMmoPage{padding-left:16px;padding-right:16px}.hityMainGrid{grid-template-columns:minmax(0,1.1fr) minmax(350px,.9fr);gap:18px}.hityAuthBody{padding-left:20px;padding-right:20px}.hityShowcaseTitleBox h1{font-size:20px}.hitySceneHeading{font-size:14px}.hityShowcaseHeader{padding:14px}.hitySceneThumbRow{gap:5px}.hityTabBtn{font-size:11px!important}}
+@media(max-width:900px){.hityMmoPage{justify-content:flex-start;padding-top:14px}.hityMainGrid{height:auto;min-height:0;grid-template-columns:1fr;max-width:580px;margin:0 auto;gap:16px}.hityPortalTools{max-width:580px;width:100%;margin:0 auto 12px}.hityAuthSide{order:-1}.hityAuthBody{padding:20px 24px}.hityWelcomeSlideshow{margin-bottom:18px}.webBody .hitySceneImage{height:210px;flex:none;min-height:0}.hityShowcaseBody{padding:12px}.hityShowcaseHeader{padding:14px}.hitySceneHeading{font-size:14px}.hitySceneOverlay{padding:12px}.hitySceneDesc{font-size:9px}.hityTabBtn{font-size:12px!important}}
+@media(max-width:420px){.hityMmoPage{padding-left:10px;padding-right:10px}.hityAuthBody{padding:18px}.hityTabBtn{font-size:10px!important;gap:5px;padding:13px 6px;min-height:48px}.hityShowcaseTitleBox h1{font-size:18px}.hityShowcaseTitleBox p{font-size:9px}.hityMmoEmblem{width:28px;height:28px}.hitySceneThumbBtn{font-size:8px!important;padding:7px 0;gap:4px}.webBody .hitySceneThumbIcon{width:25px;height:23px}.hitySceneThumbRow{gap:4px}.hityInput{font-size:18px!important}}
+@media(prefers-reduced-motion:reduce){#authWelcomeText,.hitySceneImage{transition:none!important}}

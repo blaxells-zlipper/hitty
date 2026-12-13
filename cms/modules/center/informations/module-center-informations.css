@@ -1,0 +1,162 @@
+.moduleCenterInformation {
+    height: 96%;
+    overflow: auto;
+    padding: 10px 12px 6px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.moduleCenterInformationBanner {
+    height: 110px;
+    width: 100%;
+    border-radius: 18px;
+    background: #0a7ee1;
+    color: var(--white-forced);
+    display: flex;
+    align-items: center;
+}
+
+.moduleCenterInformationBannerText {
+    padding: 10px;
+}
+
+.moduleCenterInformationPackDisplay {
+    display: flex;
+    gap: 10px;
+}
+
+.moduleCenterInformationPack {
+    width: calc(50% - 24px);
+    height: auto;
+    border-radius: 20px;
+    border: 2px solid var(--grey-contour);
+    padding: 8px;
+    display: flex;
+    gap: 5px;
+    flex-direction: column;
+}
+
+.moduleCenterInformationPackTitle {
+    font-size: 19px
+}
+
+.moduleCenterInformationPackBonus {
+    height: auto;
+    display: flex;
+    justify-content: flex-start;
+}
+
+.moduleCenterInformationPackBonusContainer {
+    padding: 0 6px;
+    background: #f5cb66;
+    border-radius: 4px;
+    color: #fff;
+}
+
+.moduleCenterInformationPackContainer {
+    display: flex;
+    height: 100%;
+    gap: 9px;
+}
+
+.moduleCenterInformationPackImage {
+    margin-top: 3px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    overflow: hidden;
+    height: 110px;
+    width: 240px;
+    background: #d9d9d9;
+    border-radius: 8px;
+}
+
+.moduleCenterInformationPackButton {
+    margin-top: 10px;
+    height: 44px;
+    border-radius: 12px;
+    border-bottom: 4px solid rgba(0, 0, 0, .15);
+    background: #A1E477;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-size: 130%;
+    color: var(--white-forced);
+    text-shadow: 1px 0 #67924c, -1px 0 #67924c, 0 2px #67924c, -1px 0 #67924c, 1px 1px #67924c, 0 -1px #67924c, 1px 2px #67924c, -1px -1px #67924c, 1px -1px #67924c, -1px 2px #67924c, -1px 1px #67924c;
+}
+
+.moduleCenterInformationPackButton:hover {
+    opacity: 0.7;
+    cursor: pointer;
+}
+
+.moduleCenterInformationPackButtonDisplay {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.moduleCenterInformationPackCitycashIcon {
+    height: 22px;
+    width: 22px;
+    background: url(../../../assets/img/center/citycash_yellow.png) no-repeat;
+    background-size: contain;
+    image-rendering: pixelated;
+}
+
+.moduleCenterInformationPackDiamondsIcon {
+    height: 26px;
+    width: 28px;
+    background: url(../../../assets/img/center/diamonds.png) no-repeat;
+    background-size: contain;
+    image-rendering: pixelated;
+}
+
+.moduleCenterInformationContainer {
+    display: flex;
+    gap: 15px;
+}
+
+.moduleCenterInformationBox {
+    height: auto;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.moduleCenterInformationBubbleTitle {
+    display: flex;
+    align-items: center;
+    font-size: 130%;
+}
+
+.moduleCenterInformationBubble {
+    height: 50px;
+    width: 100%;
+    background: var(--grey-light);
+    border-radius: 12px;
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.moduleCenterInformationImage {
+    width: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 0 0 12px;
+}
+
+.moduleCenterInformationDisplay {
+    width: calc(100% - 50px);
+    display: flex;
+    flex-direction: column;
+}
+
+.moduleCenterInformationTitle {
+    font-size: 125%;
+}

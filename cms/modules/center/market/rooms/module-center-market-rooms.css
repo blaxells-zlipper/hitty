@@ -1,0 +1,141 @@
+.moduleCenterMarketRoom {
+    height: 100%;
+    width: 100%;
+    background: var(--white);
+    overflow-y: auto;
+    margin-top: 10px;
+}
+
+.moduleCenterMarketRoomContainer {
+    height: 98%;
+    margin-left: 12px;
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.moduleCenterMarketRoomBubbles {
+    width: calc(50% - 10px);
+    height: 160px;
+    background: var(--grey);
+    border-radius: 17px;
+}
+
+.moduleCenterMarketRoomBubbles:hover {
+    opacity: 0.7;
+    cursor: pointer;
+}
+
+.moduleCenterMarketRoomTitleBox {
+    height: 30px;
+}
+
+.moduleCenterMarketRoomTitle {
+    font-size: 120%;
+    color: #878787;
+    margin-left: 15px;
+    width: 300px;
+    margin-top: 10px;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+}
+
+.moduleCenterMarketRoomImageBox {
+    height: 115px;
+    display: flex;
+}
+
+.moduleCenterMarketRoomImageBoxContainer {
+    width: 40%;
+}
+
+.moduleCenterMarketRoomImage {
+    margin-left: 15px;
+    overflow: hidden;
+    height: 110px;
+    width: 110px;
+    background: rgb(217, 217, 217);
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.moduleCenterMarketRoomInfoBox {
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+}
+
+.moduleCenterMarketRoomInfoBoxLike {
+    display: flex;
+    align-items: center;
+    margin-left: 10px;
+}
+
+.moduleCenterMarketRoomLikeIcon {
+    width: 20px;
+    height: 22px;
+    background: url(../../../../assets/img/profile/like.png) no-repeat;
+}
+
+.moduleCenterMarketRoomLikeText {
+    font-size: 115%;
+    margin-left: 12px;
+}
+
+.moduleCenterMarketRoomInfoBoxUsername {
+    margin-top: 6px;
+    display: flex;
+    align-items: center;
+    margin-left: 4px
+}
+
+.moduleCenterMarketRoomProfileIcon {
+    height: 30px;
+    width: 30px;
+    background: url(../../../../assets/img/center/icon_market_player.png) no-repeat;
+}
+
+.moduleCenterMarketRoomProfileText {
+    font-size: 115%;
+    margin-left: 6px;
+}
+
+.moduleCenterMarketRoomButtonCarry {
+    margin-top: 8px;
+    margin-left: 5px;
+    height: 38px;
+    width: 91%;
+    background: #77b7e4;
+    border-width: 1px 0 4px 0;
+    border-style: solid;
+    border-color: rgba(0, 0, 0, 0.2);
+    border-radius: 13px 13px 13px 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.moduleCenterMarketRoomButtonCarryIcon {
+    height: 24px;
+    width: 24px;
+    background: url(../../../../assets/img/center/diamonds24.png) no-repeat;
+    background-size: contain;
+}
+
+.moduleCenterMarketRoomButtonCarryText {
+    margin-left: 8px;
+    font-size: 125%;
+    color: var(--white-forced);
+    text-shadow: rgb(50 108 149) 1px 0px, rgb(50 108 149) -1px 0px, rgb(50 108 149) 0px 2px, rgb(50 108 149) -1px 0px, rgb(50 108 149) 1px 1px, rgb(50 108 149) 0px -1px, rgb(50 108 149) 1px 2px, rgb(50 108 149) -1px -1px, rgb(50 108 149) 1px -1px, rgb(50 108 149) -1px 2px, rgb(50 108 149) -1px 1px;
+}
+
+@media (min-width: 1330px) {
+    .webContainer .moduleCenterMarketRoomBubbles {
+        width: calc(33% - 8px);
+    }
+}

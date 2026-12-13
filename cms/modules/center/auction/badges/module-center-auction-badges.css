@@ -1,0 +1,208 @@
+.moduleCenterAuctionBadge {
+    background: var(--white);
+    overflow: auto;
+    margin-top: 12px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 0 12px;
+    column-gap: 12px;
+    position: relative;
+}
+
+.websiteOnClient .moduleCenterAuctionBadge {
+    height: 578px;
+}
+
+.moduleCenterAuctionBadgeBubble {
+    position: relative;
+    width: 100%;
+    height: 210px;
+    border-radius: 12px;
+    background: var(--grey);
+    margin-bottom: 12px;
+}
+
+.moduleCenterAuctionBadgeTitleBox {
+    height: 40px;
+}
+
+.moduleCenterAuctionBadgeIcon {
+    height: 23px;
+    width: 23px;
+    position: absolute;
+    border-radius: 50%;
+    background: rgb(217, 217, 217);
+    padding: 3px;
+    top: 7px;
+    left: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.moduleCenterMAuctionRareTitle {
+    position: absolute;
+    font-size: 120%;
+    left: 45px;
+    width: 160px;
+    top: 8px;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+}
+
+.moduleCenterAuctionBadgeContainerBox {
+    height: 170px;
+    display: flex;
+}
+
+.moduleCenterAuctionBadgeContainerBoxLeft {
+    width: 37%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.moduleCenterAuctionBadgePicture {
+    image-rendering: pixelated;
+    scale: 2;
+}
+
+.moduleCenterAuctionBadgeContainerBoxRight {
+    width: 63%;
+}
+
+.moduleCenterAuctionBadgeBoxValueEco {
+    margin-top: 2px;
+    height: 34px;
+    width: 95%;
+    background: rgb(217, 217, 217);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 5px;
+}
+
+.moduleCenterAuctionBadgeValueEcoText {
+    color: #929292;
+    font-size: 105%;
+    margin-left: 12px;
+}
+
+.moduleCenterAuctionBadgeValueEcoIcon {
+    height: 22px;
+    width: 22px;
+    margin-right: 8px;
+    margin-left: auto;
+    background: url(../../../../assets/img/center/diamonds.png) 0 0 / contain no-repeat;
+}
+
+.moduleCenterAuctionBadgeValueEcoPrice {
+    color: var(--black-forced);
+    font-size: 124%;
+    margin-right: 10px;
+}
+
+.moduleCenterAuctionBadgeBoxTime {
+    height: 34px;
+    width: 95%;
+    border-radius: 8px;
+    display: flex;
+    margin-bottom: 5px;
+    flex-direction: column;
+}
+
+.moduleCenterAuctionBadgeBoxTimeText {
+    position: absolute;
+    margin-top: 5px;
+    margin-left: 10px;
+    width: 150px;
+    height: 20px;
+    font-size: 118%;
+    color: #392317;
+}
+
+.moduleCenterAuctionBadgeBoxTimeIcon {
+    position: absolute;
+    height: 24px;
+    width: 24px;
+    margin-top: 4px;
+    left: auto;
+    right: 18px;
+    background: url(../../../../assets/img/center/time.png);
+    image-rendering: pixelated;
+}
+
+.moduleCenterAuctionBadgeBoxTimeHeader {
+    height: 17px;
+    background: #FFCD00;
+    border-radius: 8px 8px 0 0;
+}
+
+
+.moduleCenterAuctionBadgeBoxTimeFooter {
+    height: 17px;
+    background: #FFE700;
+    border-radius: 0 0 8px 8px;
+}
+
+.moduleCenterAuctionBadgeValuesBox {
+    height: 34px;
+    width: 95%;
+    background-color: var(--white);
+    border-radius: 8px 8px 0 0;
+    display: flex;
+    align-items: center;
+}
+
+.moduleCenterAuctionBadgeValuesText {
+    color: #929292;
+    font-size: 110%;
+    margin-left: 12px;
+}
+
+.moduleCenterAuctionBadgeValuesIcon {
+    height: 22px;
+    width: 22px;
+    margin-right: 2px;
+    margin-left: auto;
+    background: url(../../../../assets/img/center/diamonds.png) 0 0 / contain no-repeat;
+}
+
+.moduleCenterAuctionBadgeValuesPrice {
+    font-size: 120%;
+    margin-right: 5px;
+}
+
+.moduleCenterAuctionBadgeAuctionBox {
+    position: relative;
+    width: 95%;
+    height: 44px;
+    background: #A1E477;
+    border-width: 1px 0 4px 0;
+    border-style: solid;
+    border-color: rgba(0, 0, 0, 0.2);
+    border-radius: 0 0 13px 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.moduleCenterAuctionBadgeAuctionBox:hover {
+    opacity: 0.7;
+    cursor: pointer;
+}
+
+.moduleCenterAuctionBadgeAuctionPrice {
+    font-size: 130%;
+    color: white;
+    margin-left: 8px;
+    text-shadow: 1px 0 #67924c, -1px 0 #67924c, 0 2px #67924c, -1px 0 #67924c, 1px 1px #67924c, 0 -1px #67924c, 1px 2px #67924c, -1px -1px #67924c, 1px -1px #67924c, -1px 2px #67924c, -1px 1px #67924c;
+}
+
+@media (min-width: 1330px) {
+    .webContainer .moduleCenterAuctionBadge {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}

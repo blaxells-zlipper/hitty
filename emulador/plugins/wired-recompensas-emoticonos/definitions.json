@@ -1,0 +1,2496 @@
+{
+    "collections": [
+        {
+            "id": 5,
+            "name": "duck",
+            "reward_id": 38,
+            "cost_credits": 0,
+            "cost_points": 0,
+            "points_type": 0
+        },
+        {
+            "id": 6,
+            "name": "duck2",
+            "reward_id": 49,
+            "cost_credits": 0,
+            "cost_points": 0,
+            "points_type": 0
+        },
+        {
+            "id": 7,
+            "name": "frank",
+            "reward_id": 60,
+            "cost_credits": 0,
+            "cost_points": 0,
+            "points_type": 0
+        },
+        {
+            "id": 8,
+            "name": "toast",
+            "reward_id": 71,
+            "cost_credits": 50,
+            "cost_points": 50,
+            "points_type": 5
+        },
+        {
+            "id": 9,
+            "name": "zombie",
+            "reward_id": 82,
+            "cost_credits": 0,
+            "cost_points": 0,
+            "points_type": 0
+        }
+    ],
+    "icons": [
+        {
+            "id": 28,
+            "collection_id": 5,
+            "name": "duck_duck",
+            "cost_credits": 0,
+            "cost_points": 0,
+            "points_type": 0,
+            "available": 1,
+            "default_owned": 1
+        },
+        {
+            "id": 29,
+            "collection_id": 5,
+            "name": "duck_happy",
+            "cost_credits": 0,
+            "cost_points": 0,
+            "points_type": 0,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 30,
+            "collection_id": 5,
+            "name": "duck_sad",
+            "cost_credits": 0,
+            "cost_points": 0,
+            "points_type": 0,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 31,
+            "collection_id": 5,
+            "name": "duck_shock",
+            "cost_credits": 0,
+            "cost_points": 0,
+            "points_type": 0,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 32,
+            "collection_id": 5,
+            "name": "duck_think",
+            "cost_credits": 0,
+            "cost_points": 0,
+            "points_type": 0,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 33,
+            "collection_id": 5,
+            "name": "duck_nohear",
+            "cost_credits": 0,
+            "cost_points": 0,
+            "points_type": 0,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 34,
+            "collection_id": 5,
+            "name": "duck_nosee",
+            "cost_credits": 0,
+            "cost_points": 0,
+            "points_type": 0,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 35,
+            "collection_id": 5,
+            "name": "duck_nosay",
+            "cost_credits": 0,
+            "cost_points": 0,
+            "points_type": 0,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 36,
+            "collection_id": 5,
+            "name": "duck_angel",
+            "cost_credits": 0,
+            "cost_points": 0,
+            "points_type": 0,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 37,
+            "collection_id": 5,
+            "name": "duck_devil",
+            "cost_credits": 0,
+            "cost_points": 0,
+            "points_type": 0,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 38,
+            "collection_id": 5,
+            "name": "duck_spinning",
+            "cost_credits": 0,
+            "cost_points": 0,
+            "points_type": 0,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 39,
+            "collection_id": 6,
+            "name": "duck_cool",
+            "cost_credits": 0,
+            "cost_points": 0,
+            "points_type": 0,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 40,
+            "collection_id": 6,
+            "name": "duck_pleased",
+            "cost_credits": 0,
+            "cost_points": 0,
+            "points_type": 0,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 41,
+            "collection_id": 6,
+            "name": "duck_laughing",
+            "cost_credits": 0,
+            "cost_points": 0,
+            "points_type": 0,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 42,
+            "collection_id": 6,
+            "name": "duck_grimace",
+            "cost_credits": 0,
+            "cost_points": 0,
+            "points_type": 0,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 43,
+            "collection_id": 6,
+            "name": "duck_devious",
+            "cost_credits": 0,
+            "cost_points": 0,
+            "points_type": 0,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 44,
+            "collection_id": 6,
+            "name": "duck_metal",
+            "cost_credits": 0,
+            "cost_points": 0,
+            "points_type": 0,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 45,
+            "collection_id": 6,
+            "name": "duck_pleading",
+            "cost_credits": 0,
+            "cost_points": 0,
+            "points_type": 0,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 46,
+            "collection_id": 6,
+            "name": "duck_silly",
+            "cost_credits": 0,
+            "cost_points": 0,
+            "points_type": 0,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 47,
+            "collection_id": 6,
+            "name": "duck_wink",
+            "cost_credits": 0,
+            "cost_points": 0,
+            "points_type": 0,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 48,
+            "collection_id": 6,
+            "name": "duck_party",
+            "cost_credits": 0,
+            "cost_points": 0,
+            "points_type": 0,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 49,
+            "collection_id": 6,
+            "name": "duck_love",
+            "cost_credits": 0,
+            "cost_points": 0,
+            "points_type": 0,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 50,
+            "collection_id": 7,
+            "name": "frank_frank",
+            "cost_credits": 0,
+            "cost_points": 0,
+            "points_type": 0,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 51,
+            "collection_id": 7,
+            "name": "frank_smile",
+            "cost_credits": 0,
+            "cost_points": 0,
+            "points_type": 0,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 52,
+            "collection_id": 7,
+            "name": "frank_happy",
+            "cost_credits": 0,
+            "cost_points": 0,
+            "points_type": 0,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 53,
+            "collection_id": 7,
+            "name": "frank_sad",
+            "cost_credits": 0,
+            "cost_points": 0,
+            "points_type": 0,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 54,
+            "collection_id": 7,
+            "name": "frank_scared",
+            "cost_credits": 0,
+            "cost_points": 0,
+            "points_type": 0,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 55,
+            "collection_id": 7,
+            "name": "frank_surprised",
+            "cost_credits": 0,
+            "cost_points": 0,
+            "points_type": 0,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 56,
+            "collection_id": 7,
+            "name": "frank_thinking",
+            "cost_credits": 0,
+            "cost_points": 0,
+            "points_type": 0,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 57,
+            "collection_id": 7,
+            "name": "frank_silly",
+            "cost_credits": 0,
+            "cost_points": 0,
+            "points_type": 0,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 58,
+            "collection_id": 7,
+            "name": "frank_relief",
+            "cost_credits": 0,
+            "cost_points": 0,
+            "points_type": 0,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 59,
+            "collection_id": 7,
+            "name": "frank_wink",
+            "cost_credits": 0,
+            "cost_points": 0,
+            "points_type": 0,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 60,
+            "collection_id": 7,
+            "name": "frank_stareyes",
+            "cost_credits": 0,
+            "cost_points": 0,
+            "points_type": 0,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 61,
+            "collection_id": 8,
+            "name": "toast_toast",
+            "cost_credits": 5,
+            "cost_points": 5,
+            "points_type": 5,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 62,
+            "collection_id": 8,
+            "name": "toast_happy",
+            "cost_credits": 5,
+            "cost_points": 5,
+            "points_type": 5,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 63,
+            "collection_id": 8,
+            "name": "toast_cute",
+            "cost_credits": 5,
+            "cost_points": 5,
+            "points_type": 5,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 64,
+            "collection_id": 8,
+            "name": "toast_wink",
+            "cost_credits": 5,
+            "cost_points": 5,
+            "points_type": 5,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 65,
+            "collection_id": 8,
+            "name": "toast_sad",
+            "cost_credits": 5,
+            "cost_points": 5,
+            "points_type": 5,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 66,
+            "collection_id": 8,
+            "name": "toast_cry",
+            "cost_credits": 5,
+            "cost_points": 5,
+            "points_type": 5,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 67,
+            "collection_id": 8,
+            "name": "toast_grumpy",
+            "cost_credits": 5,
+            "cost_points": 5,
+            "points_type": 5,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 68,
+            "collection_id": 8,
+            "name": "toast_sleep",
+            "cost_credits": 5,
+            "cost_points": 5,
+            "points_type": 5,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 69,
+            "collection_id": 8,
+            "name": "toast_shock",
+            "cost_credits": 5,
+            "cost_points": 5,
+            "points_type": 5,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 70,
+            "collection_id": 8,
+            "name": "toast_flustered",
+            "cost_credits": 5,
+            "cost_points": 5,
+            "points_type": 5,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 71,
+            "collection_id": 8,
+            "name": "toast_fine",
+            "cost_credits": 0,
+            "cost_points": 0,
+            "points_type": 0,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 72,
+            "collection_id": 9,
+            "name": "zombie_zombie",
+            "cost_credits": 0,
+            "cost_points": 0,
+            "points_type": 0,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 73,
+            "collection_id": 9,
+            "name": "zombie_glee",
+            "cost_credits": 0,
+            "cost_points": 0,
+            "points_type": 0,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 74,
+            "collection_id": 9,
+            "name": "zombie_dizzy",
+            "cost_credits": 0,
+            "cost_points": 0,
+            "points_type": 0,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 75,
+            "collection_id": 9,
+            "name": "zombie_hungry",
+            "cost_credits": 0,
+            "cost_points": 0,
+            "points_type": 0,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 76,
+            "collection_id": 9,
+            "name": "zombie_rage",
+            "cost_credits": 0,
+            "cost_points": 0,
+            "points_type": 0,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 77,
+            "collection_id": 9,
+            "name": "zombie_terror",
+            "cost_credits": 0,
+            "cost_points": 0,
+            "points_type": 0,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 78,
+            "collection_id": 9,
+            "name": "zombie_panic",
+            "cost_credits": 0,
+            "cost_points": 0,
+            "points_type": 0,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 79,
+            "collection_id": 9,
+            "name": "zombie_melt",
+            "cost_credits": 0,
+            "cost_points": 0,
+            "points_type": 0,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 80,
+            "collection_id": 9,
+            "name": "zombie_nobrain",
+            "cost_credits": 0,
+            "cost_points": 0,
+            "points_type": 0,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 81,
+            "collection_id": 9,
+            "name": "zombie_bandage",
+            "cost_credits": 0,
+            "cost_points": 0,
+            "points_type": 0,
+            "available": 1,
+            "default_owned": 0
+        },
+        {
+            "id": 82,
+            "collection_id": 9,
+            "name": "zombie_whack",
+            "cost_credits": 0,
+            "cost_points": 0,
+            "points_type": 0,
+            "available": 1,
+            "default_owned": 0
+        }
+    ],
+    "tracks": [
+        {
+            "id": "introduction",
+            "theme": "blue",
+            "sort_order": 0,
+            "starts_at": null,
+            "ends_at": null,
+            "has_premium": 1,
+            "premium_task_points_boost": 1.5,
+            "premium_instant_points": 25,
+            "premium_cost_diamonds": 0,
+            "premium_cost_credits": 25,
+            "enabled": 1
+        },
+        {
+            "id": "habboween2026",
+            "theme": "red",
+            "sort_order": 1,
+            "starts_at": null,
+            "ends_at": null,
+            "has_premium": 1,
+            "premium_task_points_boost": 1.2,
+            "premium_instant_points": 0,
+            "premium_cost_diamonds": 75,
+            "premium_cost_credits": 75,
+            "enabled": 1
+        }
+    ],
+    "tasks": [
+        {
+            "track_id": "habboween2026",
+            "id": "start_campaign",
+            "action_type": "custom_wired_action",
+            "parameter": "",
+            "premium": 0,
+            "sort_order": 1
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "game1",
+            "action_type": "custom_wired_action",
+            "parameter": "",
+            "premium": 0,
+            "sort_order": 2
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "game2",
+            "action_type": "custom_wired_action",
+            "parameter": "",
+            "premium": 0,
+            "sort_order": 3
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "game3",
+            "action_type": "custom_wired_action",
+            "parameter": "",
+            "premium": 0,
+            "sort_order": 4
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "game4",
+            "action_type": "custom_wired_action",
+            "parameter": "",
+            "premium": 0,
+            "sort_order": 5
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "finish_campaign",
+            "action_type": "custom_wired_action",
+            "parameter": "",
+            "premium": 0,
+            "sort_order": 6
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "find_frogs",
+            "action_type": "custom_wired_action",
+            "parameter": "",
+            "premium": 0,
+            "sort_order": 7
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "grow_plants",
+            "action_type": "custom_wired_action",
+            "parameter": "",
+            "premium": 0,
+            "sort_order": 8
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "greenhouse",
+            "action_type": "custom_wired_action",
+            "parameter": "",
+            "premium": 0,
+            "sort_order": 9
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "scratch_pets",
+            "action_type": "pet_respect",
+            "parameter": "",
+            "premium": 0,
+            "sort_order": 10
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "feed_pets",
+            "action_type": "pet_eat",
+            "parameter": "",
+            "premium": 0,
+            "sort_order": 11
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "level_pets",
+            "action_type": "pet_level",
+            "parameter": "",
+            "premium": 0,
+            "sort_order": 12
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "pet_visit",
+            "action_type": "pet_other_users_room",
+            "parameter": "",
+            "premium": 0,
+            "sort_order": 13
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "hween_outfit",
+            "action_type": "change_figure",
+            "parameter": "",
+            "premium": 0,
+            "sort_order": 14
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "plant_mnstr",
+            "action_type": "plant_monster_plant",
+            "parameter": "",
+            "premium": 0,
+            "sort_order": 15
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "treat_mnstr",
+            "action_type": "treat_monster_plant",
+            "parameter": "",
+            "premium": 0,
+            "sort_order": 16
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "breed_mnstr",
+            "action_type": "breed_monster_plant",
+            "parameter": "",
+            "premium": 0,
+            "sort_order": 17
+        },
+        {
+            "track_id": "introduction",
+            "id": "chat_with_users",
+            "action_type": "chat_with_someone",
+            "parameter": "",
+            "premium": 0,
+            "sort_order": 1
+        },
+        {
+            "track_id": "introduction",
+            "id": "visit_rooms",
+            "action_type": "enter_other_users_room",
+            "parameter": "",
+            "premium": 0,
+            "sort_order": 2
+        },
+        {
+            "track_id": "introduction",
+            "id": "place_furniture",
+            "action_type": "place_item",
+            "parameter": "",
+            "premium": 0,
+            "sort_order": 3
+        },
+        {
+            "track_id": "introduction",
+            "id": "give_respect",
+            "action_type": "give_respect",
+            "parameter": "",
+            "premium": 0,
+            "sort_order": 4
+        },
+        {
+            "track_id": "introduction",
+            "id": "buy_catalog_furni",
+            "action_type": "buy_from_catalogue",
+            "parameter": "",
+            "premium": 0,
+            "sort_order": 5
+        },
+        {
+            "track_id": "introduction",
+            "id": "change_motto",
+            "action_type": "change_motto",
+            "parameter": "",
+            "premium": 0,
+            "sort_order": 6
+        },
+        {
+            "track_id": "introduction",
+            "id": "change_outfit",
+            "action_type": "change_figure",
+            "parameter": "",
+            "premium": 0,
+            "sort_order": 7
+        },
+        {
+            "track_id": "introduction",
+            "id": "close_love_lock",
+            "action_type": "friend_furni_locked",
+            "parameter": "",
+            "premium": 0,
+            "sort_order": 8
+        },
+        {
+            "track_id": "introduction",
+            "id": "create_room",
+            "action_type": "create_room",
+            "parameter": "",
+            "premium": 0,
+            "sort_order": 9
+        },
+        {
+            "track_id": "introduction",
+            "id": "dance_in_room",
+            "action_type": "dance",
+            "parameter": "",
+            "premium": 0,
+            "sort_order": 10
+        },
+        {
+            "track_id": "introduction",
+            "id": "feed_pet",
+            "action_type": "pet_eat",
+            "parameter": "",
+            "premium": 0,
+            "sort_order": 11
+        },
+        {
+            "track_id": "introduction",
+            "id": "follow_friend",
+            "action_type": "follow_friend",
+            "parameter": "",
+            "premium": 0,
+            "sort_order": 12
+        },
+        {
+            "track_id": "introduction",
+            "id": "go_swimming",
+            "action_type": "swim",
+            "parameter": "",
+            "premium": 0,
+            "sort_order": 13
+        },
+        {
+            "track_id": "introduction",
+            "id": "grab_drink",
+            "action_type": "find_hand_item",
+            "parameter": "",
+            "premium": 0,
+            "sort_order": 14
+        },
+        {
+            "track_id": "introduction",
+            "id": "level_pet",
+            "action_type": "pet_level",
+            "parameter": "",
+            "premium": 0,
+            "sort_order": 15
+        },
+        {
+            "track_id": "introduction",
+            "id": "make_friends",
+            "action_type": "request_friend",
+            "parameter": "",
+            "premium": 0,
+            "sort_order": 16
+        },
+        {
+            "track_id": "introduction",
+            "id": "move_furniture",
+            "action_type": "move_item",
+            "parameter": "",
+            "premium": 0,
+            "sort_order": 17
+        },
+        {
+            "track_id": "introduction",
+            "id": "pet_a_pet",
+            "action_type": "pet_respect",
+            "parameter": "",
+            "premium": 0,
+            "sort_order": 18
+        },
+        {
+            "track_id": "introduction",
+            "id": "publish_picture",
+            "action_type": "publish_picture",
+            "parameter": "",
+            "premium": 0,
+            "sort_order": 20
+        },
+        {
+            "track_id": "introduction",
+            "id": "replenish_respect",
+            "action_type": "replenish_respect",
+            "parameter": "",
+            "premium": 0,
+            "sort_order": 21
+        },
+        {
+            "track_id": "introduction",
+            "id": "rotate_furniture",
+            "action_type": "rotate_item",
+            "parameter": "",
+            "premium": 0,
+            "sort_order": 22
+        },
+        {
+            "track_id": "introduction",
+            "id": "send_messenger_invite",
+            "action_type": "send_messenger_invite",
+            "parameter": "",
+            "premium": 0,
+            "sort_order": 23
+        },
+        {
+            "track_id": "introduction",
+            "id": "send_messenger_message",
+            "action_type": "send_messenger_message",
+            "parameter": "",
+            "premium": 0,
+            "sort_order": 24
+        },
+        {
+            "track_id": "introduction",
+            "id": "set_relationship_status",
+            "action_type": "set_relationship_status",
+            "parameter": "",
+            "premium": 0,
+            "sort_order": 25
+        },
+        {
+            "track_id": "introduction",
+            "id": "use_furniture",
+            "action_type": "switch_item_state",
+            "parameter": "",
+            "premium": 0,
+            "sort_order": 26
+        },
+        {
+            "track_id": "introduction",
+            "id": "use_habbicon",
+            "action_type": "use_habbicon",
+            "parameter": "",
+            "premium": 0,
+            "sort_order": 27
+        },
+        {
+            "track_id": "introduction",
+            "id": "use_teleport",
+            "action_type": "teleport",
+            "parameter": "",
+            "premium": 0,
+            "sort_order": 28
+        },
+        {
+            "track_id": "introduction",
+            "id": "wave_at_user",
+            "action_type": "wave",
+            "parameter": "",
+            "premium": 0,
+            "sort_order": 29
+        },
+        {
+            "track_id": "introduction",
+            "id": "wear_badge",
+            "action_type": "wear_badge",
+            "parameter": "",
+            "premium": 0,
+            "sort_order": 30
+        }
+    ],
+    "levels": [
+        {
+            "track_id": "habboween2026",
+            "task_id": "breed_mnstr",
+            "level": 1,
+            "required_count": 1,
+            "points_reward": 100,
+            "premium": 0
+        },
+        {
+            "track_id": "habboween2026",
+            "task_id": "feed_pets",
+            "level": 1,
+            "required_count": 1,
+            "points_reward": 10,
+            "premium": 0
+        },
+        {
+            "track_id": "habboween2026",
+            "task_id": "feed_pets",
+            "level": 2,
+            "required_count": 5,
+            "points_reward": 30,
+            "premium": 0
+        },
+        {
+            "track_id": "habboween2026",
+            "task_id": "feed_pets",
+            "level": 3,
+            "required_count": 10,
+            "points_reward": 50,
+            "premium": 0
+        },
+        {
+            "track_id": "habboween2026",
+            "task_id": "feed_pets",
+            "level": 4,
+            "required_count": 20,
+            "points_reward": 100,
+            "premium": 0
+        },
+        {
+            "track_id": "habboween2026",
+            "task_id": "find_frogs",
+            "level": 1,
+            "required_count": 1,
+            "points_reward": 10,
+            "premium": 0
+        },
+        {
+            "track_id": "habboween2026",
+            "task_id": "find_frogs",
+            "level": 2,
+            "required_count": 10,
+            "points_reward": 20,
+            "premium": 0
+        },
+        {
+            "track_id": "habboween2026",
+            "task_id": "find_frogs",
+            "level": 3,
+            "required_count": 25,
+            "points_reward": 30,
+            "premium": 0
+        },
+        {
+            "track_id": "habboween2026",
+            "task_id": "find_frogs",
+            "level": 4,
+            "required_count": 40,
+            "points_reward": 40,
+            "premium": 0
+        },
+        {
+            "track_id": "habboween2026",
+            "task_id": "find_frogs",
+            "level": 5,
+            "required_count": 50,
+            "points_reward": 50,
+            "premium": 0
+        },
+        {
+            "track_id": "habboween2026",
+            "task_id": "finish_campaign",
+            "level": 1,
+            "required_count": 1,
+            "points_reward": 200,
+            "premium": 0
+        },
+        {
+            "track_id": "habboween2026",
+            "task_id": "game1",
+            "level": 1,
+            "required_count": 1,
+            "points_reward": 100,
+            "premium": 0
+        },
+        {
+            "track_id": "habboween2026",
+            "task_id": "game2",
+            "level": 1,
+            "required_count": 1,
+            "points_reward": 100,
+            "premium": 0
+        },
+        {
+            "track_id": "habboween2026",
+            "task_id": "game3",
+            "level": 1,
+            "required_count": 1,
+            "points_reward": 100,
+            "premium": 0
+        },
+        {
+            "track_id": "habboween2026",
+            "task_id": "game4",
+            "level": 1,
+            "required_count": 1,
+            "points_reward": 100,
+            "premium": 0
+        },
+        {
+            "track_id": "habboween2026",
+            "task_id": "greenhouse",
+            "level": 1,
+            "required_count": 1,
+            "points_reward": 100,
+            "premium": 0
+        },
+        {
+            "track_id": "habboween2026",
+            "task_id": "grow_plants",
+            "level": 1,
+            "required_count": 1,
+            "points_reward": 10,
+            "premium": 0
+        },
+        {
+            "track_id": "habboween2026",
+            "task_id": "grow_plants",
+            "level": 2,
+            "required_count": 6,
+            "points_reward": 40,
+            "premium": 0
+        },
+        {
+            "track_id": "habboween2026",
+            "task_id": "hween_outfit",
+            "level": 1,
+            "required_count": 1,
+            "points_reward": 30,
+            "premium": 0
+        },
+        {
+            "track_id": "habboween2026",
+            "task_id": "level_pets",
+            "level": 1,
+            "required_count": 1,
+            "points_reward": 10,
+            "premium": 0
+        },
+        {
+            "track_id": "habboween2026",
+            "task_id": "level_pets",
+            "level": 2,
+            "required_count": 3,
+            "points_reward": 30,
+            "premium": 0
+        },
+        {
+            "track_id": "habboween2026",
+            "task_id": "level_pets",
+            "level": 3,
+            "required_count": 5,
+            "points_reward": 50,
+            "premium": 0
+        },
+        {
+            "track_id": "habboween2026",
+            "task_id": "level_pets",
+            "level": 4,
+            "required_count": 10,
+            "points_reward": 100,
+            "premium": 0
+        },
+        {
+            "track_id": "habboween2026",
+            "task_id": "pet_visit",
+            "level": 1,
+            "required_count": 1,
+            "points_reward": 20,
+            "premium": 0
+        },
+        {
+            "track_id": "habboween2026",
+            "task_id": "plant_mnstr",
+            "level": 1,
+            "required_count": 1,
+            "points_reward": 30,
+            "premium": 0
+        },
+        {
+            "track_id": "habboween2026",
+            "task_id": "scratch_pets",
+            "level": 1,
+            "required_count": 3,
+            "points_reward": 10,
+            "premium": 0
+        },
+        {
+            "track_id": "habboween2026",
+            "task_id": "scratch_pets",
+            "level": 2,
+            "required_count": 9,
+            "points_reward": 30,
+            "premium": 0
+        },
+        {
+            "track_id": "habboween2026",
+            "task_id": "scratch_pets",
+            "level": 3,
+            "required_count": 18,
+            "points_reward": 50,
+            "premium": 0
+        },
+        {
+            "track_id": "habboween2026",
+            "task_id": "scratch_pets",
+            "level": 4,
+            "required_count": 30,
+            "points_reward": 100,
+            "premium": 0
+        },
+        {
+            "track_id": "habboween2026",
+            "task_id": "start_campaign",
+            "level": 1,
+            "required_count": 1,
+            "points_reward": 100,
+            "premium": 0
+        },
+        {
+            "track_id": "habboween2026",
+            "task_id": "treat_mnstr",
+            "level": 1,
+            "required_count": 1,
+            "points_reward": 50,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "buy_catalog_furni",
+            "level": 1,
+            "required_count": 1,
+            "points_reward": 10,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "buy_catalog_furni",
+            "level": 2,
+            "required_count": 5,
+            "points_reward": 20,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "buy_catalog_furni",
+            "level": 3,
+            "required_count": 20,
+            "points_reward": 40,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "change_motto",
+            "level": 1,
+            "required_count": 1,
+            "points_reward": 10,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "change_outfit",
+            "level": 1,
+            "required_count": 1,
+            "points_reward": 10,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "chat_with_users",
+            "level": 1,
+            "required_count": 5,
+            "points_reward": 10,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "chat_with_users",
+            "level": 2,
+            "required_count": 25,
+            "points_reward": 20,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "chat_with_users",
+            "level": 3,
+            "required_count": 100,
+            "points_reward": 40,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "close_love_lock",
+            "level": 1,
+            "required_count": 1,
+            "points_reward": 10,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "create_room",
+            "level": 1,
+            "required_count": 1,
+            "points_reward": 10,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "dance_in_room",
+            "level": 1,
+            "required_count": 1,
+            "points_reward": 10,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "dance_in_room",
+            "level": 2,
+            "required_count": 5,
+            "points_reward": 20,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "dance_in_room",
+            "level": 3,
+            "required_count": 20,
+            "points_reward": 40,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "feed_pet",
+            "level": 1,
+            "required_count": 1,
+            "points_reward": 10,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "feed_pet",
+            "level": 2,
+            "required_count": 5,
+            "points_reward": 20,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "feed_pet",
+            "level": 3,
+            "required_count": 20,
+            "points_reward": 40,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "follow_friend",
+            "level": 1,
+            "required_count": 1,
+            "points_reward": 10,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "follow_friend",
+            "level": 2,
+            "required_count": 5,
+            "points_reward": 20,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "follow_friend",
+            "level": 3,
+            "required_count": 20,
+            "points_reward": 40,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "give_respect",
+            "level": 1,
+            "required_count": 1,
+            "points_reward": 10,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "give_respect",
+            "level": 2,
+            "required_count": 3,
+            "points_reward": 20,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "give_respect",
+            "level": 3,
+            "required_count": 5,
+            "points_reward": 40,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "go_swimming",
+            "level": 1,
+            "required_count": 1,
+            "points_reward": 10,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "go_swimming",
+            "level": 2,
+            "required_count": 5,
+            "points_reward": 20,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "go_swimming",
+            "level": 3,
+            "required_count": 20,
+            "points_reward": 40,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "grab_drink",
+            "level": 1,
+            "required_count": 1,
+            "points_reward": 10,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "grab_drink",
+            "level": 2,
+            "required_count": 5,
+            "points_reward": 20,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "grab_drink",
+            "level": 3,
+            "required_count": 20,
+            "points_reward": 40,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "level_pet",
+            "level": 1,
+            "required_count": 1,
+            "points_reward": 10,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "level_pet",
+            "level": 2,
+            "required_count": 5,
+            "points_reward": 20,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "level_pet",
+            "level": 3,
+            "required_count": 20,
+            "points_reward": 40,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "make_friends",
+            "level": 1,
+            "required_count": 1,
+            "points_reward": 10,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "make_friends",
+            "level": 2,
+            "required_count": 5,
+            "points_reward": 20,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "make_friends",
+            "level": 3,
+            "required_count": 20,
+            "points_reward": 40,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "move_furniture",
+            "level": 1,
+            "required_count": 1,
+            "points_reward": 10,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "move_furniture",
+            "level": 2,
+            "required_count": 5,
+            "points_reward": 20,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "move_furniture",
+            "level": 3,
+            "required_count": 20,
+            "points_reward": 40,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "pet_a_pet",
+            "level": 1,
+            "required_count": 1,
+            "points_reward": 10,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "pet_a_pet",
+            "level": 2,
+            "required_count": 5,
+            "points_reward": 20,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "pet_a_pet",
+            "level": 3,
+            "required_count": 20,
+            "points_reward": 40,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "place_furniture",
+            "level": 1,
+            "required_count": 1,
+            "points_reward": 10,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "place_furniture",
+            "level": 2,
+            "required_count": 5,
+            "points_reward": 20,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "place_furniture",
+            "level": 3,
+            "required_count": 15,
+            "points_reward": 40,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "publish_picture",
+            "level": 1,
+            "required_count": 1,
+            "points_reward": 10,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "replenish_respect",
+            "level": 1,
+            "required_count": 1,
+            "points_reward": 10,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "rotate_furniture",
+            "level": 1,
+            "required_count": 1,
+            "points_reward": 10,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "rotate_furniture",
+            "level": 2,
+            "required_count": 5,
+            "points_reward": 20,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "rotate_furniture",
+            "level": 3,
+            "required_count": 20,
+            "points_reward": 40,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "send_messenger_invite",
+            "level": 1,
+            "required_count": 1,
+            "points_reward": 10,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "send_messenger_invite",
+            "level": 2,
+            "required_count": 5,
+            "points_reward": 20,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "send_messenger_invite",
+            "level": 3,
+            "required_count": 20,
+            "points_reward": 40,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "send_messenger_message",
+            "level": 1,
+            "required_count": 1,
+            "points_reward": 10,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "send_messenger_message",
+            "level": 2,
+            "required_count": 5,
+            "points_reward": 20,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "send_messenger_message",
+            "level": 3,
+            "required_count": 20,
+            "points_reward": 40,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "set_relationship_status",
+            "level": 1,
+            "required_count": 1,
+            "points_reward": 10,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "use_furniture",
+            "level": 1,
+            "required_count": 1,
+            "points_reward": 10,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "use_furniture",
+            "level": 2,
+            "required_count": 5,
+            "points_reward": 20,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "use_furniture",
+            "level": 3,
+            "required_count": 20,
+            "points_reward": 40,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "use_habbicon",
+            "level": 1,
+            "required_count": 1,
+            "points_reward": 10,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "use_habbicon",
+            "level": 2,
+            "required_count": 5,
+            "points_reward": 20,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "use_habbicon",
+            "level": 3,
+            "required_count": 20,
+            "points_reward": 40,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "use_teleport",
+            "level": 1,
+            "required_count": 1,
+            "points_reward": 10,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "use_teleport",
+            "level": 2,
+            "required_count": 5,
+            "points_reward": 20,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "use_teleport",
+            "level": 3,
+            "required_count": 20,
+            "points_reward": 40,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "visit_rooms",
+            "level": 1,
+            "required_count": 1,
+            "points_reward": 10,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "visit_rooms",
+            "level": 2,
+            "required_count": 5,
+            "points_reward": 20,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "visit_rooms",
+            "level": 3,
+            "required_count": 10,
+            "points_reward": 40,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "wave_at_user",
+            "level": 1,
+            "required_count": 1,
+            "points_reward": 10,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "wave_at_user",
+            "level": 2,
+            "required_count": 5,
+            "points_reward": 20,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "wave_at_user",
+            "level": 3,
+            "required_count": 20,
+            "points_reward": 40,
+            "premium": 0
+        },
+        {
+            "track_id": "introduction",
+            "task_id": "wear_badge",
+            "level": 1,
+            "required_count": 1,
+            "points_reward": 10,
+            "premium": 0
+        }
+    ],
+    "prizes": [
+        {
+            "track_id": "habboween2026",
+            "id": "free1",
+            "required_points": 100,
+            "product_item_type_id": 12,
+            "reward_type": "72",
+            "extra_params": "",
+            "reward_amount": 1,
+            "premium": 0,
+            "sort_order": 1
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "free2",
+            "required_points": 150,
+            "product_item_type_id": 8,
+            "reward_type": "104",
+            "extra_params": "",
+            "reward_amount": 100,
+            "premium": 0,
+            "sort_order": 3
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "free3",
+            "required_points": 200,
+            "product_item_type_id": 12,
+            "reward_type": "73",
+            "extra_params": "",
+            "reward_amount": 1,
+            "premium": 0,
+            "sort_order": 5
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "free4",
+            "required_points": 250,
+            "product_item_type_id": 8,
+            "reward_type": "104",
+            "extra_params": "",
+            "reward_amount": 100,
+            "premium": 0,
+            "sort_order": 7
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "free5",
+            "required_points": 300,
+            "product_item_type_id": 1,
+            "reward_type": "14388",
+            "extra_params": "",
+            "reward_amount": 1,
+            "premium": 0,
+            "sort_order": 9
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "free6",
+            "required_points": 350,
+            "product_item_type_id": 1,
+            "reward_type": "19112",
+            "extra_params": "",
+            "reward_amount": 1,
+            "premium": 0,
+            "sort_order": 11
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "free7",
+            "required_points": 400,
+            "product_item_type_id": 8,
+            "reward_type": "104",
+            "extra_params": "",
+            "reward_amount": 100,
+            "premium": 0,
+            "sort_order": 13
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "free8",
+            "required_points": 450,
+            "product_item_type_id": 12,
+            "reward_type": "74",
+            "extra_params": "",
+            "reward_amount": 1,
+            "premium": 0,
+            "sort_order": 15
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "free9",
+            "required_points": 500,
+            "product_item_type_id": 8,
+            "reward_type": "104",
+            "extra_params": "",
+            "reward_amount": 100,
+            "premium": 0,
+            "sort_order": 17
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "free10",
+            "required_points": 550,
+            "product_item_type_id": 12,
+            "reward_type": "75",
+            "extra_params": "",
+            "reward_amount": 1,
+            "premium": 0,
+            "sort_order": 19
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "free11",
+            "required_points": 600,
+            "product_item_type_id": 1,
+            "reward_type": "19129",
+            "extra_params": "",
+            "reward_amount": 1,
+            "premium": 0,
+            "sort_order": 21
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "free12",
+            "required_points": 650,
+            "product_item_type_id": 8,
+            "reward_type": "104",
+            "extra_params": "",
+            "reward_amount": 100,
+            "premium": 0,
+            "sort_order": 23
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "free13",
+            "required_points": 700,
+            "product_item_type_id": 12,
+            "reward_type": "76",
+            "extra_params": "",
+            "reward_amount": 1,
+            "premium": 0,
+            "sort_order": 25
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "free14",
+            "required_points": 750,
+            "product_item_type_id": 1,
+            "reward_type": "14388",
+            "extra_params": "",
+            "reward_amount": 1,
+            "premium": 0,
+            "sort_order": 27
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "free15",
+            "required_points": 800,
+            "product_item_type_id": 8,
+            "reward_type": "104",
+            "extra_params": "",
+            "reward_amount": 100,
+            "premium": 0,
+            "sort_order": 29
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "free16",
+            "required_points": 850,
+            "product_item_type_id": 12,
+            "reward_type": "77",
+            "extra_params": "",
+            "reward_amount": 1,
+            "premium": 0,
+            "sort_order": 31
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "free17",
+            "required_points": 900,
+            "product_item_type_id": 1,
+            "reward_type": "19110",
+            "extra_params": "",
+            "reward_amount": 1,
+            "premium": 0,
+            "sort_order": 33
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "free18",
+            "required_points": 950,
+            "product_item_type_id": 8,
+            "reward_type": "104",
+            "extra_params": "",
+            "reward_amount": 100,
+            "premium": 0,
+            "sort_order": 35
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "free19",
+            "required_points": 1000,
+            "product_item_type_id": 12,
+            "reward_type": "78",
+            "extra_params": "",
+            "reward_amount": 1,
+            "premium": 0,
+            "sort_order": 37
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "free20",
+            "required_points": 1050,
+            "product_item_type_id": 8,
+            "reward_type": "104",
+            "extra_params": "",
+            "reward_amount": 100,
+            "premium": 0,
+            "sort_order": 39
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "free21",
+            "required_points": 1100,
+            "product_item_type_id": 12,
+            "reward_type": "79",
+            "extra_params": "",
+            "reward_amount": 1,
+            "premium": 0,
+            "sort_order": 41
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "free22",
+            "required_points": 1150,
+            "product_item_type_id": 8,
+            "reward_type": "104",
+            "extra_params": "",
+            "reward_amount": 150,
+            "premium": 0,
+            "sort_order": 43
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "free23",
+            "required_points": 1200,
+            "product_item_type_id": 1,
+            "reward_type": "19141",
+            "extra_params": "",
+            "reward_amount": 1,
+            "premium": 0,
+            "sort_order": 45
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "free24",
+            "required_points": 1250,
+            "product_item_type_id": 8,
+            "reward_type": "104",
+            "extra_params": "",
+            "reward_amount": 150,
+            "premium": 0,
+            "sort_order": 47
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "free25",
+            "required_points": 1300,
+            "product_item_type_id": 12,
+            "reward_type": "80",
+            "extra_params": "",
+            "reward_amount": 1,
+            "premium": 0,
+            "sort_order": 49
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "free26",
+            "required_points": 1350,
+            "product_item_type_id": 8,
+            "reward_type": "104",
+            "extra_params": "",
+            "reward_amount": 200,
+            "premium": 0,
+            "sort_order": 51
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "free27",
+            "required_points": 1400,
+            "product_item_type_id": 1,
+            "reward_type": "19109",
+            "extra_params": "",
+            "reward_amount": 1,
+            "premium": 0,
+            "sort_order": 53
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "free28",
+            "required_points": 1450,
+            "product_item_type_id": 8,
+            "reward_type": "104",
+            "extra_params": "",
+            "reward_amount": 200,
+            "premium": 0,
+            "sort_order": 55
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "free29",
+            "required_points": 1500,
+            "product_item_type_id": 12,
+            "reward_type": "81",
+            "extra_params": "",
+            "reward_amount": 1,
+            "premium": 0,
+            "sort_order": 57
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "free30",
+            "required_points": 1650,
+            "product_item_type_id": 4,
+            "reward_type": "DAD18",
+            "extra_params": "",
+            "reward_amount": 1,
+            "premium": 0,
+            "sort_order": 59
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "premium1",
+            "required_points": 100,
+            "product_item_type_id": 8,
+            "reward_type": "0",
+            "extra_params": "",
+            "reward_amount": 250,
+            "premium": 1,
+            "sort_order": 2
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "premium2",
+            "required_points": 150,
+            "product_item_type_id": 8,
+            "reward_type": "104",
+            "extra_params": "",
+            "reward_amount": 100,
+            "premium": 1,
+            "sort_order": 4
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "premium3",
+            "required_points": 200,
+            "product_item_type_id": 1,
+            "reward_type": "4582",
+            "extra_params": "",
+            "reward_amount": 1,
+            "premium": 1,
+            "sort_order": 6
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "premium4",
+            "required_points": 250,
+            "product_item_type_id": 8,
+            "reward_type": "104",
+            "extra_params": "",
+            "reward_amount": 100,
+            "premium": 1,
+            "sort_order": 8
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "premium5",
+            "required_points": 300,
+            "product_item_type_id": 1,
+            "reward_type": "19144",
+            "extra_params": "",
+            "reward_amount": 1,
+            "premium": 1,
+            "sort_order": 10
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "premium6",
+            "required_points": 350,
+            "product_item_type_id": 1,
+            "reward_type": "4593",
+            "extra_params": "",
+            "reward_amount": 3,
+            "premium": 1,
+            "sort_order": 12
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "premium7",
+            "required_points": 400,
+            "product_item_type_id": 8,
+            "reward_type": "104",
+            "extra_params": "",
+            "reward_amount": 100,
+            "premium": 1,
+            "sort_order": 14
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "premium8",
+            "required_points": 450,
+            "product_item_type_id": 1,
+            "reward_type": "19120",
+            "extra_params": "",
+            "reward_amount": 1,
+            "premium": 1,
+            "sort_order": 16
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "premium9",
+            "required_points": 500,
+            "product_item_type_id": 8,
+            "reward_type": "104",
+            "extra_params": "",
+            "reward_amount": 100,
+            "premium": 1,
+            "sort_order": 18
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "premium10",
+            "required_points": 550,
+            "product_item_type_id": 8,
+            "reward_type": "5",
+            "extra_params": "",
+            "reward_amount": 10,
+            "premium": 1,
+            "sort_order": 20
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "premium11",
+            "required_points": 600,
+            "product_item_type_id": 8,
+            "reward_type": "0",
+            "extra_params": "",
+            "reward_amount": 250,
+            "premium": 1,
+            "sort_order": 22
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "premium12",
+            "required_points": 650,
+            "product_item_type_id": 8,
+            "reward_type": "104",
+            "extra_params": "",
+            "reward_amount": 100,
+            "premium": 1,
+            "sort_order": 24
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "premium13",
+            "required_points": 700,
+            "product_item_type_id": 1,
+            "reward_type": "19128",
+            "extra_params": "",
+            "reward_amount": 1,
+            "premium": 1,
+            "sort_order": 26
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "premium14",
+            "required_points": 750,
+            "product_item_type_id": 8,
+            "reward_type": "7",
+            "extra_params": "",
+            "reward_amount": 10,
+            "premium": 1,
+            "sort_order": 28
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "premium15",
+            "required_points": 800,
+            "product_item_type_id": 8,
+            "reward_type": "104",
+            "extra_params": "",
+            "reward_amount": 100,
+            "premium": 1,
+            "sort_order": 30
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "premium16",
+            "required_points": 850,
+            "product_item_type_id": 8,
+            "reward_type": "0",
+            "extra_params": "",
+            "reward_amount": 300,
+            "premium": 1,
+            "sort_order": 32
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "premium17",
+            "required_points": 900,
+            "product_item_type_id": 1,
+            "reward_type": "4578",
+            "extra_params": "",
+            "reward_amount": 1,
+            "premium": 1,
+            "sort_order": 34
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "premium18",
+            "required_points": 950,
+            "product_item_type_id": 8,
+            "reward_type": "104",
+            "extra_params": "",
+            "reward_amount": 100,
+            "premium": 1,
+            "sort_order": 36
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "premium19",
+            "required_points": 1000,
+            "product_item_type_id": 6,
+            "reward_type": "GENERIC",
+            "extra_params": "hr-3020-34.hd-3091-2.ch-225-92.lg-3058-100.sh-3089-1338.ca-3084-78-108.wa-2005",
+            "reward_amount": 1,
+            "premium": 1,
+            "sort_order": 38
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "premium20",
+            "required_points": 1050,
+            "product_item_type_id": 8,
+            "reward_type": "104",
+            "extra_params": "",
+            "reward_amount": 100,
+            "premium": 1,
+            "sort_order": 40
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "premium21",
+            "required_points": 1100,
+            "product_item_type_id": 8,
+            "reward_type": "0",
+            "extra_params": "",
+            "reward_amount": 400,
+            "premium": 1,
+            "sort_order": 42
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "premium22",
+            "required_points": 1150,
+            "product_item_type_id": 8,
+            "reward_type": "104",
+            "extra_params": "",
+            "reward_amount": 150,
+            "premium": 1,
+            "sort_order": 44
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "premium23",
+            "required_points": 1200,
+            "product_item_type_id": 1,
+            "reward_type": "19412",
+            "extra_params": "",
+            "reward_amount": 1,
+            "premium": 1,
+            "sort_order": 46
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "premium24",
+            "required_points": 1250,
+            "product_item_type_id": 8,
+            "reward_type": "104",
+            "extra_params": "",
+            "reward_amount": 150,
+            "premium": 1,
+            "sort_order": 48
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "premium25",
+            "required_points": 1300,
+            "product_item_type_id": 8,
+            "reward_type": "7",
+            "extra_params": "",
+            "reward_amount": 25,
+            "premium": 1,
+            "sort_order": 50
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "premium26",
+            "required_points": 1350,
+            "product_item_type_id": 8,
+            "reward_type": "104",
+            "extra_params": "",
+            "reward_amount": 200,
+            "premium": 1,
+            "sort_order": 52
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "premium27",
+            "required_points": 1400,
+            "product_item_type_id": 1,
+            "reward_type": "2131",
+            "extra_params": "",
+            "reward_amount": 5,
+            "premium": 1,
+            "sort_order": 54
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "premium28",
+            "required_points": 1450,
+            "product_item_type_id": 8,
+            "reward_type": "104",
+            "extra_params": "",
+            "reward_amount": 200,
+            "premium": 1,
+            "sort_order": 56
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "premium29",
+            "required_points": 1500,
+            "product_item_type_id": 8,
+            "reward_type": "5",
+            "extra_params": "",
+            "reward_amount": 25,
+            "premium": 1,
+            "sort_order": 58
+        },
+        {
+            "track_id": "habboween2026",
+            "id": "premium30",
+            "required_points": 1650,
+            "product_item_type_id": 4,
+            "reward_type": "DAD19",
+            "extra_params": "",
+            "reward_amount": 1,
+            "premium": 1,
+            "sort_order": 60
+        },
+        {
+            "track_id": "introduction",
+            "id": "track_champ",
+            "required_points": 50,
+            "product_item_type_id": 4,
+            "reward_type": "ACH_RewardTracksCompleted1",
+            "extra_params": "",
+            "reward_amount": 1,
+            "premium": 0,
+            "sort_order": 1
+        },
+        {
+            "track_id": "introduction",
+            "id": "track_champ_premium",
+            "required_points": 200,
+            "product_item_type_id": 4,
+            "reward_type": "ACH_RewardTracksCompleted2",
+            "extra_params": "",
+            "reward_amount": 1,
+            "premium": 1,
+            "sort_order": 2
+        }
+    ]
+}

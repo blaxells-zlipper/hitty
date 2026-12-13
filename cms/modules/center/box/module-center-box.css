@@ -1,0 +1,156 @@
+.moduleCenterCityBoxScroll {
+    height: 98%;
+    overflow: auto;
+}
+
+.moduleCenterCityBoxHeader {
+    height: 115px;
+    margin-top: 10px;
+    margin-left: 16px;
+}
+
+.moduleCenterCityBoxBannerBox {
+    position: relative;
+    width: calc(100% - 16px);
+    height: 110px;
+    background: var(--grey);
+    border-radius: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.moduleCenterCityBoxBannerBubble {
+    position: absolute;
+    height: 82px;
+    width: 82px;
+    background: #6caff4;
+    border-radius: 13px;
+    left: 10px;
+    top: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.moduleCenterCityBoxBannerImage {
+    height: 44px;
+    width: 27px;
+    background: url(../../../assets/img/center/page_box.png) -118px -170px;
+    image-rendering: pixelated;
+}
+
+.moduleCenterCityBoxBannerText {
+    font-size: 120%;
+    color: rgb(108, 175, 244);
+    margin-left: 100px;
+    width: 83%;
+    height: 82px;
+}
+
+.moduleCenterCityBoxContainer {
+    margin-top: 8px;
+    width: calc(100% - 20px);
+    left: 16px;
+    position: relative;
+    display: inline-flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+}
+
+.moduleCenterCityBoxBubble {
+    position: relative;
+    width: calc(33% - 9px);
+    height: 58px;
+    background: rgb(108, 175, 244);
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+}
+
+.moduleCenterCityHigh {
+    height: 29px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.moduleCenterCityLow {
+    height: 29px;
+    display: flex;
+    align-items: center;
+    margin-left: 10px;
+    margin-right: auto;
+}
+
+.moduleCenterCityBoxRewardTitleBox {
+    height: 25px;
+    width: 95%;
+    margin-top: 4px;
+    background: #a2cdf9;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+}
+
+.moduleCenterCityBoxRewardTitle {
+    color: rgb(23, 129, 234);
+    margin-left: 10px;
+    width: 130px;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+}
+
+.moduleCenterCityBoxPourcentageTitle {
+    font-size: 100%;
+    color: var(--white-forced);
+}
+
+.moduleCenterCityBoxRounder {
+    position: absolute;
+    height: 44px;
+    width: 44px;
+    background: rgb(245 245 245);
+    border-radius: 50%;
+    margin-top: 5px;
+    box-shadow: rgb(0, 0, 0) 0 0 0 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    margin-left: auto;
+    right: 5px;
+}
+
+.moduleCenterCityBoxRounderDiamond {
+    position: absolute;
+    height: 34px;
+    width: 34px;
+    background: url(../../../assets/img/center/page_box.png) -16px -224px;
+    image-rendering: pixelated;
+}
+
+.moduleCenterCityBoxRounderCityCash {
+    position: absolute;
+    height: 34px;
+    width: 34px;
+    background: url(../../../assets/img/center/page_central.png) -60px -185px;
+    image-rendering: pixelated;
+}
+
+.moduleCenterCityBoxRounderDucket {
+    position: absolute;
+    height: 36px;
+    width: 36px;
+    background: url(../../../assets/img/center/page_box.png) -112px -224px
+}
+
+@media (min-width: 1330px) {
+    .webContainer .moduleCenterCityBoxBubble {
+        width: calc(25% - 12px);
+    }
+}

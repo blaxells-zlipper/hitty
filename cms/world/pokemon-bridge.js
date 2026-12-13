@@ -1,0 +1,5 @@
+const cfg=window.HittyWorldMapConfig;
+if(cfg){const pending=new Set();window.addEventListener('message',async e=>{
+ const frame=document.querySelector('iframe'),m=e.data;if(!frame||e.source!==frame.contentWindow||e.origin!==cfg.nitroOrigin||m?.type!=='hitty:pokemon-request'||typeof m.id!=='string'||m.id.length>80||pending.has(m.id)||pending.size>=4||!['snapshot','collection','capture','equip','spawn'].includes(m.action))return;
+ pending.add(m.id);try{const write=['capture','equip','spawn'].includes(m.action),r=await fetch('/world-pokemon-api.php?action='+m.action,{method:write?'POST':'GET',credentials:'same-origin',cache:'no-store',headers:write?{'Content-Type':'application/json'}:{},body:write?JSON.stringify({action:m.action,id:m.params?.id,csrf:cfg.csrf}):undefined}),data=await r.json();frame.contentWindow.postMessage({type:'hitty:pokemon-response',id:m.id,ok:r.ok,data},cfg.nitroOrigin);}catch{frame.contentWindow.postMessage({type:'hitty:pokemon-response',id:m.id,ok:false,data:{error:'No se pudo conectar.'}},cfg.nitroOrigin);}finally{pending.delete(m.id);}
+});}

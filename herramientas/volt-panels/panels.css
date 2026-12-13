@@ -1,0 +1,81 @@
+:host {
+    --volt-pixel-art: pixelated;
+    --habbo-close: #95251c;
+    --habbo-surface: #dedbce;
+    --habbo-surface-warm: #f2ead8;
+    --habbo-panel: #eee7d5;
+}
+.hitty-volt-dialog {
+    border: 0;
+    margin: auto;
+    padding: 0;
+    max-width: calc(100vw - 8px);
+    max-height: calc(100dvh - 6px);
+    background: transparent;
+    color: #181818;
+    font: 12px/normal HabboAirUbuntu, Ubuntu, sans-serif;
+    overflow: auto;
+}
+.hitty-volt-dialog::backdrop { background: transparent; }
+.hitty-volt-panels { position: relative; zoom: var(--hitty-volt-panel-zoom, 1); }
+.hitty-volt-panels *, .hitty-volt-panels *::before, .hitty-volt-panels *::after { box-sizing: border-box; }
+.hitty-volt-panels :is(h2,h3,h4,p) { margin: 0; }
+:where(.hitty-volt-panels button) { font: inherit; color: inherit; }
+.hitty-volt-panels .draggable-window { position: relative; }
+.hitty-volt-panels .volt-panel-overlay {
+    position: absolute;
+    z-index: 8;
+    inset: 50% auto auto 50%;
+    width: max-content;
+    height: max-content;
+    transform: translate(-50%, -50%);
+}
+.volt-card-close-button { display: block; }
+.hitty-volt-dialog [data-volt-part="window-header"] { cursor:move; touch-action:none; }
+.hitty-volt-dialog [data-volt-part="window-header"] button { cursor:pointer; }
+.hitty-volt-product { object-fit: contain; }
+.hitty-volt-panels[data-resampled] :is(.volt-reward-track,.habbicon-hub-window,.habbicon-purchase-window) img { image-rendering:auto !important; }
+.hitty-volt-panels .habbicon-hub-buy-set > strong { margin-block-end:9px; font-size:11px; line-height:13px; white-space:nowrap; }
+.hitty-volt-panels .habbicon-purchase-window {
+    position:relative;
+    width:min(300px,calc(100vw - 24px)) !important;
+    min-width:0 !important;
+    min-height:0 !important;
+}
+.hitty-volt-panels .habbicon-purchase-body {
+    position:relative;
+    margin:0;
+    padding:9px 10px 10px;
+    color:#191919;
+    max-height:calc(100dvh - 85px);
+    overflow:auto;
+}
+.hitty-volt-panels .habbicon-purchase-top { grid-template-columns:72px minmax(0,1fr); gap:10px; min-height:0; }
+.hitty-volt-panels .habbicon-purchase-preview { width:auto; min-height:0; padding:7px 3px; gap:5px; }
+.hitty-volt-panels .habbicon-purchase-preview > img { padding:4px; }
+.hitty-volt-panels .habbicon-purchase-top h3 { margin:1px 0 5px; }
+.hitty-volt-panels .habbicon-purchase-actions { margin-top:8px; }
+.hitty-volt-currency { width: 18px; height: 18px; object-fit: contain; image-rendering: pixelated; }
+.hitty-volt-claim-notice { position:fixed; inset:12px 12px auto auto; z-index:10; display:flex; align-items:center; gap:10px; min-height:64px; width:min(238px,calc(100vw - 24px)); padding:8px 10px; background:#393939; border-radius:9px; color:#fff; font:700 11px/1.35 VoltWindow,Ubuntu,sans-serif; box-shadow:inset 0 1px #ffffff17; pointer-events:none; }
+.hitty-volt-claim-notice img { max-width:57px; max-height:54px; object-fit:contain; image-rendering:pixelated; }
+.hitty-volt-avatar { image-rendering: pixelated; }
+.hitty-volt-status {
+    position: absolute;
+    inset: auto 14px 12px;
+    z-index: 10;
+    background: #fff4df;
+    border: 1px solid #a14232;
+    padding: 8px 14px;
+}
+:host([data-volt-touch="on"]) .volt-card-shell.volt-reward-track {
+    width: min(680px, calc(100vw - 16px)) !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    height: calc(100dvh - 12px) !important;
+    min-height: 0 !important;
+}
+:host([data-volt-touch="on"]) .draggable-window:has(> .volt-reward-track) {
+    width: min(680px, calc(100vw - 16px)) !important;
+    min-width: 0 !important;
+    height: calc(100dvh - 12px);
+}

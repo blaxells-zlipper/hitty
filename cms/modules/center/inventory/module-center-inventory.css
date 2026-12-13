@@ -1,0 +1,170 @@
+.moduleCenterInventory {
+    height: 100%;
+}
+
+.moduleCenterInventoryHighMenuBase {
+    display: flex;
+    height: 60px;
+    justify-content: center;
+    align-items: flex-end;
+    padding: 0 12px;
+}
+
+.moduleCenterInventoryHighMenu {
+    width: 100%;
+    height: 50px;
+    border-radius: 12px;
+    background: var(--yellow);
+    display: flex;
+}
+
+.moduleCenterInventoryHighMenuLeft {
+    width: 30%;
+    display: flex;
+    align-items: center;
+}
+
+.moduleCenterInventoryHighMenuLeftIconRichess {
+    height: 25px;
+    width: 26px;
+    margin-left: 15px;
+    background: url(../../../assets/img/profile/richess.png) no-repeat;
+    background-size: contain;
+    image-rendering: pixelated;
+}
+
+.moduleCenterInventoryHighMenuLeftTextRichess {
+    margin-left: 10px;
+    font-size: 125%;
+    color: var(--black);
+}
+
+.moduleCenterInventoryHighMenuRight {
+    width: 70%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.moduleCenterInventoryMenuBase {
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    padding: 0 12px;
+}
+
+.moduleCenterInventoryMenu {
+    height: 50px;
+    width: 100%;
+    border-radius: 12px;
+    border: 0.1px solid var(--grey);
+    background: var(--white-dark);
+    display: flex;
+}
+
+.moduleCenterInventoryMenuSearchBox {
+    width: 28%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.moduleCenterInventoryMenuSearchBoxPlace {
+    width: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.moduleCenterInventoryMenuSearchBoxIcon {
+    height: 18px;
+    width: 18px;
+    background: url(../../../assets/img/chat/icon_search.png) no-repeat;
+    background-size: contain;
+    image-rendering: pixelated;
+}
+
+.moduleCenterInventoryMenuSearchBar {
+    border: 0;
+    background: 0 0;
+    width: 98%;
+    height: 100%;
+    font-size: 125%;
+}
+
+.moduleCenterInventoryMenuBox {
+    width: 72%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.moduleCenterInventoryMenuButton {
+    height: 32px;
+    width: auto;
+    margin-right: 20px;
+    font-size: 130%;
+    display: flex;
+    align-items: center;
+    margin-top: 3px;
+    border-bottom: 4px solid transparent;
+}
+
+.moduleCenterInventoryMenuButton:hover {
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.moduleCenterInventoryMenuButton[selected] {
+    border-bottom: 4px solid #00000029;
+}
+
+.moduleCenterInventoryMenuButtonIconFurni {
+    width: 35px;
+    height: 30px;
+    background-image: url(../../../assets/img/center/valeurs_items.png);
+    background-repeat: no-repeat;
+    image-rendering: pixelated;
+}
+
+.moduleCenterInventoryMenuButtonIconBadge {
+    width: 35px;
+    height: 30px;
+    background-image: url(../../../assets/img/center/valeurs_badges.png);
+    background-repeat: no-repeat;
+    image-rendering: pixelated;
+}
+
+.moduleCenterInventoryMenuButtonIconRoom {
+    width: 35px;
+    height: 30px;
+    background-image: url(../../../assets/img/center/inventory/icon_room.png);
+    background-repeat: no-repeat;
+    image-rendering: pixelated;
+}
+
+.moduleCenterInventoryMenuButtonIconBanner {
+    width: 35px;
+    height: 30px;
+    background-image: url(../../../assets/img/center/inventory/icon_banner.png);
+    background-repeat: no-repeat;
+    image-rendering: pixelated;
+}
+
+.moduleCenterInventoryMenuButtonIconRichess {
+    width: 35px;
+    height: 30px;
+    background-image: url(../../../assets/img/center/inventory/icon_stats.png);
+    background-repeat: no-repeat;
+    image-rendering: pixelated;
+}
+
+.moduleCenterInventoryMenuBar {
+    margin-left: 16px;
+    border-bottom: 1px solid var(--grey);
+}
+
+.moduleCenterInventoryContent {
+    height: calc(100% - 130px);
+}

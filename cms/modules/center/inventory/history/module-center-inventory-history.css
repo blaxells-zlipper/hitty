@@ -1,0 +1,61 @@
+.moduleCenterInventoryHistory {
+    height: calc(100% - 12px);
+    width: 100%;
+    background: var(--white);
+    overflow: auto;
+    margin-top: 10px;
+}
+
+.moduleCenterInventoryHistoryContainer {
+    width: calc(100% - 19px);
+    height: 98%;
+    margin-left: 14px;
+    position: relative;
+    display: inline-flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 4px;
+}
+
+.moduleCenterInventoryHistoryBubblesBox {
+    width: calc(50% - 11px);
+}
+
+.moduleCenterInventoryHistoryBubblesBox:hover {
+    opacity: 0.7;
+    cursor: pointer;
+}
+
+.moduleCenterInventoryHistoryBubbles {
+    background: var(--grey-light);
+    border-radius: 17px;
+    margin-bottom: 3px;
+}
+
+.moduleCenterInventoryHistoryBubbleAlign {
+    display: flex;
+    height: 80px;
+}
+
+.moduleCenterInventoryHistoryBubbleLeft {
+    width: 28%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.moduleCenterInventoryHistoryBubbleCenter {
+    width: 72%;
+    display: flex;
+    align-items: center;
+}
+
+.moduleCenterInventoryHistoryBubbleCenterText {
+    width: 95%;
+}
+
+@media (min-width: 1330px) {
+    .webContainer .moduleCenterInventoryHistoryBubblesBox {
+        width: calc(33.33% - 11px);
+    }
+}

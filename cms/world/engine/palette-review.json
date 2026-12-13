@@ -1,0 +1,1284 @@
+{
+  "accepted": [
+    {
+      "biome": "forest",
+      "kind": "trees",
+      "name": "anc_talltree",
+      "source": [
+        [
+          "mobis",
+          "cultures",
+          "anciens"
+        ]
+      ]
+    },
+    {
+      "biome": "forest",
+      "kind": "trees",
+      "name": "easter_c17_tree",
+      "source": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2017"
+        ]
+      ]
+    },
+    {
+      "biome": "forest",
+      "kind": "trees",
+      "name": "easter_c17_peartree",
+      "source": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2017"
+        ]
+      ]
+    },
+    {
+      "biome": "forest",
+      "kind": "trees",
+      "name": "easter_c22_tree",
+      "source": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2022"
+        ]
+      ]
+    },
+    {
+      "biome": "forest",
+      "kind": "trees",
+      "name": "dino_c15_tree2",
+      "source": [
+        [
+          "mobis",
+          "cultures",
+          "dinosaure"
+        ]
+      ]
+    },
+    {
+      "biome": "forest",
+      "kind": "trees",
+      "name": "pcnc_tree",
+      "source": [
+        [
+          "mobis",
+          "publics",
+          "publics"
+        ]
+      ]
+    },
+    {
+      "biome": "forest",
+      "kind": "trees",
+      "name": "stories_shakespeare_tree",
+      "source": [
+        [
+          "mobis",
+          "gammes",
+          "shakespeare"
+        ]
+      ]
+    },
+    {
+      "biome": "forest",
+      "kind": "trees",
+      "name": "autumn_c20_tree2",
+      "source": [
+        [
+          "mobis",
+          "Temporadas",
+          "Otoño",
+          "Otoño   2020"
+        ]
+      ]
+    },
+    {
+      "biome": "forest",
+      "kind": "trees",
+      "name": "autumn_c20_tree4",
+      "source": [
+        [
+          "mobis",
+          "Temporadas",
+          "Otoño",
+          "Otoño   2020"
+        ]
+      ]
+    },
+    {
+      "biome": "forest",
+      "kind": "trees",
+      "name": "autumn_c20_tree5",
+      "source": [
+        [
+          "mobis",
+          "Temporadas",
+          "Otoño",
+          "Otoño   2020"
+        ]
+      ]
+    },
+    {
+      "biome": "forest",
+      "kind": "trees",
+      "name": "tree_1",
+      "source": [
+        [
+          "mobis",
+          "harry   potter",
+          "vegetation"
+        ]
+      ]
+    },
+    {
+      "biome": "forest",
+      "kind": "trees",
+      "name": "tree_2",
+      "source": [
+        [
+          "mobis",
+          "harry   potter",
+          "vegetation"
+        ]
+      ]
+    },
+    {
+      "biome": "forest",
+      "kind": "trees",
+      "name": "tree_3",
+      "source": [
+        [
+          "mobis",
+          "harry   potter",
+          "vegetation"
+        ]
+      ]
+    },
+    {
+      "biome": "forest",
+      "kind": "trees",
+      "name": "hotel_c18_tree",
+      "source": [
+        [
+          "mobis",
+          "publics",
+          "hotel"
+        ]
+      ]
+    },
+    {
+      "biome": "forest",
+      "kind": "trees",
+      "name": "anc_talltree_snake",
+      "source": [
+        [
+          "mobis",
+          "cultures",
+          "anciens"
+        ]
+      ]
+    },
+    {
+      "biome": "forest",
+      "kind": "plants",
+      "name": "dino_c15_plant1",
+      "source": [
+        [
+          "mobis",
+          "cultures",
+          "dinosaure"
+        ]
+      ]
+    },
+    {
+      "biome": "forest",
+      "kind": "plants",
+      "name": "dino_c15_plant2",
+      "source": [
+        [
+          "mobis",
+          "cultures",
+          "dinosaure"
+        ]
+      ]
+    },
+    {
+      "biome": "forest",
+      "kind": "plants",
+      "name": "lt_c15_bush",
+      "source": [
+        [
+          "mobis",
+          "cultures",
+          "tribu   perdue"
+        ]
+      ]
+    },
+    {
+      "biome": "forest",
+      "kind": "plants",
+      "name": "pcnc_shrub",
+      "source": [
+        [
+          "mobis",
+          "publics",
+          "publics"
+        ]
+      ]
+    },
+    {
+      "biome": "forest",
+      "kind": "details",
+      "name": "eco_mush2",
+      "source": [
+        [
+          "mobis",
+          "gammes",
+          "ecotron"
+        ]
+      ]
+    },
+    {
+      "biome": "forest",
+      "kind": "details",
+      "name": "mushroom_c21_bigmushroom",
+      "source": [
+        [
+          "mobis",
+          "Temas",
+          "Campo",
+          "champignons"
+        ]
+      ]
+    },
+    {
+      "biome": "forest",
+      "kind": "details",
+      "name": "country_log",
+      "source": [
+        [
+          "mobis",
+          "Temas",
+          "Campo"
+        ]
+      ]
+    },
+    {
+      "biome": "forest",
+      "kind": "details",
+      "name": "dino_c15_log",
+      "source": [
+        [
+          "mobis",
+          "cultures",
+          "dinosaure"
+        ]
+      ]
+    },
+    {
+      "biome": "forest",
+      "kind": "details",
+      "name": "mushroom_c21_crackableB",
+      "source": [
+        [
+          "mobis",
+          "Temas",
+          "Campo",
+          "champignons"
+        ]
+      ]
+    },
+    {
+      "biome": "forest",
+      "kind": "details",
+      "name": "easter_c20_campingessentials",
+      "source": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2020"
+        ]
+      ]
+    },
+    {
+      "biome": "forest",
+      "kind": "details",
+      "name": "nature18_spar_tronc",
+      "source": [
+        [
+          "mobis",
+          "creation",
+          "sparwari",
+          "Naturaleza"
+        ]
+      ]
+    },
+    {
+      "biome": "forest",
+      "kind": "details",
+      "name": "autumn15_stump",
+      "source": [
+        [
+          "mobis",
+          "Temporadas",
+          "Otoño"
+        ]
+      ]
+    },
+    {
+      "biome": "forest",
+      "kind": "details",
+      "name": "easter_c20_stickteepee",
+      "source": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2020"
+        ]
+      ]
+    },
+    {
+      "biome": "forest",
+      "kind": "details",
+      "name": "picnic_basket",
+      "source": [
+        [
+          "mobis",
+          "Temas",
+          "Campo"
+        ]
+      ]
+    },
+    {
+      "biome": "forest",
+      "kind": "rocks",
+      "name": "anc_mossyrock",
+      "source": [
+        [
+          "mobis",
+          "cultures",
+          "anciens"
+        ]
+      ]
+    },
+    {
+      "biome": "forest",
+      "kind": "rocks",
+      "name": "rela_rock",
+      "source": [
+        [
+          "mobis",
+          "Temas",
+          "zen",
+          "relax"
+        ]
+      ]
+    },
+    {
+      "biome": "forest",
+      "kind": "rocks",
+      "name": "rela_stone",
+      "source": [
+        [
+          "mobis",
+          "Temas",
+          "zen",
+          "relax"
+        ]
+      ]
+    },
+    {
+      "biome": "forest",
+      "kind": "rocks",
+      "name": "dino_c15_rocksmall",
+      "source": [
+        [
+          "mobis",
+          "cultures",
+          "dinosaure"
+        ]
+      ]
+    },
+    {
+      "biome": "forest",
+      "kind": "rocks",
+      "name": "jp_c22_rock",
+      "source": [
+        [
+          "mobis",
+          "cultures",
+          "japon",
+          "japon   2022"
+        ]
+      ]
+    },
+    {
+      "biome": "forest",
+      "kind": "rocks",
+      "name": "dino_c15_rocklarge",
+      "source": [
+        [
+          "mobis",
+          "cultures",
+          "dinosaure"
+        ]
+      ]
+    },
+    {
+      "biome": "forest",
+      "kind": "roadside",
+      "name": "country_well",
+      "source": [
+        [
+          "mobis",
+          "Temas",
+          "Campo"
+        ]
+      ]
+    },
+    {
+      "biome": "forest",
+      "kind": "roadside",
+      "name": "picnic_chair",
+      "source": [
+        [
+          "mobis",
+          "Temas",
+          "Campo"
+        ]
+      ]
+    },
+    {
+      "biome": "forest",
+      "kind": "roadside",
+      "name": "grunge_bench",
+      "source": [
+        [
+          "mobis",
+          "gammes",
+          "grunge"
+        ]
+      ]
+    },
+    {
+      "biome": "woodland",
+      "kind": "trees",
+      "name": "anc_talltree",
+      "source": [
+        [
+          "mobis",
+          "cultures",
+          "anciens"
+        ]
+      ]
+    },
+    {
+      "biome": "woodland",
+      "kind": "trees",
+      "name": "easter_c17_tree",
+      "source": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2017"
+        ]
+      ]
+    },
+    {
+      "biome": "woodland",
+      "kind": "trees",
+      "name": "dino_c15_tree2",
+      "source": [
+        [
+          "mobis",
+          "cultures",
+          "dinosaure"
+        ]
+      ]
+    },
+    {
+      "biome": "woodland",
+      "kind": "trees",
+      "name": "dino_c15_tree1",
+      "source": [
+        [
+          "mobis",
+          "cultures",
+          "dinosaure"
+        ]
+      ]
+    },
+    {
+      "biome": "woodland",
+      "kind": "trees",
+      "name": "stories_shakespeare_tree",
+      "source": [
+        [
+          "mobis",
+          "gammes",
+          "shakespeare"
+        ]
+      ]
+    },
+    {
+      "biome": "woodland",
+      "kind": "trees",
+      "name": "autumn_c20_tree2",
+      "source": [
+        [
+          "mobis",
+          "Temporadas",
+          "Otoño",
+          "Otoño   2020"
+        ]
+      ]
+    },
+    {
+      "biome": "woodland",
+      "kind": "trees",
+      "name": "autumn_c20_tree4",
+      "source": [
+        [
+          "mobis",
+          "Temporadas",
+          "Otoño",
+          "Otoño   2020"
+        ]
+      ]
+    },
+    {
+      "biome": "woodland",
+      "kind": "trees",
+      "name": "tree_1",
+      "source": [
+        [
+          "mobis",
+          "harry   potter",
+          "vegetation"
+        ]
+      ]
+    },
+    {
+      "biome": "woodland",
+      "kind": "trees",
+      "name": "tree_2",
+      "source": [
+        [
+          "mobis",
+          "harry   potter",
+          "vegetation"
+        ]
+      ]
+    },
+    {
+      "biome": "woodland",
+      "kind": "trees",
+      "name": "anc_talltree_snake",
+      "source": [
+        [
+          "mobis",
+          "cultures",
+          "anciens"
+        ]
+      ]
+    },
+    {
+      "biome": "woodland",
+      "kind": "plants",
+      "name": "dino_c15_plant1",
+      "source": [
+        [
+          "mobis",
+          "cultures",
+          "dinosaure"
+        ]
+      ]
+    },
+    {
+      "biome": "woodland",
+      "kind": "plants",
+      "name": "dino_c15_plant2",
+      "source": [
+        [
+          "mobis",
+          "cultures",
+          "dinosaure"
+        ]
+      ]
+    },
+    {
+      "biome": "woodland",
+      "kind": "plants",
+      "name": "lt_c15_bush",
+      "source": [
+        [
+          "mobis",
+          "cultures",
+          "tribu   perdue"
+        ]
+      ]
+    },
+    {
+      "biome": "woodland",
+      "kind": "details",
+      "name": "eco_mush2",
+      "source": [
+        [
+          "mobis",
+          "gammes",
+          "ecotron"
+        ]
+      ]
+    },
+    {
+      "biome": "woodland",
+      "kind": "details",
+      "name": "country_log",
+      "source": [
+        [
+          "mobis",
+          "Temas",
+          "Campo"
+        ]
+      ]
+    },
+    {
+      "biome": "woodland",
+      "kind": "details",
+      "name": "dino_c15_log",
+      "source": [
+        [
+          "mobis",
+          "cultures",
+          "dinosaure"
+        ]
+      ]
+    },
+    {
+      "biome": "woodland",
+      "kind": "details",
+      "name": "mushroom_c21_bigmushroom",
+      "source": [
+        [
+          "mobis",
+          "Temas",
+          "Campo",
+          "champignons"
+        ]
+      ]
+    },
+    {
+      "biome": "woodland",
+      "kind": "details",
+      "name": "nature18_spar_tronc",
+      "source": [
+        [
+          "mobis",
+          "creation",
+          "sparwari",
+          "Naturaleza"
+        ]
+      ]
+    },
+    {
+      "biome": "woodland",
+      "kind": "details",
+      "name": "autumn15_stump",
+      "source": [
+        [
+          "mobis",
+          "Temporadas",
+          "Otoño"
+        ]
+      ]
+    },
+    {
+      "biome": "woodland",
+      "kind": "rocks",
+      "name": "anc_mossyrock",
+      "source": [
+        [
+          "mobis",
+          "cultures",
+          "anciens"
+        ]
+      ]
+    },
+    {
+      "biome": "woodland",
+      "kind": "rocks",
+      "name": "rela_rock",
+      "source": [
+        [
+          "mobis",
+          "Temas",
+          "zen",
+          "relax"
+        ]
+      ]
+    },
+    {
+      "biome": "woodland",
+      "kind": "rocks",
+      "name": "dino_c15_rocklarge",
+      "source": [
+        [
+          "mobis",
+          "cultures",
+          "dinosaure"
+        ]
+      ]
+    },
+    {
+      "biome": "woodland",
+      "kind": "roadside",
+      "name": "country_well",
+      "source": [
+        [
+          "mobis",
+          "Temas",
+          "Campo"
+        ]
+      ]
+    },
+    {
+      "biome": "woodland",
+      "kind": "roadside",
+      "name": "picnic_chair",
+      "source": [
+        [
+          "mobis",
+          "Temas",
+          "Campo"
+        ]
+      ]
+    },
+    {
+      "biome": "meadow",
+      "kind": "trees",
+      "name": "easter_c17_peartree",
+      "source": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2017"
+        ]
+      ]
+    },
+    {
+      "biome": "meadow",
+      "kind": "trees",
+      "name": "easter_c17_tree",
+      "source": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2017"
+        ]
+      ]
+    },
+    {
+      "biome": "meadow",
+      "kind": "trees",
+      "name": "easter_c22_tree",
+      "source": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2022"
+        ]
+      ]
+    },
+    {
+      "biome": "meadow",
+      "kind": "plants",
+      "name": "easter_c17_raspbush",
+      "source": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2017"
+        ]
+      ]
+    },
+    {
+      "biome": "meadow",
+      "kind": "plants",
+      "name": "easter_c17_blkberrybush",
+      "source": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2017"
+        ]
+      ]
+    },
+    {
+      "biome": "meadow",
+      "kind": "details",
+      "name": "country_log",
+      "source": [
+        [
+          "mobis",
+          "Temas",
+          "Campo"
+        ]
+      ]
+    },
+    {
+      "biome": "meadow",
+      "kind": "details",
+      "name": "country_scarecrow",
+      "source": [
+        [
+          "mobis",
+          "Temas",
+          "Campo"
+        ]
+      ]
+    },
+    {
+      "biome": "meadow",
+      "kind": "details",
+      "name": "easter_c20_campingessentials",
+      "source": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2020"
+        ]
+      ]
+    },
+    {
+      "biome": "meadow",
+      "kind": "rocks",
+      "name": "rela_rock",
+      "source": [
+        [
+          "mobis",
+          "Temas",
+          "zen",
+          "relax"
+        ]
+      ]
+    },
+    {
+      "biome": "meadow",
+      "kind": "rocks",
+      "name": "rela_stone",
+      "source": [
+        [
+          "mobis",
+          "Temas",
+          "zen",
+          "relax"
+        ]
+      ]
+    },
+    {
+      "biome": "meadow",
+      "kind": "roadside",
+      "name": "country_well",
+      "source": [
+        [
+          "mobis",
+          "Temas",
+          "Campo"
+        ]
+      ]
+    },
+    {
+      "biome": "meadow",
+      "kind": "roadside",
+      "name": "picnic_chair",
+      "source": [
+        [
+          "mobis",
+          "Temas",
+          "Campo"
+        ]
+      ]
+    },
+    {
+      "biome": "park",
+      "kind": "trees",
+      "name": "easter_c17_peartree",
+      "source": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2017"
+        ]
+      ]
+    },
+    {
+      "biome": "park",
+      "kind": "trees",
+      "name": "easter_c17_tree",
+      "source": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2017"
+        ]
+      ]
+    },
+    {
+      "biome": "park",
+      "kind": "trees",
+      "name": "easter_c22_tree",
+      "source": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2022"
+        ]
+      ]
+    },
+    {
+      "biome": "park",
+      "kind": "plants",
+      "name": "easter_c17_raspbush",
+      "source": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2017"
+        ]
+      ]
+    },
+    {
+      "biome": "park",
+      "kind": "plants",
+      "name": "easter_c17_strawbsbush",
+      "source": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2017"
+        ]
+      ]
+    },
+    {
+      "biome": "park",
+      "kind": "plants",
+      "name": "garden_flowerbed",
+      "source": [
+        [
+          "mobis",
+          "Temas",
+          "Campo",
+          "jardinage"
+        ]
+      ]
+    },
+    {
+      "biome": "park",
+      "kind": "plants",
+      "name": "garden_lupin1",
+      "source": [
+        [
+          "mobis",
+          "gammes",
+          "flower   power"
+        ]
+      ]
+    },
+    {
+      "biome": "park",
+      "kind": "plants",
+      "name": "garden_lupin2",
+      "source": [
+        [
+          "mobis",
+          "gammes",
+          "flower   power"
+        ]
+      ]
+    },
+    {
+      "biome": "park",
+      "kind": "plants",
+      "name": "garden_lupin3",
+      "source": [
+        [
+          "mobis",
+          "gammes",
+          "flower   power"
+        ]
+      ]
+    },
+    {
+      "biome": "park",
+      "kind": "plants",
+      "name": "garden_lupin4",
+      "source": [
+        [
+          "mobis",
+          "gammes",
+          "flower   power"
+        ]
+      ]
+    },
+    {
+      "biome": "park",
+      "kind": "plants",
+      "name": "garden_lupin5",
+      "source": [
+        [
+          "mobis",
+          "gammes",
+          "flower   power"
+        ]
+      ]
+    },
+    {
+      "biome": "park",
+      "kind": "plants",
+      "name": "garden_mursu",
+      "source": [
+        [
+          "mobis",
+          "gammes",
+          "flower   power"
+        ]
+      ]
+    },
+    {
+      "biome": "park",
+      "kind": "plants",
+      "name": "garden_mursu2",
+      "source": [
+        [
+          "mobis",
+          "gammes",
+          "flower   power"
+        ]
+      ]
+    },
+    {
+      "biome": "park",
+      "kind": "plants",
+      "name": "garden_mursu3",
+      "source": [
+        [
+          "mobis",
+          "gammes",
+          "flower   power"
+        ]
+      ]
+    },
+    {
+      "biome": "park",
+      "kind": "plants",
+      "name": "garden_mursu4",
+      "source": [
+        [
+          "mobis",
+          "gammes",
+          "flower   power"
+        ]
+      ]
+    },
+    {
+      "biome": "park",
+      "kind": "details",
+      "name": "garden_birdbath",
+      "source": [
+        [
+          "mobis",
+          "Temas",
+          "Campo",
+          "jardinage"
+        ]
+      ]
+    },
+    {
+      "biome": "park",
+      "kind": "details",
+      "name": "garden_fishgnome",
+      "source": [
+        [
+          "mobis",
+          "Temas",
+          "Campo",
+          "jardinage"
+        ]
+      ]
+    },
+    {
+      "biome": "park",
+      "kind": "details",
+      "name": "garden_basket",
+      "source": [
+        [
+          "mobis",
+          "Temas",
+          "Campo",
+          "jardinage"
+        ]
+      ]
+    },
+    {
+      "biome": "park",
+      "kind": "details",
+      "name": "picnic_basket",
+      "source": [
+        [
+          "mobis",
+          "Temas",
+          "Campo"
+        ]
+      ]
+    },
+    {
+      "biome": "park",
+      "kind": "details",
+      "name": "rare_fountain",
+      "source": [
+        [
+          "equipe",
+          "extra   rares"
+        ],
+        [
+          "diamants",
+          "extra   rares",
+          "fontaines"
+        ],
+        [
+          "equipe",
+          "les   extras",
+          "extra   rares   clean"
+        ]
+      ]
+    },
+    {
+      "biome": "park",
+      "kind": "rocks",
+      "name": "rela_rock",
+      "source": [
+        [
+          "mobis",
+          "Temas",
+          "zen",
+          "relax"
+        ]
+      ]
+    },
+    {
+      "biome": "park",
+      "kind": "roadside",
+      "name": "country_well",
+      "source": [
+        [
+          "mobis",
+          "Temas",
+          "Campo"
+        ]
+      ]
+    },
+    {
+      "biome": "park",
+      "kind": "roadside",
+      "name": "picnic_chair",
+      "source": [
+        [
+          "mobis",
+          "Temas",
+          "Campo"
+        ]
+      ]
+    },
+    {
+      "biome": "park",
+      "kind": "roadside",
+      "name": "grunge_bench",
+      "source": [
+        [
+          "mobis",
+          "gammes",
+          "grunge"
+        ]
+      ]
+    },
+    {
+      "biome": "desert",
+      "kind": "roadside",
+      "name": "country_well",
+      "source": [
+        [
+          "mobis",
+          "Temas",
+          "Campo"
+        ]
+      ]
+    },
+    {
+      "biome": "snow",
+      "kind": "details",
+      "name": "xmas2011_snowlog",
+      "source": [
+        [
+          "mobis",
+          "Temporadas",
+          "Navidad",
+          "Navidad   2011"
+        ]
+      ]
+    },
+    {
+      "biome": "ruins",
+      "kind": "details",
+      "name": "country_log",
+      "source": [
+        [
+          "mobis",
+          "Temas",
+          "Campo"
+        ]
+      ]
+    },
+    {
+      "biome": "ruins",
+      "kind": "roadside",
+      "name": "grunge_bench",
+      "source": [
+        [
+          "mobis",
+          "gammes",
+          "grunge"
+        ]
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "biome": "desert",
+      "kind": "details",
+      "name": "wildwest_cactus3",
+      "reason": "missing catalog/native asset or incompatible footprint"
+    }
+  ]
+}

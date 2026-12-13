@@ -1,0 +1,5602 @@
+{
+  "version": 4,
+  "catalogDefinitions": 51104,
+  "selectedUniqueFurniture": 103,
+  "selections": [
+    {
+      "biome": "forest",
+      "role": "trees",
+      "classname": "env_tree1",
+      "id": 1519,
+      "name": "Arbre love 1",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "env_tree1.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Campagne"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "Campo"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "forest",
+      "role": "trees",
+      "classname": "env_tree3",
+      "id": 1514,
+      "name": "Arbre love 3",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "env_tree3.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Campagne"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "Campo"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "forest",
+      "role": "trees",
+      "classname": "env_tree4",
+      "id": 1522,
+      "name": "Arbre love 4",
+      "width": 2,
+      "length": 2,
+      "walkable": true,
+      "asset": "env_tree4.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Campagne"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "Campo"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "forest",
+      "role": "trees",
+      "classname": "easter_c17_tree",
+      "id": 9442,
+      "name": "Chêne",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "easter_c17_tree.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Paques",
+          "Pâques 2017"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2017"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "forest",
+      "role": "trees",
+      "classname": "easter_c22_tree",
+      "id": 12714,
+      "name": "Arbre étroit",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "easter_c22_tree.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Paques",
+          "Pâques 2022"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2022"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "forest",
+      "role": "trees",
+      "classname": "tree_1",
+      "id": 71884,
+      "name": "Petit sapin",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "tree_1.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Harry Potter",
+          "Végétation"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "harry   potter",
+          "vegetation"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "forest",
+      "role": "trees",
+      "classname": "tree_2",
+      "id": 71885,
+      "name": "Arbre à feuilles",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "tree_2.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Harry Potter",
+          "Végétation"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "harry   potter",
+          "vegetation"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "forest",
+      "role": "plants",
+      "classname": "easter_c17_raspbush",
+      "id": 9434,
+      "name": "Buisson à Framboises",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "easter_c17_raspbush.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Paques",
+          "Pâques 2017"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2017"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "forest",
+      "role": "plants",
+      "classname": "easter_c17_blkberrybush",
+      "id": 9444,
+      "name": "Buisson à Myrtilles",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "easter_c17_blkberrybush.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Paques",
+          "Pâques 2017"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2017"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "forest",
+      "role": "plants",
+      "classname": "bush_1",
+      "id": 71685,
+      "name": "Buisson vert",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "bush_1.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Harry Potter",
+          "Végétation"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "harry   potter",
+          "vegetation"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "forest",
+      "role": "plants",
+      "classname": "bush_2",
+      "id": 71686,
+      "name": "Buisson haut",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "bush_2.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Harry Potter",
+          "Végétation"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "harry   potter",
+          "vegetation"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "forest",
+      "role": "plants",
+      "classname": "habbox_dream_c24_moss",
+      "id": 1688637,
+      "name": "Mousse de rêve",
+      "width": 1,
+      "length": 1,
+      "walkable": true,
+      "asset": "habbox_dream_c24_moss.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Nouveautés",
+          "Rêve 2024"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "nouveautes",
+          "reve   2024"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "forest",
+      "role": "details",
+      "classname": "eco_mush1",
+      "id": 1542,
+      "name": "Champignon vénéneux",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "eco_mush1.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Gammes",
+          "Ecotron"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "gammes",
+          "ecotron"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "forest",
+      "role": "details",
+      "classname": "eco_mush2",
+      "id": 1547,
+      "name": "Amanite tue-mouches",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "eco_mush2.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Gammes",
+          "Ecotron"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "gammes",
+          "ecotron"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "forest",
+      "role": "details",
+      "classname": "country_log",
+      "id": 1557,
+      "name": "Tronc d'arbres",
+      "width": 2,
+      "length": 1,
+      "walkable": false,
+      "asset": "country_log.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Campagne"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "Campo"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "forest",
+      "role": "details",
+      "classname": "dino_c15_log",
+      "id": 8126,
+      "name": "Tronc moussu",
+      "width": 2,
+      "length": 1,
+      "walkable": false,
+      "asset": "dino_c15_log.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Cultures",
+          "Dinosaure"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "cultures",
+          "dinosaure"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "forest",
+      "role": "details",
+      "classname": "mushroom_c21_crackableB",
+      "id": 33537,
+      "name": "Souche champi (non crackable)",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "mushroom_c21_crackableB.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Campagne",
+          "Champignons"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "Campo",
+          "champignons"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "forest",
+      "role": "details",
+      "classname": "autumn15_stump",
+      "id": 5869416,
+      "name": "Souche d'Automne",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "autumn15_stump.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Automne"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "Otoño"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "forest",
+      "role": "details",
+      "classname": "nature18_spar_tronc",
+      "id": 8647319,
+      "name": "Tronc",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "nature18_spar_tronc.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Création",
+          "Sparwari",
+          "Nature"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "creation",
+          "sparwari",
+          "Naturaleza"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "forest",
+      "role": "rocks",
+      "classname": "anc_mossyrock",
+      "id": 4652,
+      "name": "Caillou couvert de mousse",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "anc_mossyrock.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Cultures",
+          "Anciens"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "cultures",
+          "anciens"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "forest",
+      "role": "rocks",
+      "classname": "rela_rock",
+      "id": 1638,
+      "name": "Cailloux",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "rela_rock.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Zen",
+          "Relax"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "zen",
+          "relax"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "forest",
+      "role": "rocks",
+      "classname": "rela_stone",
+      "id": 1626,
+      "name": "Pierres",
+      "width": 1,
+      "length": 1,
+      "walkable": true,
+      "asset": "rela_stone.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Zen",
+          "Relax"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "zen",
+          "relax"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "forest",
+      "role": "rocks",
+      "classname": "dino_c15_rocksmall",
+      "id": 8101,
+      "name": "Rocher Minuscule",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "dino_c15_rocksmall.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Cultures",
+          "Dinosaure"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "cultures",
+          "dinosaure"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "forest",
+      "role": "rocks",
+      "classname": "jp_c22_rock",
+      "id": 13287,
+      "name": "Roches naturelles Onsen",
+      "width": 1,
+      "length": 2,
+      "walkable": true,
+      "asset": "jp_c22_rock.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Cultures",
+          "Japon",
+          "Japon 2022"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "cultures",
+          "japon",
+          "japon   2022"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "forest",
+      "role": "animals",
+      "classname": "autumn15_squirrel",
+      "id": 5869415,
+      "name": "Écureuil d'Automne",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "autumn15_squirrel.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Automne"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "Otoño"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "forest",
+      "role": "animals",
+      "classname": "hygge_r18_fox",
+      "id": 68948,
+      "name": "Renard endormi",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "hygge_r18_fox.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Gammes",
+          "Confort"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "gammes",
+          "confort"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "forest",
+      "role": "animals",
+      "classname": "uni_owl",
+      "id": 900371,
+      "name": "Hootie la Chouette",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "uni_owl.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "École",
+          "Université"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "ecole",
+          "universite"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "forest",
+      "role": "buildings",
+      "classname": "easter_c24_cottage",
+      "id": 17289,
+      "name": "Cottage Fée ancien",
+      "width": 3,
+      "length": 3,
+      "walkable": true,
+      "asset": "easter_c24_cottage.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Paques",
+          "Pâques 2024"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2024"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "forest",
+      "role": "roadside",
+      "classname": "picnic_chair",
+      "id": 90090,
+      "name": "Siège souche",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "picnic_chair.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Campagne"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "Campo"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "forest",
+      "role": "landmarks",
+      "classname": "easter_c20_foresttree",
+      "id": 6200337,
+      "name": "Arbre fin",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "easter_c20_foresttree.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Paques",
+          "Paques 2020"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2020"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "forest",
+      "role": "landmarks",
+      "classname": "dino_c15_tree2",
+      "id": 8113,
+      "name": "Arbre Ginkgo",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "dino_c15_tree2.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Cultures",
+          "Dinosaure"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "cultures",
+          "dinosaure"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "forest",
+      "role": "water",
+      "classname": "garden_pond",
+      "id": 9054,
+      "name": "Étang",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "garden_pond.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Campagne",
+          "Jardinage"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "Campo",
+          "jardinage"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "forest",
+      "role": "water",
+      "classname": "autumn_r20_pond",
+      "id": 77686,
+      "name": "Mare à Souhaits d'automne",
+      "width": 1,
+      "length": 2,
+      "walkable": false,
+      "asset": "autumn_r20_pond.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Automne",
+          "Automne 2020"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "Otoño",
+          "Otoño   2020"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "forest",
+      "role": "waterside",
+      "classname": "saposs_h17_sapos",
+      "id": 58149,
+      "name": "Grenouille verte",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "saposs_h17_sapos.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Harry Potter",
+          "Végétation"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "harry   potter",
+          "vegetation"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "forest",
+      "role": "camp",
+      "classname": "tent_beige",
+      "id": 5133,
+      "name": "Tente Beige",
+      "width": 2,
+      "length": 3,
+      "walkable": false,
+      "asset": "tent_beige.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Camping"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "Camping"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "forest",
+      "role": "camp",
+      "classname": "fall_c23_campfire",
+      "id": 16145,
+      "name": "Feu de camp d'automne",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "fall_c23_campfire.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Automne",
+          "Automne 2023"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "Otoño",
+          "Otoño   2023"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "forest",
+      "role": "camp",
+      "classname": "easter_c20_campingessentials",
+      "id": 6200323,
+      "name": "Essentiels de camping",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "easter_c20_campingessentials.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Paques",
+          "Paques 2020"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2020"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "forest",
+      "role": "camp",
+      "classname": "picnic_chair",
+      "id": 90090,
+      "name": "Siège souche",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "picnic_chair.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Campagne"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "Campo"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "forest",
+      "role": "settlement",
+      "classname": "country_well",
+      "id": 1546,
+      "name": "Puits",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "country_well.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Campagne"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "Campo"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "forest",
+      "role": "settlement",
+      "classname": "wildwest_crate",
+      "id": 900311,
+      "name": "Caisse en bois",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "wildwest_crate.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Cultures",
+          "Western"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "cultures",
+          "Oeste"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "woodland",
+      "role": "trees",
+      "classname": "tree_1",
+      "id": 71884,
+      "name": "Petit sapin",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "tree_1.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Harry Potter",
+          "Végétation"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "harry   potter",
+          "vegetation"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "woodland",
+      "role": "trees",
+      "classname": "tree_2",
+      "id": 71885,
+      "name": "Arbre à feuilles",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "tree_2.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Harry Potter",
+          "Végétation"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "harry   potter",
+          "vegetation"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "woodland",
+      "role": "trees",
+      "classname": "env_tree1",
+      "id": 1519,
+      "name": "Arbre love 1",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "env_tree1.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Campagne"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "Campo"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "woodland",
+      "role": "trees",
+      "classname": "env_tree3",
+      "id": 1514,
+      "name": "Arbre love 3",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "env_tree3.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Campagne"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "Campo"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "woodland",
+      "role": "trees",
+      "classname": "easter_c17_tree",
+      "id": 9442,
+      "name": "Chêne",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "easter_c17_tree.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Paques",
+          "Pâques 2017"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2017"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "woodland",
+      "role": "trees",
+      "classname": "easter_c22_tree",
+      "id": 12714,
+      "name": "Arbre étroit",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "easter_c22_tree.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Paques",
+          "Pâques 2022"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2022"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "woodland",
+      "role": "plants",
+      "classname": "bush_1",
+      "id": 71685,
+      "name": "Buisson vert",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "bush_1.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Harry Potter",
+          "Végétation"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "harry   potter",
+          "vegetation"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "woodland",
+      "role": "plants",
+      "classname": "bush_2",
+      "id": 71686,
+      "name": "Buisson haut",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "bush_2.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Harry Potter",
+          "Végétation"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "harry   potter",
+          "vegetation"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "woodland",
+      "role": "plants",
+      "classname": "habbox_dream_c24_moss",
+      "id": 1688637,
+      "name": "Mousse de rêve",
+      "width": 1,
+      "length": 1,
+      "walkable": true,
+      "asset": "habbox_dream_c24_moss.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Nouveautés",
+          "Rêve 2024"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "nouveautes",
+          "reve   2024"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "woodland",
+      "role": "details",
+      "classname": "eco_mush1",
+      "id": 1542,
+      "name": "Champignon vénéneux",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "eco_mush1.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Gammes",
+          "Ecotron"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "gammes",
+          "ecotron"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "woodland",
+      "role": "details",
+      "classname": "eco_mush2",
+      "id": 1547,
+      "name": "Amanite tue-mouches",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "eco_mush2.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Gammes",
+          "Ecotron"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "gammes",
+          "ecotron"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "woodland",
+      "role": "details",
+      "classname": "country_log",
+      "id": 1557,
+      "name": "Tronc d'arbres",
+      "width": 2,
+      "length": 1,
+      "walkable": false,
+      "asset": "country_log.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Campagne"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "Campo"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "woodland",
+      "role": "details",
+      "classname": "dino_c15_log",
+      "id": 8126,
+      "name": "Tronc moussu",
+      "width": 2,
+      "length": 1,
+      "walkable": false,
+      "asset": "dino_c15_log.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Cultures",
+          "Dinosaure"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "cultures",
+          "dinosaure"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "woodland",
+      "role": "details",
+      "classname": "mushroom_c21_crackableB",
+      "id": 33537,
+      "name": "Souche champi (non crackable)",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "mushroom_c21_crackableB.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Campagne",
+          "Champignons"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "Campo",
+          "champignons"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "woodland",
+      "role": "details",
+      "classname": "autumn15_stump",
+      "id": 5869416,
+      "name": "Souche d'Automne",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "autumn15_stump.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Automne"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "Otoño"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "woodland",
+      "role": "details",
+      "classname": "nature18_spar_tronc",
+      "id": 8647319,
+      "name": "Tronc",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "nature18_spar_tronc.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Création",
+          "Sparwari",
+          "Nature"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "creation",
+          "sparwari",
+          "Naturaleza"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "woodland",
+      "role": "rocks",
+      "classname": "anc_mossyrock",
+      "id": 4652,
+      "name": "Caillou couvert de mousse",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "anc_mossyrock.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Cultures",
+          "Anciens"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "cultures",
+          "anciens"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "woodland",
+      "role": "rocks",
+      "classname": "rela_rock",
+      "id": 1638,
+      "name": "Cailloux",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "rela_rock.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Zen",
+          "Relax"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "zen",
+          "relax"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "woodland",
+      "role": "rocks",
+      "classname": "rela_stone",
+      "id": 1626,
+      "name": "Pierres",
+      "width": 1,
+      "length": 1,
+      "walkable": true,
+      "asset": "rela_stone.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Zen",
+          "Relax"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "zen",
+          "relax"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "woodland",
+      "role": "rocks",
+      "classname": "dino_c15_rocksmall",
+      "id": 8101,
+      "name": "Rocher Minuscule",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "dino_c15_rocksmall.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Cultures",
+          "Dinosaure"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "cultures",
+          "dinosaure"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "woodland",
+      "role": "rocks",
+      "classname": "jp_c22_rock",
+      "id": 13287,
+      "name": "Roches naturelles Onsen",
+      "width": 1,
+      "length": 2,
+      "walkable": true,
+      "asset": "jp_c22_rock.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Cultures",
+          "Japon",
+          "Japon 2022"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "cultures",
+          "japon",
+          "japon   2022"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "woodland",
+      "role": "animals",
+      "classname": "autumn15_squirrel",
+      "id": 5869415,
+      "name": "Écureuil d'Automne",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "autumn15_squirrel.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Automne"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "Otoño"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "woodland",
+      "role": "animals",
+      "classname": "hygge_r18_fox",
+      "id": 68948,
+      "name": "Renard endormi",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "hygge_r18_fox.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Gammes",
+          "Confort"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "gammes",
+          "confort"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "woodland",
+      "role": "animals",
+      "classname": "uni_owl",
+      "id": 900371,
+      "name": "Hootie la Chouette",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "uni_owl.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "École",
+          "Université"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "ecole",
+          "universite"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "woodland",
+      "role": "buildings",
+      "classname": "easter_c24_cottage",
+      "id": 17289,
+      "name": "Cottage Fée ancien",
+      "width": 3,
+      "length": 3,
+      "walkable": true,
+      "asset": "easter_c24_cottage.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Paques",
+          "Pâques 2024"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2024"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "woodland",
+      "role": "roadside",
+      "classname": "picnic_chair",
+      "id": 90090,
+      "name": "Siège souche",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "picnic_chair.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Campagne"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "Campo"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "woodland",
+      "role": "landmarks",
+      "classname": "anc_talltree",
+      "id": 4464,
+      "name": "Grand arbre",
+      "width": 2,
+      "length": 2,
+      "walkable": false,
+      "asset": "anc_talltree.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Cultures",
+          "Anciens"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "cultures",
+          "anciens"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "woodland",
+      "role": "landmarks",
+      "classname": "easter_c20_foresttree",
+      "id": 6200337,
+      "name": "Arbre fin",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "easter_c20_foresttree.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Paques",
+          "Paques 2020"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2020"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "woodland",
+      "role": "landmarks",
+      "classname": "dino_c15_tree2",
+      "id": 8113,
+      "name": "Arbre Ginkgo",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "dino_c15_tree2.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Cultures",
+          "Dinosaure"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "cultures",
+          "dinosaure"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "woodland",
+      "role": "water",
+      "classname": "autumn_r20_pond",
+      "id": 77686,
+      "name": "Mare à Souhaits d'automne",
+      "width": 1,
+      "length": 2,
+      "walkable": false,
+      "asset": "autumn_r20_pond.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Automne",
+          "Automne 2020"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "Otoño",
+          "Otoño   2020"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "woodland",
+      "role": "water",
+      "classname": "garden_pond",
+      "id": 9054,
+      "name": "Étang",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "garden_pond.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Campagne",
+          "Jardinage"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "Campo",
+          "jardinage"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "woodland",
+      "role": "waterside",
+      "classname": "saposs_h17_sapos",
+      "id": 58149,
+      "name": "Grenouille verte",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "saposs_h17_sapos.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Harry Potter",
+          "Végétation"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "harry   potter",
+          "vegetation"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "woodland",
+      "role": "camp",
+      "classname": "tent_beige",
+      "id": 5133,
+      "name": "Tente Beige",
+      "width": 2,
+      "length": 3,
+      "walkable": false,
+      "asset": "tent_beige.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Camping"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "Camping"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "woodland",
+      "role": "camp",
+      "classname": "fall_c23_campfire",
+      "id": 16145,
+      "name": "Feu de camp d'automne",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "fall_c23_campfire.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Automne",
+          "Automne 2023"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "Otoño",
+          "Otoño   2023"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "woodland",
+      "role": "camp",
+      "classname": "easter_c20_campingessentials",
+      "id": 6200323,
+      "name": "Essentiels de camping",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "easter_c20_campingessentials.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Paques",
+          "Paques 2020"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2020"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "woodland",
+      "role": "camp",
+      "classname": "picnic_chair",
+      "id": 90090,
+      "name": "Siège souche",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "picnic_chair.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Campagne"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "Campo"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "woodland",
+      "role": "settlement",
+      "classname": "wildwest_crate",
+      "id": 900311,
+      "name": "Caisse en bois",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "wildwest_crate.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Cultures",
+          "Western"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "cultures",
+          "Oeste"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "meadow",
+      "role": "trees",
+      "classname": "easter_c17_tree",
+      "id": 9442,
+      "name": "Chêne",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "easter_c17_tree.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Paques",
+          "Pâques 2017"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2017"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "meadow",
+      "role": "trees",
+      "classname": "easter_c22_tree",
+      "id": 12714,
+      "name": "Arbre étroit",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "easter_c22_tree.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Paques",
+          "Pâques 2022"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2022"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "meadow",
+      "role": "trees",
+      "classname": "eco_tree1",
+      "id": 1489,
+      "name": "Oranger",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "eco_tree1.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Gammes",
+          "Ecotron"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "gammes",
+          "ecotron"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "meadow",
+      "role": "trees",
+      "classname": "eco_tree2",
+      "id": 1506,
+      "name": "Poirier",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "eco_tree2.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Gammes",
+          "Ecotron"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "gammes",
+          "ecotron"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "meadow",
+      "role": "trees",
+      "classname": "easter_c17_peartree",
+      "id": 9429,
+      "name": "Poirier",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "easter_c17_peartree.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Paques",
+          "Pâques 2017"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2017"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "meadow",
+      "role": "trees",
+      "classname": "easter_c17_appletree",
+      "id": 9409,
+      "name": "Pommier",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "easter_c17_appletree.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Paques",
+          "Pâques 2017"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2017"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "meadow",
+      "role": "plants",
+      "classname": "easter_c17_raspbush",
+      "id": 9434,
+      "name": "Buisson à Framboises",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "easter_c17_raspbush.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Paques",
+          "Pâques 2017"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2017"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "meadow",
+      "role": "plants",
+      "classname": "easter_c17_blkberrybush",
+      "id": 9444,
+      "name": "Buisson à Myrtilles",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "easter_c17_blkberrybush.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Paques",
+          "Pâques 2017"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2017"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "meadow",
+      "role": "plants",
+      "classname": "easter_c17_floweringbush",
+      "id": 9408,
+      "name": "Buisson à Fleurs",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "easter_c17_floweringbush.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Paques",
+          "Pâques 2017"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2017"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "meadow",
+      "role": "plants",
+      "classname": "garden_lupin1",
+      "id": 20239,
+      "name": "Lupin orange",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "garden_lupin1.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Gammes",
+          "Flower Power"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "gammes",
+          "flower   power"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "meadow",
+      "role": "plants",
+      "classname": "garden_lupin2",
+      "id": 20233,
+      "name": "Lupin bleu",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "garden_lupin2.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Gammes",
+          "Flower Power"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "gammes",
+          "flower   power"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "meadow",
+      "role": "plants",
+      "classname": "garden_lupin3",
+      "id": 20234,
+      "name": "Lupin rouge",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "garden_lupin3.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Gammes",
+          "Flower Power"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "gammes",
+          "flower   power"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "meadow",
+      "role": "details",
+      "classname": "country_log",
+      "id": 1557,
+      "name": "Tronc d'arbres",
+      "width": 2,
+      "length": 1,
+      "walkable": false,
+      "asset": "country_log.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Campagne"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "Campo"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "meadow",
+      "role": "details",
+      "classname": "autumn15_stump",
+      "id": 5869416,
+      "name": "Souche d'Automne",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "autumn15_stump.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Automne"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "Otoño"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "meadow",
+      "role": "rocks",
+      "classname": "rela_rock",
+      "id": 1638,
+      "name": "Cailloux",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "rela_rock.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Zen",
+          "Relax"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "zen",
+          "relax"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "meadow",
+      "role": "rocks",
+      "classname": "rela_stone",
+      "id": 1626,
+      "name": "Pierres",
+      "width": 1,
+      "length": 1,
+      "walkable": true,
+      "asset": "rela_stone.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Zen",
+          "Relax"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "zen",
+          "relax"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "meadow",
+      "role": "animals",
+      "classname": "easter_c22_agrias1",
+      "id": 12658,
+      "name": "Papillon agrias commun",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "easter_c22_agrias1.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Paques",
+          "Pâques 2022"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2022"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "meadow",
+      "role": "buildings",
+      "classname": "easter_c24_cottage",
+      "id": 17289,
+      "name": "Cottage Fée ancien",
+      "width": 3,
+      "length": 3,
+      "walkable": true,
+      "asset": "easter_c24_cottage.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Paques",
+          "Pâques 2024"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2024"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "meadow",
+      "role": "buildings",
+      "classname": "easter_c24_cottage2",
+      "id": 17290,
+      "name": "Cottage Fée rénové",
+      "width": 4,
+      "length": 4,
+      "walkable": true,
+      "asset": "easter_c24_cottage2.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Paques",
+          "Pâques 2024"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2024"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "meadow",
+      "role": "roadside",
+      "classname": "picnic_chair",
+      "id": 90090,
+      "name": "Siège souche",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "picnic_chair.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Campagne"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "Campo"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "meadow",
+      "role": "landmarks",
+      "classname": "country_well",
+      "id": 1546,
+      "name": "Puits",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "country_well.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Campagne"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "Campo"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "meadow",
+      "role": "water",
+      "classname": "garden_pond",
+      "id": 9054,
+      "name": "Étang",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "garden_pond.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Campagne",
+          "Jardinage"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "Campo",
+          "jardinage"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "meadow",
+      "role": "waterside",
+      "classname": "saposs_h17_sapos",
+      "id": 58149,
+      "name": "Grenouille verte",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "saposs_h17_sapos.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Harry Potter",
+          "Végétation"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "harry   potter",
+          "vegetation"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "meadow",
+      "role": "camp",
+      "classname": "tent_beige",
+      "id": 5133,
+      "name": "Tente Beige",
+      "width": 2,
+      "length": 3,
+      "walkable": false,
+      "asset": "tent_beige.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Camping"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "Camping"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "meadow",
+      "role": "camp",
+      "classname": "fall_c23_campfire",
+      "id": 16145,
+      "name": "Feu de camp d'automne",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "fall_c23_campfire.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Automne",
+          "Automne 2023"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "Otoño",
+          "Otoño   2023"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "meadow",
+      "role": "camp",
+      "classname": "easter_c20_campingessentials",
+      "id": 6200323,
+      "name": "Essentiels de camping",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "easter_c20_campingessentials.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Paques",
+          "Paques 2020"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2020"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "meadow",
+      "role": "camp",
+      "classname": "picnic_chair",
+      "id": 90090,
+      "name": "Siège souche",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "picnic_chair.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Campagne"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "Campo"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "meadow",
+      "role": "settlement",
+      "classname": "country_well",
+      "id": 1546,
+      "name": "Puits",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "country_well.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Campagne"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "Campo"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "meadow",
+      "role": "settlement",
+      "classname": "country_scarecrow",
+      "id": 1537,
+      "name": "Epouventail",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "country_scarecrow.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Campagne"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "Campo"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "meadow",
+      "role": "settlement",
+      "classname": "wildwest_crate",
+      "id": 900311,
+      "name": "Caisse en bois",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "wildwest_crate.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Cultures",
+          "Western"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "cultures",
+          "Oeste"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "meadow",
+      "role": "settlement",
+      "classname": "easter_c18_hutch",
+      "id": 19686,
+      "name": "Cabane à animaux",
+      "width": 1,
+      "length": 2,
+      "walkable": false,
+      "asset": "easter_c18_hutch.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Paques",
+          "Pâques 2018"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2018"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "park",
+      "role": "trees",
+      "classname": "eco_tree1",
+      "id": 1489,
+      "name": "Oranger",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "eco_tree1.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Gammes",
+          "Ecotron"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "gammes",
+          "ecotron"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "park",
+      "role": "trees",
+      "classname": "eco_tree2",
+      "id": 1506,
+      "name": "Poirier",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "eco_tree2.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Gammes",
+          "Ecotron"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "gammes",
+          "ecotron"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "park",
+      "role": "trees",
+      "classname": "easter_c17_peartree",
+      "id": 9429,
+      "name": "Poirier",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "easter_c17_peartree.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Paques",
+          "Pâques 2017"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2017"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "park",
+      "role": "trees",
+      "classname": "easter_c17_appletree",
+      "id": 9409,
+      "name": "Pommier",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "easter_c17_appletree.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Paques",
+          "Pâques 2017"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2017"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "park",
+      "role": "trees",
+      "classname": "easter_c22_tree",
+      "id": 12714,
+      "name": "Arbre étroit",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "easter_c22_tree.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Paques",
+          "Pâques 2022"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2022"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "park",
+      "role": "plants",
+      "classname": "easter_c17_floweringbush",
+      "id": 9408,
+      "name": "Buisson à Fleurs",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "easter_c17_floweringbush.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Paques",
+          "Pâques 2017"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2017"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "park",
+      "role": "plants",
+      "classname": "easter_c17_strawbsbush",
+      "id": 9431,
+      "name": "Buisson à Fraises",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "easter_c17_strawbsbush.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Paques",
+          "Pâques 2017"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2017"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "park",
+      "role": "plants",
+      "classname": "garden_flowerbed",
+      "id": 9065,
+      "name": "Lit de fleurs",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "garden_flowerbed.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Campagne",
+          "Jardinage"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "Campo",
+          "jardinage"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "park",
+      "role": "plants",
+      "classname": "garden_lupin1",
+      "id": 20239,
+      "name": "Lupin orange",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "garden_lupin1.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Gammes",
+          "Flower Power"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "gammes",
+          "flower   power"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "park",
+      "role": "plants",
+      "classname": "garden_lupin2",
+      "id": 20233,
+      "name": "Lupin bleu",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "garden_lupin2.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Gammes",
+          "Flower Power"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "gammes",
+          "flower   power"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "park",
+      "role": "plants",
+      "classname": "garden_lupin3",
+      "id": 20234,
+      "name": "Lupin rouge",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "garden_lupin3.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Gammes",
+          "Flower Power"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "gammes",
+          "flower   power"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "park",
+      "role": "plants",
+      "classname": "garden_lupin4",
+      "id": 20221,
+      "name": "Lupin blanc lunaire",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "garden_lupin4.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Gammes",
+          "Flower Power"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "gammes",
+          "flower   power"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "park",
+      "role": "plants",
+      "classname": "garden_lupin5",
+      "id": 20223,
+      "name": "Lupin violet princier",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "garden_lupin5.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Gammes",
+          "Flower Power"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "gammes",
+          "flower   power"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "park",
+      "role": "plants",
+      "classname": "garden_mursu",
+      "id": 20235,
+      "name": "Jacinthe rose",
+      "width": 1,
+      "length": 1,
+      "walkable": true,
+      "asset": "garden_mursu.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Gammes",
+          "Flower Power"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "gammes",
+          "flower   power"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "park",
+      "role": "plants",
+      "classname": "garden_mursu2",
+      "id": 20229,
+      "name": "Jacinthe rouge",
+      "width": 1,
+      "length": 1,
+      "walkable": true,
+      "asset": "garden_mursu2.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Gammes",
+          "Flower Power"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "gammes",
+          "flower   power"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "park",
+      "role": "plants",
+      "classname": "garden_mursu3",
+      "id": 20222,
+      "name": "Jacinthes jaunes",
+      "width": 1,
+      "length": 1,
+      "walkable": true,
+      "asset": "garden_mursu3.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Gammes",
+          "Flower Power"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "gammes",
+          "flower   power"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "park",
+      "role": "plants",
+      "classname": "garden_mursu4",
+      "id": 20231,
+      "name": "Jacinthes blanches",
+      "width": 1,
+      "length": 1,
+      "walkable": true,
+      "asset": "garden_mursu4.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Gammes",
+          "Flower Power"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "gammes",
+          "flower   power"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "park",
+      "role": "details",
+      "classname": "garden_birdbath",
+      "id": 9049,
+      "name": "Piscine pour oiseaux",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "garden_birdbath.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Campagne",
+          "Jardinage"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "Campo",
+          "jardinage"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "park",
+      "role": "details",
+      "classname": "garden_basket",
+      "id": 9051,
+      "name": "Panier d'outils de jardin",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "garden_basket.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Campagne",
+          "Jardinage"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "Campo",
+          "jardinage"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "park",
+      "role": "details",
+      "classname": "picnic_basket",
+      "id": 90088,
+      "name": "Panier de picnic",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "picnic_basket.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Campagne"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "Campo"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "park",
+      "role": "rocks",
+      "classname": "rela_rock",
+      "id": 1638,
+      "name": "Cailloux",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "rela_rock.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Zen",
+          "Relax"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "zen",
+          "relax"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "park",
+      "role": "animals",
+      "classname": "easter_c22_agrias1",
+      "id": 12658,
+      "name": "Papillon agrias commun",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "easter_c22_agrias1.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Paques",
+          "Pâques 2022"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2022"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "park",
+      "role": "buildings",
+      "classname": "easter_c24_cottage2",
+      "id": 17290,
+      "name": "Cottage Fée rénové",
+      "width": 4,
+      "length": 4,
+      "walkable": true,
+      "asset": "easter_c24_cottage2.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Paques",
+          "Pâques 2024"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2024"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "park",
+      "role": "roadside",
+      "classname": "picnic_chair",
+      "id": 90090,
+      "name": "Siège souche",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "picnic_chair.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Campagne"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "Campo"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "park",
+      "role": "roadside",
+      "classname": "archi_23_concrete_bench_01",
+      "id": 1655608,
+      "name": "Banc Archi",
+      "width": 2,
+      "length": 1,
+      "walkable": false,
+      "asset": "archi_23_concrete_bench_01.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Création",
+          "Mathias",
+          "Archi"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "creation",
+          "mathias",
+          "archi"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "park",
+      "role": "landmarks",
+      "classname": "rare_fountain",
+      "id": 252,
+      "name": "Bassin pour oiseaux",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "rare_fountain.nitro",
+      "catalogPaths": [
+        [
+          "Equipe",
+          "Extra Rares"
+        ],
+        [
+          "Diamants",
+          "Extra Rares",
+          "Fontaines"
+        ],
+        [
+          "Equipe",
+          "Les extras",
+          "Extra Rares CLEAN"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "equipe",
+          "extra   rares"
+        ],
+        [
+          "diamants",
+          "extra   rares",
+          "fontaines"
+        ],
+        [
+          "equipe",
+          "les   extras",
+          "extra   rares   clean"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "park",
+      "role": "water",
+      "classname": "garden_pond",
+      "id": 9054,
+      "name": "Étang",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "garden_pond.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Campagne",
+          "Jardinage"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "Campo",
+          "jardinage"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "park",
+      "role": "waterside",
+      "classname": "easter_c22_agrias1",
+      "id": 12658,
+      "name": "Papillon agrias commun",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "easter_c22_agrias1.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Paques",
+          "Pâques 2022"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2022"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "park",
+      "role": "camp",
+      "classname": "picnic_chair",
+      "id": 90090,
+      "name": "Siège souche",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "picnic_chair.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Campagne"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "Campo"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "park",
+      "role": "camp",
+      "classname": "picnic_basket",
+      "id": 90088,
+      "name": "Panier de picnic",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "picnic_basket.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Campagne"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "Campo"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "park",
+      "role": "settlement",
+      "classname": "country_well",
+      "id": 1546,
+      "name": "Puits",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "country_well.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Campagne"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "Campo"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "park",
+      "role": "settlement",
+      "classname": "garden_birdbath",
+      "id": 9049,
+      "name": "Piscine pour oiseaux",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "garden_birdbath.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Campagne",
+          "Jardinage"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "Campo",
+          "jardinage"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "park",
+      "role": "settlement",
+      "classname": "garden_flowerbed",
+      "id": 9065,
+      "name": "Lit de fleurs",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "garden_flowerbed.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Campagne",
+          "Jardinage"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "Campo",
+          "jardinage"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "ruins",
+      "role": "trees",
+      "classname": "env_tree2",
+      "id": 1520,
+      "name": "Arbre love 2",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "env_tree2.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Campagne"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "Campo"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "ruins",
+      "role": "trees",
+      "classname": "tree_2",
+      "id": 71885,
+      "name": "Arbre à feuilles",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "tree_2.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Harry Potter",
+          "Végétation"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "harry   potter",
+          "vegetation"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "ruins",
+      "role": "plants",
+      "classname": "bush_2",
+      "id": 71686,
+      "name": "Buisson haut",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "bush_2.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Harry Potter",
+          "Végétation"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "harry   potter",
+          "vegetation"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "ruins",
+      "role": "plants",
+      "classname": "habbox_dream_c24_moss",
+      "id": 1688637,
+      "name": "Mousse de rêve",
+      "width": 1,
+      "length": 1,
+      "walkable": true,
+      "asset": "habbox_dream_c24_moss.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Nouveautés",
+          "Rêve 2024"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "nouveautes",
+          "reve   2024"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "ruins",
+      "role": "details",
+      "classname": "anc_ele_rock",
+      "id": 4642,
+      "name": "Bloc de pierre",
+      "width": 1,
+      "length": 1,
+      "walkable": true,
+      "asset": "anc_ele_rock.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Cultures",
+          "Anciens"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "cultures",
+          "anciens"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "ruins",
+      "role": "details",
+      "classname": "anc_bones",
+      "id": 4782682,
+      "name": "Vieux os",
+      "width": 1,
+      "length": 1,
+      "walkable": true,
+      "asset": "anc_bones.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Cultures",
+          "Anciens"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "cultures",
+          "anciens"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "ruins",
+      "role": "details",
+      "classname": "hp_ruin",
+      "id": 656574970,
+      "name": "Bloc de ruine",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "hp_ruin.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Harry Potter",
+          "Blocs"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "harry   potter",
+          "blocs"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "ruins",
+      "role": "details",
+      "classname": "anc_pyramid_block",
+      "id": 46363,
+      "name": "Bloc de pyramide",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "anc_pyramid_block.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Cultures",
+          "Anciens"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "cultures",
+          "anciens"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "ruins",
+      "role": "rocks",
+      "classname": "kasja_g_rock1",
+      "id": 1578618,
+      "name": "Pierre de jardin 1",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "kasja_g_rock1.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Création",
+          "Kasja",
+          "Jardin extérieur"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "creation",
+          "kasja",
+          "Jardín   exterieur"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "ruins",
+      "role": "rocks",
+      "classname": "kasja_g_rock3",
+      "id": 1578620,
+      "name": "Pierre de jardin 3",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "kasja_g_rock3.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Création",
+          "Kasja",
+          "Jardin extérieur"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "creation",
+          "kasja",
+          "Jardín   exterieur"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "ruins",
+      "role": "rocks",
+      "classname": "kasja_g_rock5",
+      "id": 1578622,
+      "name": "Pierre de jardin 5",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "kasja_g_rock5.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Création",
+          "Kasja",
+          "Jardin extérieur"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "creation",
+          "kasja",
+          "Jardín   exterieur"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "ruins",
+      "role": "rocks",
+      "classname": "kasja_g_rock6",
+      "id": 1578623,
+      "name": "Pierre de jardin 6",
+      "width": 2,
+      "length": 2,
+      "walkable": false,
+      "asset": "kasja_g_rock6.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Création",
+          "Kasja",
+          "Jardin extérieur"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "creation",
+          "kasja",
+          "Jardín   exterieur"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "ruins",
+      "role": "rocks",
+      "classname": "anc_mossyrock",
+      "id": 4652,
+      "name": "Caillou couvert de mousse",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "anc_mossyrock.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Cultures",
+          "Anciens"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "cultures",
+          "anciens"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "ruins",
+      "role": "animals",
+      "classname": "uni_owl",
+      "id": 900371,
+      "name": "Hootie la Chouette",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "uni_owl.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "École",
+          "Université"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "ecole",
+          "universite"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "ruins",
+      "role": "buildings",
+      "classname": "tent_beige",
+      "id": 5133,
+      "name": "Tente Beige",
+      "width": 2,
+      "length": 3,
+      "walkable": false,
+      "asset": "tent_beige.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Camping"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "Camping"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "ruins",
+      "role": "roadside",
+      "classname": "picnic_chair",
+      "id": 90090,
+      "name": "Siège souche",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "picnic_chair.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Campagne"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "Campo"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "ruins",
+      "role": "landmarks",
+      "classname": "anc_trophy_sstone",
+      "id": 46383,
+      "name": "Obélisque en pierre",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "anc_trophy_sstone.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Cultures",
+          "Anciens"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "cultures",
+          "anciens"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "ruins",
+      "role": "landmarks",
+      "classname": "hp_ruin",
+      "id": 656574970,
+      "name": "Bloc de ruine",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "hp_ruin.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Harry Potter",
+          "Blocs"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "harry   potter",
+          "blocs"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "ruins",
+      "role": "camp",
+      "classname": "tent_beige",
+      "id": 5133,
+      "name": "Tente Beige",
+      "width": 2,
+      "length": 3,
+      "walkable": false,
+      "asset": "tent_beige.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Camping"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "Camping"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "ruins",
+      "role": "camp",
+      "classname": "fall_c23_campfire",
+      "id": 16145,
+      "name": "Feu de camp d'automne",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "fall_c23_campfire.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Automne",
+          "Automne 2023"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "Otoño",
+          "Otoño   2023"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "ruins",
+      "role": "camp",
+      "classname": "easter_c20_campingessentials",
+      "id": 6200323,
+      "name": "Essentiels de camping",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "easter_c20_campingessentials.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Paques",
+          "Paques 2020"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2020"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "ruins",
+      "role": "camp",
+      "classname": "picnic_chair",
+      "id": 90090,
+      "name": "Siège souche",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "picnic_chair.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Campagne"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "Campo"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "ruins",
+      "role": "settlement",
+      "classname": "wildwest_crate",
+      "id": 900311,
+      "name": "Caisse en bois",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "wildwest_crate.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Cultures",
+          "Western"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "cultures",
+          "Oeste"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "ruins",
+      "role": "settlement",
+      "classname": "easter_c20_campingessentials",
+      "id": 6200323,
+      "name": "Essentiels de camping",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "easter_c20_campingessentials.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Paques",
+          "Paques 2020"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2020"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "desert",
+      "role": "trees",
+      "classname": "wildwest_tree",
+      "id": 900303,
+      "name": "Squelette d'arbre",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "wildwest_tree.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Cultures",
+          "Western"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "cultures",
+          "Oeste"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "desert",
+      "role": "plants",
+      "classname": "wildwest_cactus1",
+      "id": 900284,
+      "name": "Cactus épineux",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "wildwest_cactus1.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Cultures",
+          "Western"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "cultures",
+          "Oeste"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "desert",
+      "role": "plants",
+      "classname": "wildwest_cactus2",
+      "id": 900286,
+      "name": "Spiky Cactus",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "wildwest_cactus2.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Cultures",
+          "Western"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "cultures",
+          "Oeste"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "desert",
+      "role": "plants",
+      "classname": "easter_c22_barrelcactus",
+      "id": 12662,
+      "name": "Cactus tonneau",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "easter_c22_barrelcactus.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Paques",
+          "Pâques 2022"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2022"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "desert",
+      "role": "details",
+      "classname": "wildwest_weed",
+      "id": 900312,
+      "name": "Branchage",
+      "width": 1,
+      "length": 1,
+      "walkable": true,
+      "asset": "wildwest_weed.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Cultures",
+          "Western"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "cultures",
+          "Oeste"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "desert",
+      "role": "details",
+      "classname": "wildwest_longhorn",
+      "id": 900308,
+      "name": "Crâne de Longhorn",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "wildwest_longhorn.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Cultures",
+          "Western"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "cultures",
+          "Oeste"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "desert",
+      "role": "details",
+      "classname": "anc_bones",
+      "id": 4782682,
+      "name": "Vieux os",
+      "width": 1,
+      "length": 1,
+      "walkable": true,
+      "asset": "anc_bones.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Cultures",
+          "Anciens"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "cultures",
+          "anciens"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "desert",
+      "role": "rocks",
+      "classname": "kasja_g_rock2",
+      "id": 1578619,
+      "name": "Pierre de jardin 2",
+      "width": 1,
+      "length": 2,
+      "walkable": false,
+      "asset": "kasja_g_rock2.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Création",
+          "Kasja",
+          "Jardin extérieur"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "creation",
+          "kasja",
+          "Jardín   exterieur"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "desert",
+      "role": "rocks",
+      "classname": "kasja_g_rock3",
+      "id": 1578620,
+      "name": "Pierre de jardin 3",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "kasja_g_rock3.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Création",
+          "Kasja",
+          "Jardin extérieur"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "creation",
+          "kasja",
+          "Jardín   exterieur"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "desert",
+      "role": "rocks",
+      "classname": "rela_stone",
+      "id": 1626,
+      "name": "Pierres",
+      "width": 1,
+      "length": 1,
+      "walkable": true,
+      "asset": "rela_stone.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Zen",
+          "Relax"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "zen",
+          "relax"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "desert",
+      "role": "animals",
+      "classname": "wildwest_snake_orange",
+      "id": 66784,
+      "name": "Serpent orange",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "wildwest_snake_orange.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Cultures",
+          "Western"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "cultures",
+          "Oeste"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "desert",
+      "role": "buildings",
+      "classname": "tent_beige",
+      "id": 5133,
+      "name": "Tente Beige",
+      "width": 2,
+      "length": 3,
+      "walkable": false,
+      "asset": "tent_beige.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Camping"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "Camping"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "desert",
+      "role": "buildings",
+      "classname": "india_r20_exotictent",
+      "id": 6400433,
+      "name": "india_r20_exotictent",
+      "width": 2,
+      "length": 2,
+      "walkable": false,
+      "asset": "india_r20_exotictent.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Cultures",
+          "Inde"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "cultures",
+          "inde"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "desert",
+      "role": "roadside",
+      "classname": "wildwest_pump",
+      "id": 900279,
+      "name": "Pompe à eau manuelle",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "wildwest_pump.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Cultures",
+          "Western"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "cultures",
+          "Oeste"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "desert",
+      "role": "water",
+      "classname": "garden_pond",
+      "id": 9054,
+      "name": "Étang",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "garden_pond.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Campagne",
+          "Jardinage"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "Campo",
+          "jardinage"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "desert",
+      "role": "waterside",
+      "classname": "easter_c22_fanpalm",
+      "id": 12676,
+      "name": "Palmier éventail",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "easter_c22_fanpalm.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Paques",
+          "Pâques 2022"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2022"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "desert",
+      "role": "waterside",
+      "classname": "easter_c22_roundpalm",
+      "id": 12707,
+      "name": "Palmier arrondi",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "easter_c22_roundpalm.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Paques",
+          "Pâques 2022"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2022"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "desert",
+      "role": "camp",
+      "classname": "tent_beige",
+      "id": 5133,
+      "name": "Tente Beige",
+      "width": 2,
+      "length": 3,
+      "walkable": false,
+      "asset": "tent_beige.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Camping"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "Camping"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "desert",
+      "role": "camp",
+      "classname": "easter_c20_campingessentials",
+      "id": 6200323,
+      "name": "Essentiels de camping",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "easter_c20_campingessentials.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Paques",
+          "Paques 2020"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2020"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "desert",
+      "role": "camp",
+      "classname": "wildwest_crate",
+      "id": 900311,
+      "name": "Caisse en bois",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "wildwest_crate.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Cultures",
+          "Western"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "cultures",
+          "Oeste"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "desert",
+      "role": "settlement",
+      "classname": "wildwest_pump",
+      "id": 900279,
+      "name": "Pompe à eau manuelle",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "wildwest_pump.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Cultures",
+          "Western"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "cultures",
+          "Oeste"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "desert",
+      "role": "settlement",
+      "classname": "wildwest_crate",
+      "id": 900311,
+      "name": "Caisse en bois",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "wildwest_crate.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Cultures",
+          "Western"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "cultures",
+          "Oeste"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "snow",
+      "role": "trees",
+      "classname": "xmas2011_tree1",
+      "id": 4291,
+      "name": "Arbre enneigé 1",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "xmas2011_tree1.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Noël",
+          "Noël 2011"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "Navidad",
+          "Navidad   2011"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "snow",
+      "role": "trees",
+      "classname": "xmas2011_tree3",
+      "id": 4308,
+      "name": "Arbre enneigé 2",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "xmas2011_tree3.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Noël",
+          "Noël 2011"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "Navidad",
+          "Navidad   2011"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "snow",
+      "role": "trees",
+      "classname": "xmas2011_tree4",
+      "id": 4306,
+      "name": "Sapin enneigé",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "xmas2011_tree4.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Noël",
+          "Noël 2011"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "Navidad",
+          "Navidad   2011"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "snow",
+      "role": "trees",
+      "classname": "winter_r24_snowtree",
+      "id": 11860,
+      "name": "Arbre Gelé",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "winter_r24_snowtree.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Hiver",
+          "Hiver 2024"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "Invierno",
+          "Invierno   2024"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "snow",
+      "role": "details",
+      "classname": "xmas2011_snowlog",
+      "id": 4295,
+      "name": "Tronc d'arbre enneigé",
+      "width": 2,
+      "length": 1,
+      "walkable": false,
+      "asset": "xmas2011_snowlog.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Noël",
+          "Noël 2011"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "Navidad",
+          "Navidad   2011"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "snow",
+      "role": "rocks",
+      "classname": "xmas2011_rock1",
+      "id": 4304,
+      "name": "Roche enneigé 1",
+      "width": 1,
+      "length": 1,
+      "walkable": true,
+      "asset": "xmas2011_rock1.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Noël",
+          "Noël 2011"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "Navidad",
+          "Navidad   2011"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "snow",
+      "role": "rocks",
+      "classname": "xmas2011_rock2",
+      "id": 4307,
+      "name": "Roche enneigé 2",
+      "width": 1,
+      "length": 1,
+      "walkable": true,
+      "asset": "xmas2011_rock2.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Noël",
+          "Noël 2011"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "Navidad",
+          "Navidad   2011"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "snow",
+      "role": "animals",
+      "classname": "xmas_r20_owl",
+      "id": 53434,
+      "name": "Chouette",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "xmas_r20_owl.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Harry Potter",
+          "Divers",
+          "Divers I"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "harry   potter",
+          "divers",
+          "divers   i"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "snow",
+      "role": "buildings",
+      "classname": "tent_beige",
+      "id": 5133,
+      "name": "Tente Beige",
+      "width": 2,
+      "length": 3,
+      "walkable": false,
+      "asset": "tent_beige.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Camping"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "Camping"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "snow",
+      "role": "camp",
+      "classname": "tent_beige",
+      "id": 5133,
+      "name": "Tente Beige",
+      "width": 2,
+      "length": 3,
+      "walkable": false,
+      "asset": "tent_beige.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Camping"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "Camping"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "snow",
+      "role": "camp",
+      "classname": "fall_c23_campfire",
+      "id": 16145,
+      "name": "Feu de camp d'automne",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "fall_c23_campfire.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Automne",
+          "Automne 2023"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "Otoño",
+          "Otoño   2023"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "snow",
+      "role": "camp",
+      "classname": "easter_c20_campingessentials",
+      "id": 6200323,
+      "name": "Essentiels de camping",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "easter_c20_campingessentials.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Paques",
+          "Paques 2020"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2020"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "snow",
+      "role": "settlement",
+      "classname": "easter_c20_campingessentials",
+      "id": 6200323,
+      "name": "Essentiels de camping",
+      "width": 1,
+      "length": 1,
+      "walkable": false,
+      "asset": "easter_c20_campingessentials.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Paques",
+          "Paques 2020"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "paques",
+          "paques   2020"
+        ]
+      ],
+      "selection": "reviewed biome blueprint; native furniture visually inspected by family"
+    },
+    {
+      "biome": "all",
+      "role": "terrain/grass",
+      "classname": "country_grass",
+      "id": 1540,
+      "name": "Pelouse",
+      "width": 2,
+      "length": 2,
+      "asset": "country_grass.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Campagne"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "Campo"
+        ]
+      ]
+    },
+    {
+      "biome": "all",
+      "role": "terrain/stone",
+      "classname": "xmas11_stonefloor",
+      "id": 4296,
+      "name": "Sol en pierre naturelle",
+      "width": 2,
+      "length": 2,
+      "asset": "xmas11_stonefloor.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Noël",
+          "Noël 2011"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "Navidad",
+          "Navidad   2011"
+        ]
+      ]
+    },
+    {
+      "biome": "all",
+      "role": "terrain/garden",
+      "classname": "fantasy_c22_cobblestonefloor",
+      "id": 13022,
+      "name": "Sol pavé de village",
+      "width": 2,
+      "length": 2,
+      "asset": "fantasy_c22_cobblestonefloor.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Gammes",
+          "Fantaisie"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "gammes",
+          "fantaisie"
+        ]
+      ]
+    },
+    {
+      "biome": "all",
+      "role": "terrain/dirt",
+      "classname": "kasja_sghibli_l_dirt",
+      "id": 1592627,
+      "name": "Sol en terre Studio Ghibli",
+      "width": 2,
+      "length": 2,
+      "asset": "kasja_sghibli_l_dirt.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Création",
+          "Kasja",
+          "Studio Ghibli"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "creation",
+          "kasja",
+          "studio   ghibli"
+        ]
+      ]
+    },
+    {
+      "biome": "all",
+      "role": "terrain/sand",
+      "classname": "tiki_sand",
+      "id": 1165,
+      "name": "Plage Tiki",
+      "width": 2,
+      "length": 2,
+      "asset": "tiki_sand.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Cultures",
+          "Tiki"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "cultures",
+          "tiki"
+        ]
+      ]
+    },
+    {
+      "biome": "all",
+      "role": "terrain/snow",
+      "classname": "xmas_c15_snow",
+      "id": 8483,
+      "name": "Parcelle de neige noire",
+      "width": 2,
+      "length": 2,
+      "asset": "xmas_c15_snow.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Saisons",
+          "Noël",
+          "Noël 2015"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temporadas",
+          "Navidad",
+          "Navidad   2015"
+        ]
+      ]
+    },
+    {
+      "biome": "all",
+      "role": "terrain/soil",
+      "classname": "country_soil",
+      "id": 1539,
+      "name": "Sol",
+      "width": 2,
+      "length": 2,
+      "asset": "country_soil.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Thèmes",
+          "Campagne"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "Temas",
+          "Campo"
+        ]
+      ]
+    },
+    {
+      "biome": "all",
+      "role": "terrain/arid",
+      "classname": "wildwest_floor2",
+      "id": 900282,
+      "name": "Sol argile craquée",
+      "width": 2,
+      "length": 2,
+      "asset": "wildwest_floor2.nitro",
+      "catalogPaths": [
+        [
+          "Mobis",
+          "Cultures",
+          "Western"
+        ]
+      ],
+      "catalogPathsEs": [
+        [
+          "mobis",
+          "cultures",
+          "Oeste"
+        ]
+      ]
+    }
+  ],
+  "pending": []
+}

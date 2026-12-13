@@ -1,0 +1,14 @@
+{
+    "roomId": 1498,
+    "model": "hitty_stream_v1_320",
+    "seed": "hitty-continent-v1",
+    "size": 3200,
+    "chunkSize": 32,
+    "totalTiles": 5120000,
+    "engine": "nitro-stream",
+    "procedural": true,
+    "width": 3200,
+    "height": 1600,
+    "spawnX": 640,
+    "spawnY": 406
+}

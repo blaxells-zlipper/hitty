@@ -1,0 +1,14 @@
+{
+  "env_grass": {"categories":["plants"],"continuousTerrain":false,"note":"Mata de hierba, no cubre el suelo"},
+  "archi_23_grass_patch_tile_01": {"continuousTerrain":false,"note":"Parche decorativo; no usar como única cobertura"},
+  "country_grass": {"continuousTerrain":true,"materials":["grass"]},
+  "country_soil": {"continuousTerrain":true,"materials":["dirt"]},
+  "kasja_sghibli_l_dirt": {"continuousTerrain":true,"materials":["dirt"]},
+  "xmas11_stonefloor": {"continuousTerrain":true,"materials":["stone"]},
+  "fantasy_c22_cobblestonefloor": {"continuousTerrain":true,"materials":["stone"]},
+  "sandrug": {"continuousTerrain":true,"materials":["sand"]},
+  "sand_path": {"continuousTerrain":true,"materials":["sand"]},
+  "tiki_sand": {"continuousTerrain":true,"materials":["sand"],"note":"Arena natural completa; sin la planta de sandrug ni el desplazamiento gráfico de sand_path"},
+  "wildwest_floor2": {"continuousTerrain":true,"materials":["dirt"],"note":"Tierra seca de los senderos del desierto"},
+  "xmas_c15_snow": {"continuousTerrain":true,"materials":["snow"]}
+}

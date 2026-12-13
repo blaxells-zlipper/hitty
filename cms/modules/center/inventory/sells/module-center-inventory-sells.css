@@ -1,0 +1,171 @@
+.moduleCenterInventorySells {
+    height: calc(100% - 12px);
+    overflow: auto;
+    margin-top: 8px;
+}
+
+.moduleCenterInventorySellsDivider {
+    border-radius: 12px;
+    font-size: 20px;
+    margin-left: 14px;
+    margin-bottom: 10px;
+    background: var(--grey);
+    width: fit-content;
+    padding: 6px 14px;
+}
+
+.moduleCenterInventorySellsContainer {
+    width: calc(100% - 24px);
+    margin-left: 14px;
+    position: relative;
+    display: inline-flex;
+    flex-wrap: wrap;
+    margin-bottom: 4px;
+}
+
+.moduleCenterInventorySellsEmpty {
+    width: 100%;
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    align-content: center;
+    font-size: 18px;
+}
+
+.moduleCenterInventorySellsBubble {
+    width: 100%;
+    height: 50px;
+    border-radius: 12px;
+    border: 0.1px solid var(--grey);
+    display: flex;
+    margin-bottom: 10px;
+    align-items: center;
+}
+
+.moduleCenterInventorySellsIcon {
+    width: 12%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.moduleCenterInventorySellsIconThumb {
+    height: 36px;
+    width: 36px;
+    overflow: hidden;
+    border-radius: 100%;
+    margin-right: 10px;
+    margin-left: 10px;
+}
+
+.moduleCenterInventorySellsSeparator {
+    position: relative;
+    width: 1px;
+    height: 40px;
+    background: var(--grey);
+}
+
+.moduleCenterInventorySellsTitle {
+    width: 45%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 116%;
+}
+
+.moduleCenterInventorySellsTitleExemplary {
+    margin-left: 4px;
+    width: 18px;
+    height: 18px;
+    padding: 4px;
+    border-radius: 50px;
+    background: #b75eb7;
+    color: var(--white-forced);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+}
+
+.moduleCenterInventorySellsPrice {
+    width: 18%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 120%;
+}
+
+.moduleCenterInventorySellsPriceIconDiamonds {
+    position: relative;
+    margin-right: 7px;
+    height: 24px;
+    width: 24px;
+    background: url(../../../../assets/img/center/page_center.png) -108px -115px;
+    image-rendering: pixelated;
+}
+
+.moduleCenterInventorySellsPriceIconDuckets {
+    position: relative;
+    float: left;
+    margin-right: 7px;
+    height: 24px;
+    width: 24px;
+    background: url(../../../../assets/img/center/page_center.png) -139px -115px;
+    image-rendering: pixelated;
+}
+
+.moduleCenterInventorySellsGive {
+    width: 25%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.moduleCenterInventorySellsGiveButton {
+    height: 35px;
+    width: 133px;
+    background: #A1E477;
+    border-width: 0 0 4px 0;
+    border-style: solid;
+    border-color: rgba(0, 0, 0, 0.2);
+    border-radius: 13px 13px 13px 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.moduleCenterInventorySellsGiveButton:hover {
+    opacity: 0.8;
+}
+
+.moduleCenterInventorySellsGiveButtonText {
+    font-size: 105%;
+    color: var(--white-forced);
+    text-shadow: rgb(103 146 76) 1px 0, rgb(103 146 76) -1px 0, rgb(103 146 76) 0 2px, rgb(103 146 76) -1px 0, rgb(103 146 76) 1px 1px, rgb(103 146 76) 0 -1px, rgb(103 146 76) 1px 2px, rgb(103 146 76) -1px -1px, rgb(103 146 76) 1px -1px, rgb(103 146 76) -1px 2px, rgb(103 146 76) -1px 1px;
+}
+
+.moduleCenterInventorySellsDeleteButton {
+    height: 35px;
+    width: 133px;
+    background: #2ab1c9;
+    border-width: 0 0 4px 0;
+    border-style: solid;
+    border-color: rgba(0, 0, 0, 0.2);
+    border-radius: 13px 13px 13px 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.moduleCenterInventorySellsDeleteButton:hover {
+    opacity: 0.8;
+}
+
+.moduleCenterInventorySellsDeleteButtonText {
+    font-size: 105%;
+    color: var(--white-forced);
+    text-shadow: rgb(37 119 134) 1px 0, rgb(37 119 134) -1px 0, rgb(37 119 134) 0 2px, rgb(37 119 134) -1px 0, rgb(37 119 134) 1px 1px, rgb(37 119 134) 0 -1px, rgb(37 119 134) 1px 2px, rgb(37 119 134) -1px -1px, rgb(37 119 134) 1px -1px, rgb(37 119 134) -1px 2px, rgb(37 119 134) -1px 1px;
+}

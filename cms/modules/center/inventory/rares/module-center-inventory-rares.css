@@ -1,0 +1,120 @@
+.moduleCenterInventoryRare {
+    height: calc(100% - 12px);
+    background: var(--white);
+    overflow: auto;
+    margin-top: 10px;
+}
+
+.moduleCenterInventoryRareContainer {
+    width: calc(100% - 13px);
+    margin-left: 12px;
+    margin-bottom: 4px;
+}
+
+.moduleCenterInventoryRareBubbles {
+    position: relative;
+    width: calc(33.333% - 10px);
+    background: var(--grey);
+    border-radius: 17px;
+    margin-right: 10px;
+    opacity: 0;
+    margin-bottom: 10px;
+}
+
+.moduleCenterInventoryRareBubbles:hover {
+    opacity: 0.7;
+    cursor: pointer;
+}
+
+.moduleCenterInventoryRareHeaderBox {
+    height: 40px;
+}
+
+.moduleCenterInventoryRareIcon {
+    height: 25px;
+    width: 25px;
+    position: absolute;
+    border-radius: 50%;
+    background: var(--grey-dark);
+    padding: 3px;
+    top: 6px;
+    left: 8px;
+}
+
+.moduleCenterInventoryRareTitle {
+    position: absolute;
+    font-size: 120%;
+    left: 44px;
+    width: 160px;
+    top: 10px;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+}
+
+.moduleCenterInventoryRareBubbleExemplary {
+    height: 18px;
+    width: 34px;
+    margin-top: 10px;
+    margin-left: 150px;
+    position: absolute;
+    background-color: rgb(0, 177, 255);
+    border-radius: 8px;
+    outline-style: solid;
+    outline-color: var(--grey);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.moduleCenterInventoryRareBubbleExemplaryText {
+    color: var(--white-forced);
+    font-size: 14px;
+}
+
+.moduleCenterInventoryRareImage {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.moduleCenterInventoryRareImagePlace {
+    image-rendering: pixelated;
+}
+
+.moduleCenterInventoryRareFooterBox {
+    height: 50px;
+    display: flex;
+}
+
+.moduleCenterInventoryRarePriceBox {
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.moduleCenterInventoryRarePriceAlign {
+    display: flex;
+    align-items: center;
+}
+
+.moduleCenterInventoryRarePriceD {
+    font-size: 135%;
+}
+
+.moduleCenterInventoryRarePriceImageD {
+    width: 29px;
+    height: 27px;
+    background: url(../../../../assets/img/center/diamonds.png) no-repeat;
+    image-rendering: pixelated;
+}
+
+
+@media (min-width: 1330px) {
+    .webContainer .moduleCenterInventoryRareBubbles {
+        width: calc(20% - 10px);
+    }
+}

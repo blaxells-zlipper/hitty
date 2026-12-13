@@ -1,0 +1,13 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {installPointerControls} from '../controls.js';
+function controls(tool=null){
+  const canvas={setPointerCapture(){}},calls=[],scene={pan:{x:40,y:80},zoom:2,world:(x,y)=>({x:(x-40)/2,y:(y-80)/2}),locate:(x,y)=>({tx:x,ty:y}),clampPan(){},zoomBy(){},selectionRect:null},ui={ready:true,scene,tool,space:false};
+  installPointerControls(canvas,{getState:()=>ui,applyTool:()=>calls.push('place'),cancelTool:()=>{ui.tool=null;calls.push('cancel');},clickScene:(x,y)=>calls.push(['walk',x,y]),secondaryClick:(x,y)=>calls.push(['context',x,y]),selectRectangle:(r)=>calls.push(['rectangle',r]),hideMenu(){},resetSecondary(){}});
+  const event=(type,x,y,button=2)=>({type,offsetX:x,offsetY:y,button,pointerId:1});
+  return {canvas,scene,calls,ui,event};
+}
+test('right dragging selects a world rectangle without ever panning or walking',()=>{const {canvas,scene,calls,event}=controls();canvas.onpointerdown(event('pointerdown',100,200));canvas.onpointermove(event('pointermove',300,400));assert.deepEqual(scene.pan,{x:40,y:80});assert.deepEqual(scene.selectionRect,{x:30,y:60,w:100,h:100});canvas.onpointerup(event('pointerup',300,400));assert.deepEqual(calls,[['rectangle',{x:30,y:60,w:100,h:100}]]);assert.equal(scene.selectionRect,null);});
+test('a right click cancels repeated inventory placement without placing, selecting or panning',()=>{const {canvas,scene,calls,ui,event}=controls({kind:'furniture',item:{id:28},quantity:3});canvas.onpointerdown(event('pointerdown',100,200));canvas.onpointermove(event('pointermove',300,400));canvas.onpointerup(event('pointerup',300,400));assert.equal(ui.tool,null);assert.deepEqual(calls,['cancel']);assert.deepEqual(scene.pan,{x:40,y:80});});
+test('only a left click walks; left dragging pans and a right click opens the menu',()=>{const {canvas,scene,calls,event}=controls();canvas.onpointerdown(event('pointerdown',100,200,0));canvas.onpointerup(event('pointerup',100,200,0));canvas.onpointerdown(event('pointerdown',100,200,0));canvas.onpointermove(event('pointermove',200,250,0));canvas.onpointerup(event('pointerup',200,250,0));assert.deepEqual(scene.pan,{x:140,y:130});canvas.onpointerdown(event('pointerdown',300,200));canvas.onpointerup(event('pointerup',300,200));assert.deepEqual(calls,[['walk',100,200],['context',300,200]]);});
+test('a cancelled selection gesture does not select or open a menu',()=>{const {canvas,scene,calls,event}=controls();canvas.onpointerdown(event('pointerdown',100,200));canvas.onpointermove(event('pointermove',300,400));canvas.onpointercancel(event('pointercancel',300,400));assert.deepEqual(calls,[]);assert.equal(scene.selectionRect,null);});

@@ -1,0 +1,90 @@
+.moduleCenterAuctionHighMenu {
+    margin-left: 14px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+}
+
+.moduleCenterAuctionHighMenuSearchBox {
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+}
+
+.moduleCenterAuctionHighMenuSearchBoxIcon {
+    position: relative;
+    height: 18px;
+    width: 18px;
+    top: 2px;
+    margin-right: 11px;
+    background: url(../../../assets/img/chat/icon_search.png) no-repeat;
+    background-size: contain;
+    image-rendering: pixelated;
+}
+
+.moduleCenterAuctionHighMenuSearchBar {
+    border: 0;
+    background: 0 0;
+    width: 100%;
+    height: 100%;
+    font-size: 125%;
+}
+
+.moduleCenterAuctionHighMenuSeparatorBar {
+    position: relative;
+    width: 1px;
+    height: 20px;
+    background: var(--grey);
+}
+
+.moduleCenterAuctionHighMenuBox {
+    margin-left: auto;
+    margin-right: 16px;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.moduleCenterAuctionHighMenuButton {
+    height: 32px;
+    width: auto;
+    font-size: 140%;
+    display: flex;
+    gap: 2px;
+    align-items: center;
+}
+
+.moduleCenterAuctionHighMenuButton:hover {
+    cursor: pointer;
+    opacity: 0.7;
+}
+
+.moduleCenterAuctionHighMenuButton[selected] {
+    border-bottom: 5px solid #dcdcdc;
+}
+
+.moduleCenterAuctionHighMenuButtonIconFurni {
+    width: 35px;
+    height: 30px;
+    background-image: url(../../../assets/img/center/valeurs_items.png);
+    background-repeat: no-repeat;
+    image-rendering: pixelated;
+}
+
+.moduleCenterAuctionHighMenuButtonIconBadge {
+    width: 35px;
+    height: 30px;
+    background-image: url(../../../assets/img/center/valeurs_badges.png);
+    background-repeat: no-repeat;
+    image-rendering: pixelated;
+}
+
+.moduleCenterAuctionHighMenuButtonText {
+    position: relative;
+}
+
+.moduleCenterAuctionHighMenuBar {
+    position: relative;
+    left: 16px;
+    border-bottom: 1px solid var(--grey);
+}

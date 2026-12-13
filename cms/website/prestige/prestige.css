@@ -1,0 +1,8 @@
+.mobile .prestigeLeft {
+    display: none;
+}
+
+.mobile .prestigeCenter{
+    margin-left: 0;
+    width: 100%;
+}

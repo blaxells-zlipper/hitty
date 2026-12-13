@@ -1,0 +1,112 @@
+/* Hitty atlas: the same pixel font, metal frame and gold controls as the portal. */
+@font-face{font-family:HittyVolter;src:url('/assets/mobile/fonts/volter.ttf') format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:HittyVolter;src:url('/assets/mobile/fonts/volter-bold.ttf') format('truetype');font-weight:700;font-display:swap}
+.world-map{font:11px/1.7 HittyVolter,sans-serif;color:#edf5fa}
+.world-map-panel.atlas-window,.world-map-panel.mission-window,.world-navigation{border:14px solid transparent;border-image:url('/world/assets/habbo-rpg-exact/chat-panel.png') 30 stretch;background:#202d38;background-clip:padding-box;box-shadow:0 8px 30px #0008;padding:16px 20px 20px}
+.world-map-header h2{font:700 20px/1.5 HittyVolter,sans-serif!important;text-shadow:2px 2px #080e14;color:#fff}
+.atlas-window .world-map-header{transform:none;margin:0 0 18px;padding:0 0 13px;border-bottom:3px solid #080f15;box-shadow:0 1px #60798a;flex-basis:57px}
+.world-map-close{border:2px solid #080f15;background:linear-gradient(#ee6a51 0 12%,#be3829 12% 85%,#81281c 85%);box-shadow:inset 0 0 0 1px #e89b85,0 2px #0008;border-radius:3px;width:32px!important;height:32px!important;font:700 20px/1 HittyVolter,sans-serif!important;color:#fff}
+.atlas-window .world-map-content{grid-template-columns:minmax(0,1fr) 290px;gap:18px}
+.atlas-window .world-map-paper{border:3px solid #09121b;border-radius:2px;background:#101e29;box-shadow:inset 0 0 0 1px #526a7a;cursor:grab}
+.atlas-window .world-map-section{border:6px solid transparent;border-image:url('/world/assets/habbo-rpg-exact/empty-slot.png') 24 stretch;padding:14px 12px;background:#17242f;background-clip:padding-box;color:#fff;box-shadow:0 2px #0006}
+.atlas-window .world-map-section:before,.atlas-window .world-map-section:after{display:none}
+.atlas-window .world-map-section h3{font:700 12px/1.7 HittyVolter,sans-serif;color:#ffe079;margin:0 0 12px;padding:0 0 10px;border:0;border-bottom:2px solid #405969;background:none;text-shadow:1px 2px #000;box-shadow:none}
+.atlas-window .world-map-section .transport-counter{justify-content:space-between;gap:8px;min-height:34px;margin:0!important;padding:0;border:0;text-shadow:none}
+.transport-label{font:700 9px/1.6 HittyVolter,sans-serif;color:#c8dce7}
+.atlas-window .transport-counter .world-map-count{margin:0;border:2px solid #aa7d19;border-radius:3px;background:#112330;box-shadow:inset 0 0 0 1px #ffdb58;padding:6px 8px;font:700 13px/1.5 HittyVolter,sans-serif;color:#ffe079}
+.atlas-window .mission-summary{padding:0}.atlas-window .mission-summary h4{font:700 10px/1.7 HittyVolter,sans-serif;margin:12px 0 8px;color:#fff}.atlas-window .mission-summary p{font:10px/1.8 HittyVolter,sans-serif;color:#aec4d2;margin-bottom:18px}
+.atlas-region-name{font-family:HittyVolter,sans-serif;font-weight:700;font-size:calc(10px / var(--atlas-zoom,1));color:#243b26;text-shadow:0 1px #e0ffc1;letter-spacing:0}
+.atlas-gate{border:0;background:none;box-shadow:none;width:calc(36px / var(--atlas-zoom,1));height:calc(36px / var(--atlas-zoom,1))}.atlas-gate img{content:url('/world/assets/habbo-rpg-v2/icon-water.png?v=2');object-fit:contain;image-rendering:pixelated}.atlas-gate:focus-visible{outline:2px solid #ffcf35}
+.atlas-compass{font:700 10px/1.8 HittyVolter,sans-serif;color:#ffe079;background:#15232de6;border:2px solid #405969;padding:7px;right:10px;top:10px}
+.atlas-controls{left:12px;bottom:12px;gap:8px;padding:8px;border:2px solid #080f15;border-radius:3px;background:#202d38;box-shadow:inset 0 1px #6b8597,0 3px #0005}
+.atlas-controls button{min-width:38px;height:38px;padding:5px 10px;border:2px solid #07121a;border-radius:3px;background:linear-gradient(#36566b,#243c4d);box-shadow:inset 0 2px #6b8597,0 2px #0005;color:#edf5fa;font:700 10px/1.5 HittyVolter,sans-serif!important}
+.atlas-controls .atlas-in,.atlas-controls .atlas-out{font-size:21px!important;padding:0}.atlas-controls .atlas-center{display:flex;align-items:center;gap:8px}.atlas-controls svg{width:20px;height:20px;stroke:#ffe079;stroke-width:2;fill:none}
+.atlas-controls button:hover:not(:disabled),.world-map-close:hover{filter:brightness(1.2)}.atlas-controls button:disabled{opacity:.4;cursor:default}
+.atlas-window .open-missions,.journal-content nav button{border:3px solid #30280b;border-radius:3px;background:linear-gradient(#fff196 0 8%,#ffcf35 8% 85%,#d29b19 85%);box-shadow:inset 0 0 0 1px #fae183,0 3px #0005;color:#26250d;font:700 11px/1.5 HittyVolter,sans-serif;padding:12px;text-shadow:none}
+.atlas-window .open-missions{margin: auto 0 0;width:100%}.journal-content article{font-family:HittyVolter,sans-serif;background:#15232d;border:2px solid #405969;color:#edf5fa}.journal-content article h3{font:700 14px/1.7 HittyVolter,sans-serif}.journal-content article p{font:11px/1.8 HittyVolter,sans-serif;color:#aec4d2}.journal-content article img{content:url('/world/assets/habbo-rpg-v2/icon-map.png?v=2')}
+@media(max-width:1000px){.atlas-window .world-map-content{grid-template-columns:minmax(0,1fr) 244px}.transport-label{font-size:8px}.atlas-window .world-map-section{padding:10px 8px}.atlas-window .transport-counter .world-map-count{padding:4px;font-size:11px}}
+@media(max-width:800px){.world-map-panel.atlas-window{padding:12px!important}.atlas-window .world-map-content{grid-template-columns:minmax(0,1fr) 215px;gap:10px}.atlas-window .world-map-section h3{font-size:10px}.atlas-window .mission-summary p,.atlas-window .mission-summary h4{font-size:9px}.atlas-controls{left:6px;bottom:6px;gap:5px;padding:5px}.atlas-controls button{padding:4px 6px}.atlas-controls .atlas-center{font-size:8px!important}}
+.world-map .world-map-panel {
+    clip-path: polygon(8px 0,calc(100% - 8px) 0,100% 8px,100% calc(100% - 8px),calc(100% - 8px) 100%,8px 100%,0 calc(100% - 8px),0 8px);
+    padding: 8px !important;
+    border: 7px solid transparent;
+    border-image: url('/world/assets/hitty-map/dock-panel.png') 7 fill / 7px / 0 stretch;
+    background: #172631;
+    max-height: calc(100dvh - 20px);
+    overflow: auto;
+}
+.world-map .world-map-header {
+    margin: 0 0 8px; padding: 5px 8px; min-height: 36px;
+    background: linear-gradient(#344f62,#1f3342 67%,#172832);
+}
+.world-map .world-map-header h2 { flex: 1; color: #f4f6f7; text-align: center; }
+.world-map-panel .atlas-controls {
+    position: absolute; inset: 8px 8px auto auto; z-index: 5;
+    display: flex; flex-direction: column; gap: 4px; padding: 0;
+    border: 0; background: none; box-shadow: none;
+}
+.world-map-panel .atlas-controls button {
+    display: grid; place-items: center; width: 40px; min-width: 40px; height: 39px;
+    margin: 0; padding: 0; background: url('/world/assets/hitty-map/button-well.png') center / 100% 100% no-repeat;
+    border: 0; box-shadow: none;
+}
+.atlas-controls button svg { display: block; width: 22px; height: 22px; color: #ffe2a0; pointer-events: none; }
+.atlas-popover {
+    position: absolute; right: 53px; top: 8px; z-index: 5; display: grid; gap: 8px; padding: 10px;
+    max-height: calc(100% - 16px); max-width: calc(100% - 61px); overflow: auto;
+    border: 1px solid #aebec8; background: #1c2d3a; color: #f5f5f5; border-radius: 4px;
+}
+.atlas-popover[hidden], .atlas-labels[hidden], .atlas-portals[hidden] { display: none; }
+.atlas-popover button { padding: 5px 8px; color: inherit; background: #354f62; border: 1px solid #7894a9; }
+.atlas-window .atlas-compass { right: 55px; }
+@media (max-width: 600px) {
+    .world-map .world-map-content { grid-template-columns: minmax(0, 1fr); }
+    .world-map .world-map-paper { height: min(56dvh, 410px); min-height: 248px; }
+    .world-map .world-map-side { grid-template-rows: auto; }
+    .world-map .world-map-header h2 { font-size: 16px; }
+    .world-map-panel .atlas-controls button { width: 34px; min-width: 34px; height: 35px; }
+}
+
+.world-map .world-map-panel.atlas-window {
+    width: min(1060px, calc(100vw - 20px));
+    height: min(690px, calc(100dvh - 20px));
+    padding: 5px !important;
+    overflow: hidden;
+}
+.world-map .atlas-window .world-map-header {
+    display: grid; grid-template-columns: 34px minmax(0,1fr) 34px; gap: 4px;
+    flex: 0 0 36px; padding: 0 4px; margin: 0 0 4px; transform: none; border: 0; box-shadow: inset 0 -2px #13212a;
+}
+.world-map .atlas-window .world-map-close { margin: 0; }
+.world-map .atlas-window .open-missions {
+    margin: 0; padding: 0; width: 32px; height: 32px; border: 0;
+    background: url('/world/assets/hitty-map/button-well.png') center / 100% 100% no-repeat;
+    box-shadow: none;
+}
+.world-map .atlas-window .open-missions img { display: block; width: 20px; height: 20px; object-fit: contain; margin: auto; image-rendering: pixelated; }
+.world-map .atlas-window .world-map-content { grid-template-columns: minmax(0,1fr); gap: 0; }
+.world-map .atlas-window .world-map-paper { height: 100%; min-height: 0; border-width: 2px; box-shadow: inset 0 0 0 1px #526a7a; }
+.world-map .atlas-window .world-map-note {
+    position: absolute; bottom: 8px; inset-inline: 8px 54px; z-index: 5;
+    max-width: max-content; padding: 5px 9px; min-height: 0;
+    border: 1px solid #648090; border-radius: 3px; background: #182a37; color: #f5f6f7;
+}
+    
+.world-map-panel.atlas-window .world-map-header,
+.world-map-panel.mission-window .world-map-header {
+    background: linear-gradient(#424b3d, #323b30 70%, #263128);
+    box-shadow: inset 0 1px #a99b70;
+}
+.world-map-panel.atlas-window,
+.world-map-panel.mission-window {
+    background-color: #323b30;
+    border-image: none;
+    border: 2px solid #827958;
+    box-shadow: inset 0 0 0 2px #222b23, 0 5px #141b16a8;
+}
+.atlas-window .world-map-paper { background-color: #222b23; }
+.world-map-panel.atlas-window .world-map-section,
+.world-map-panel.atlas-window .world-map-content .world-map-side {
+    background-color: #323b30;
+    border-color: #827958;
+}

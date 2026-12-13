@@ -1,0 +1,109 @@
+.moduleCenterValueBadge {
+    height: calc(100% - 10px);
+    width: 100%;
+    background: var(--white);
+    overflow: auto;
+    margin-top: 10px;
+}
+
+.moduleCenterValueBadgeContainer {
+    width: calc(100% - 20px);
+    height: 98%;
+    left: 16px;
+    position: relative;
+    display: inline-flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.moduleCenterValueBadgeBubbles {
+    position: relative;
+    width: calc(33% - 6px);
+    height: 160px;
+    background: var(--grey);
+    border-radius: 17px;
+}
+
+.moduleCenterValueBadgeBubbles:hover {
+    opacity: 0.7;
+    cursor: pointer;
+}
+
+.moduleCenterValueBadgeHeaderBox {
+    height: 40px;
+}
+
+.moduleCenterValueBadgeIcon {
+    height: 22px;
+    width: 22px;
+    position: absolute;
+    border-radius: 50%;
+    background: var(--grey-dark);
+    padding: 3px;
+    top: 6px;
+    left: 8px;
+}
+
+.moduleCenterValueBadgeTitle {
+    position: absolute;
+    font-size: 118%;
+    left: 42px;
+    width: 76%;
+    top: 9px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.moduleCenterValueBadgeImage {
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.moduleCenterValueBadgeImagePlace {
+    image-rendering: pixelated;
+    transform: scale(2);
+}
+
+.moduleCenterValueBadgeFooterBox {
+    height: 40px;
+    display: flex;
+}
+
+.moduleCenterValueBadgeExemplaryBox {
+    width: 65%;
+    display: flex;
+    align-items: center;
+}
+
+.moduleCenterValueBadgeTextExemplary {
+    margin-left: 8px;
+}
+
+.moduleCenterValueBadgePriceBox {
+    width: 35%;
+    display: flex;
+    align-items: center;
+}
+
+.moduleCenterValueBadgePriceD {
+    font-size: 135%;
+}
+
+.moduleCenterValueBadgePriceImageD {
+    width: 29px;
+    height: 27px;
+    background: url(../../../../assets/img/center/diamonds.png) no-repeat;
+    image-rendering: pixelated;
+}
+
+@media (min-width: 1330px) {
+    .webContainer .moduleCenterValueBadgeContainer {
+        gap: 12px;
+    }
+    .webContainer .moduleCenterValueBadgeBubbles {
+        width: calc(20% - 11px);
+    }
+}

@@ -1,0 +1,122 @@
+.moduleCenterMarket {
+    height: 100%;
+}
+
+.moduleCenterMarketHighMenuBase {
+    display: flex;
+    height: 62px;
+    justify-content: center;
+    align-items: flex-end;
+    padding: 0 12px;
+}
+
+.moduleCenterMarketHighMenu {
+    width: 100%;
+    height: 50px;
+    border-radius: 12px;
+    border: 0.1px solid var(--grey);
+    display: flex;
+}
+
+.moduleCenterMarketHighMenuSearchBox {
+    width: 40%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.moduleCenterMarketHighMenuSearchBoxPlace {
+    width: 15%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.moduleCenterMarketHighMenuSearchBoxIcon {
+    height: 18px;
+    width: 18px;
+    background: url(../../../assets/img/chat/icon_search.png) no-repeat;
+    background-size: contain;
+}
+
+.moduleCenterMarketHighMenuSearchBar {
+    border: 0;
+    background: 0 0;
+    width: 100%;
+    height: 100%;
+    font-size: 125%;
+}
+
+.moduleCenterMarketHighMenuSeparatorBarBox {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.moduleCenterMarketHighMenuSeparatorBar {
+    width: 1px;
+    height: 20px;
+    background: var(--grey);
+}
+
+.moduleCenterMarketHighMenuBox {
+    margin-left: auto;
+    margin-right: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 20px;
+}
+
+.moduleCenterMarketHighMenuButton {
+    height: 32px;
+    width: auto;
+    gap: 2px;
+    font-size: 140%;
+    display: flex;
+    align-items: center;
+}
+
+.moduleCenterMarketHighMenuButton:hover {
+    cursor: pointer;
+    opacity: 0.7;
+}
+
+.moduleCenterMarketHighMenuButton[selected] {
+    border-bottom: 5px solid var(--grey);
+}
+
+.moduleCenterMarketHighMenuButtonIconFurni {
+    width: 35px;
+    height: 30px;
+    background-image: url(../../../assets/img/center/valeurs_items.png);
+    background-repeat: no-repeat;
+}
+
+.moduleCenterMarketHighMenuButtonIconBadge {
+    width: 35px;
+    height: 30px;
+    background-image: url(../../../assets/img/center/valeurs_badges.png);
+    background-repeat: no-repeat;
+}
+
+.moduleCenterMarketHighMenuButtonIconRoom {
+    width: 35px;
+    height: 30px;
+    background-image: url(../../../assets/img/center/inventory/icon_room.png);
+    background-repeat: no-repeat;
+}
+
+.moduleCenterMarketHighMenuButtonText {
+    position: relative;
+}
+
+.moduleCenterMarketHighMenuBar {
+    position: relative;
+    left: 16px;
+    border-bottom: 1px solid var(--grey);
+}
+
+.moduleCenterMarketContent {
+    height: calc(100% - 82px);
+}

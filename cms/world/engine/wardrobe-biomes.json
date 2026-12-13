@@ -1,0 +1,581 @@
+{
+  "version": 3,
+  "style": "Fantasía medieval por bioma y oficio",
+  "outfits": {
+    "knight": {
+      "label": "Guardia de la Corona",
+      "parts": {
+        "ch": [
+          13303
+        ],
+        "lg": [
+          3449,
+          3607
+        ],
+        "sh": [
+          3611
+        ],
+        "cc": [
+          23839
+        ],
+        "ha": [
+          3238
+        ],
+        "ca": [
+          4936
+        ],
+        "wa": [
+          2001
+        ]
+      }
+    },
+    "nord": {
+      "label": "Guerrero del norte",
+      "parts": {
+        "ch": [
+          13303,
+          210
+        ],
+        "lg": [
+          4092
+        ],
+        "sh": [
+          3783
+        ],
+        "cc": [
+          5235
+        ],
+        "ha": [
+          5236,
+          3145
+        ]
+      },
+      "beards": [
+        5231,
+        3344
+      ]
+    },
+    "warden": {
+      "label": "Vigía de montaña",
+      "parts": {
+        "ch": [
+          13303
+        ],
+        "lg": [
+          4092,
+          3607
+        ],
+        "sh": [
+          3611,
+          3783
+        ],
+        "cc": [
+          5235
+        ],
+        "ha": [
+          3145,
+          7456
+        ],
+        "ca": [
+          4936
+        ]
+      },
+      "beards": [
+        3344,
+        5211
+      ]
+    },
+    "scout": {
+      "label": "Guardabosques",
+      "parts": {
+        "ch": [
+          210,
+          220
+        ],
+        "lg": [
+          4092
+        ],
+        "sh": [
+          3783
+        ],
+        "cc": [
+          13301
+        ],
+        "ha": [
+          7456,
+          0
+        ],
+        "wa": [
+          2001
+        ]
+      },
+      "optional": {
+        "ca": [
+          4936
+        ]
+      },
+      "beards": [
+        5211
+      ]
+    },
+    "herbalist": {
+      "label": "Herborista",
+      "parts": {
+        "ch": [
+          1958
+        ],
+        "lg": [
+          4092
+        ],
+        "sh": [
+          3783
+        ],
+        "cc": [
+          13301
+        ],
+        "ha": [
+          7456,
+          3231
+        ],
+        "wa": [
+          2001
+        ]
+      },
+      "optional": {
+        "ca": [
+          4938,
+          4390
+        ]
+      },
+      "beards": [
+        3344
+      ]
+    },
+    "mage": {
+      "label": "Custodio arcano",
+      "parts": {
+        "ch": [
+          1958
+        ],
+        "lg": [
+          4092
+        ],
+        "sh": [
+          4064
+        ],
+        "cc": [
+          23839
+        ],
+        "ha": [
+          3441,
+          3231
+        ],
+        "ca": [
+          4938,
+          4390
+        ]
+      },
+      "beards": [
+        3344,
+        5231
+      ]
+    },
+    "merchant": {
+      "label": "Mercader",
+      "parts": {
+        "ch": [
+          1958,
+          210
+        ],
+        "lg": [
+          4092
+        ],
+        "sh": [
+          3783
+        ],
+        "cc": [
+          13301
+        ],
+        "ha": [
+          0,
+          3209
+        ],
+        "wa": [
+          2001
+        ]
+      },
+      "optional": {
+        "ca": [
+          1801,
+          4390
+        ]
+      },
+      "beards": [
+        5211
+      ]
+    },
+    "courtier": {
+      "label": "Habitante de la ciudadela",
+      "parts": {
+        "ch": [
+          1958
+        ],
+        "lg": [
+          4092
+        ],
+        "sh": [
+          3783
+        ],
+        "cc": [
+          23839
+        ],
+        "ha": [
+          0
+        ],
+        "ca": [
+          4390
+        ]
+      }
+    },
+    "peasant": {
+      "label": "Campesino",
+      "parts": {
+        "ch": [
+          210,
+          220
+        ],
+        "lg": [
+          4092,
+          4585
+        ],
+        "sh": [
+          3783
+        ],
+        "cc": [
+          3573
+        ],
+        "ha": [
+          3209,
+          0
+        ],
+        "wa": [
+          2001
+        ]
+      },
+      "beards": [
+        5211,
+        3344
+      ]
+    },
+    "blacksmith": {
+      "label": "Herrero",
+      "parts": {
+        "ch": [
+          210
+        ],
+        "lg": [
+          4092
+        ],
+        "sh": [
+          3783
+        ],
+        "cc": [
+          3573
+        ],
+        "ha": [
+          0
+        ],
+        "wa": [
+          2001
+        ]
+      },
+      "beards": [
+        3344,
+        5211
+      ]
+    },
+    "caravan": {
+      "label": "Caravanero",
+      "parts": {
+        "ch": [
+          1958
+        ],
+        "lg": [
+          4092
+        ],
+        "sh": [
+          3783
+        ],
+        "cc": [
+          13301
+        ],
+        "ha": [
+          39450
+        ],
+        "fa": [
+          13408
+        ],
+        "wa": [
+          2001
+        ]
+      },
+      "optional": {
+        "ca": [
+          1801
+        ]
+      }
+    },
+    "sailor": {
+      "label": "Marinero",
+      "parts": {
+        "ch": [
+          210,
+          220
+        ],
+        "lg": [
+          4092
+        ],
+        "sh": [
+          3783
+        ],
+        "cc": [
+          13301
+        ],
+        "ha": [
+          5149,
+          0
+        ],
+        "wa": [
+          2001
+        ]
+      },
+      "optional": {
+        "ea": [
+          5148
+        ],
+        "ca": [
+          4936
+        ]
+      },
+      "beards": [
+        5211
+      ]
+    },
+    "guide": {
+      "label": "Guía de viajeros",
+      "parts": {
+        "ch": [
+          1958
+        ],
+        "lg": [
+          4092
+        ],
+        "sh": [
+          3783
+        ],
+        "cc": [
+          13301
+        ],
+        "ha": [
+          7456,
+          0
+        ],
+        "ca": [
+          4390
+        ],
+        "wa": [
+          2001
+        ]
+      }
+    }
+  },
+  "biomes": {
+    "forest": {
+      "description": "Fantasía medieval: Guardabosques, Herborista",
+      "outfits": [
+        "scout",
+        "herbalist"
+      ],
+      "colors": [
+        "42543b",
+        "786044",
+        "6a704c"
+      ]
+    },
+    "woodland": {
+      "description": "Fantasía medieval: Guardabosques, Herborista, Vigía de montaña",
+      "outfits": [
+        "scout",
+        "herbalist",
+        "warden"
+      ],
+      "colors": [
+        "344635",
+        "596146",
+        "71634b"
+      ]
+    },
+    "meadow": {
+      "description": "Fantasía medieval: Campesino, Guardabosques",
+      "outfits": [
+        "peasant",
+        "scout"
+      ],
+      "colors": [
+        "b4a078",
+        "74704b",
+        "80664d"
+      ]
+    },
+    "park": {
+      "description": "Fantasía medieval: Mercader, Guardia de la Corona, Habitante de la ciudadela",
+      "outfits": [
+        "merchant",
+        "knight",
+        "courtier"
+      ],
+      "colors": [
+        "536276",
+        "826748",
+        "6e4851"
+      ]
+    },
+    "ruins": {
+      "description": "Fantasía medieval: Custodio arcano, Guardabosques",
+      "outfits": [
+        "mage",
+        "scout"
+      ],
+      "colors": [
+        "676963",
+        "766554",
+        "6d536f"
+      ]
+    },
+    "desert": {
+      "description": "Fantasía medieval: Caravanero, Mercader",
+      "outfits": [
+        "caravan",
+        "merchant"
+      ],
+      "colors": [
+        "c4ad7d",
+        "a47550",
+        "887357"
+      ]
+    },
+    "snow": {
+      "description": "Fantasía medieval: Guerrero del norte, Vigía de montaña",
+      "outfits": [
+        "nord",
+        "warden"
+      ],
+      "colors": [
+        "b9b7a8",
+        "6b7985",
+        "695748"
+      ]
+    },
+    "kingdom": {
+      "description": "Fantasía medieval: Guardia de la Corona, Habitante de la ciudadela, Mercader",
+      "outfits": [
+        "knight",
+        "courtier",
+        "merchant"
+      ],
+      "colors": [
+        "4c607b",
+        "813e39",
+        "706046"
+      ]
+    },
+    "highlands": {
+      "description": "Fantasía medieval: Vigía de montaña, Guerrero del norte, Guardabosques",
+      "outfits": [
+        "warden",
+        "nord",
+        "scout"
+      ],
+      "colors": [
+        "727b79",
+        "6e6454",
+        "555e70"
+      ]
+    },
+    "volcanic": {
+      "description": "Fantasía medieval: Herrero, Guardia de la Corona, Guardabosques",
+      "outfits": [
+        "blacksmith",
+        "knight",
+        "scout"
+      ],
+      "colors": [
+        "594c45",
+        "884c33",
+        "5e6064"
+      ]
+    },
+    "swamp": {
+      "description": "Fantasía medieval: Herborista, Guardabosques",
+      "outfits": [
+        "herbalist",
+        "scout"
+      ],
+      "colors": [
+        "405243",
+        "626342",
+        "615247"
+      ]
+    },
+    "farmland": {
+      "description": "Fantasía medieval: Campesino, Mercader, Herrero",
+      "outfits": [
+        "peasant",
+        "merchant",
+        "blacksmith"
+      ],
+      "colors": [
+        "b29d72",
+        "7c684b",
+        "70815b"
+      ]
+    },
+    "autumn": {
+      "description": "Fantasía medieval: Guardabosques, Mercader, Campesino",
+      "outfits": [
+        "scout",
+        "merchant",
+        "peasant"
+      ],
+      "colors": [
+        "915d3d",
+        "70483d",
+        "8e784d"
+      ]
+    },
+    "graveyard": {
+      "description": "Fantasía medieval: Custodio arcano, Herborista",
+      "outfits": [
+        "mage",
+        "herbalist"
+      ],
+      "colors": [
+        "494451",
+        "605865",
+        "4a5951"
+      ]
+    },
+    "coast": {
+      "description": "Fantasía medieval: Marinero, Mercader",
+      "outfits": [
+        "sailor",
+        "merchant"
+      ],
+      "colors": [
+        "496679",
+        "aa9272",
+        "675d52"
+      ]
+    }
+  }
+}

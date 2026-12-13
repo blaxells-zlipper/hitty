@@ -1,0 +1,264 @@
+[
+    {
+        "type": 49,
+        "name": "Pikachu",
+        "library": "LeetPikachu",
+        "weight": 4,
+        "rarity": "Muy raro",
+        "biomes": [
+            "park",
+            "meadow"
+        ],
+        "hours": [
+            6,
+            18
+        ]
+    },
+    {
+        "type": 50,
+        "name": "Mewtwo dorado",
+        "library": "LeetMewt1",
+        "weight": 1,
+        "rarity": "Extraordinario",
+        "biomes": [
+            "ruins"
+        ],
+        "hours": [
+            20,
+            5
+        ]
+    },
+    {
+        "type": 53,
+        "name": "Beautifly",
+        "library": "pkmbeautfly",
+        "weight": 12,
+        "rarity": "Muy raro",
+        "biomes": [
+            "forest",
+            "woodland"
+        ],
+        "hours": [
+            6,
+            18
+        ]
+    },
+    {
+        "type": 54,
+        "name": "Celebi",
+        "library": "pkmcelebipe",
+        "weight": 1,
+        "rarity": "Extraordinario",
+        "biomes": [
+            "forest",
+            "woodland"
+        ],
+        "hours": [
+            6,
+            18
+        ]
+    },
+    {
+        "type": 55,
+        "name": "Eevee",
+        "library": "pkmeeveepet",
+        "weight": 12,
+        "rarity": "Muy raro",
+        "biomes": [
+            "park",
+            "meadow"
+        ],
+        "hours": [
+            6,
+            18
+        ]
+    },
+    {
+        "type": 56,
+        "name": "Gengar",
+        "library": "pkmgengarpe",
+        "weight": 12,
+        "rarity": "Muy raro",
+        "biomes": [
+            "ruins"
+        ],
+        "hours": [
+            20,
+            5
+        ]
+    },
+    {
+        "type": 57,
+        "name": "Jirachi",
+        "library": "pkmjirachip",
+        "weight": 1,
+        "rarity": "Extraordinario",
+        "biomes": [
+            "ruins"
+        ],
+        "hours": [
+            20,
+            5
+        ]
+    },
+    {
+        "type": 58,
+        "name": "Entei",
+        "library": "pkmnente1",
+        "weight": 1,
+        "rarity": "Extraordinario",
+        "biomes": [
+            "desert"
+        ],
+        "hours": [
+            16,
+            20
+        ]
+    },
+    {
+        "type": 59,
+        "name": "Pichu",
+        "library": "pkmpichupet",
+        "weight": 12,
+        "rarity": "Muy raro",
+        "biomes": [
+            "park",
+            "meadow"
+        ],
+        "hours": [
+            6,
+            18
+        ]
+    },
+    {
+        "type": 60,
+        "name": "Togepi",
+        "library": "pkmtogepipe",
+        "weight": 12,
+        "rarity": "Muy raro",
+        "biomes": [
+            "park",
+            "meadow"
+        ],
+        "hours": [
+            6,
+            18
+        ]
+    },
+    {
+        "type": 61,
+        "name": "Victini",
+        "library": "pkmvictinip",
+        "weight": 1,
+        "rarity": "Extraordinario",
+        "biomes": [
+            "desert"
+        ],
+        "hours": [
+            6,
+            18
+        ]
+    },
+    {
+        "type": 64,
+        "name": "Riolu",
+        "library": "pkmriolupet",
+        "weight": 4,
+        "rarity": "Muy raro",
+        "biomes": [
+            "snow",
+            "woodland"
+        ],
+        "hours": [
+            6,
+            18
+        ]
+    },
+    {
+        "type": 67,
+        "name": "Mew azul",
+        "library": "pokemon_mewblu",
+        "weight": 1,
+        "rarity": "Extraordinario",
+        "biomes": [
+            "ruins"
+        ],
+        "hours": [
+            20,
+            5
+        ]
+    },
+    {
+        "type": 68,
+        "name": "Mew",
+        "library": "pokmn_mew",
+        "weight": 1,
+        "rarity": "Extraordinario",
+        "biomes": [
+            "ruins"
+        ],
+        "hours": [
+            20,
+            5
+        ]
+    },
+    {
+        "type": 71,
+        "name": "Darkrai",
+        "library": "pkmdarkraip",
+        "weight": 1,
+        "rarity": "Extraordinario",
+        "biomes": [
+            "ruins"
+        ],
+        "hours": [
+            20,
+            5
+        ]
+    },
+    {
+        "type": 72,
+        "name": "Shaymin",
+        "library": "pkmshayminp",
+        "weight": 12,
+        "rarity": "Muy raro",
+        "biomes": [
+            "forest",
+            "woodland"
+        ],
+        "hours": [
+            6,
+            18
+        ]
+    },
+    {
+        "type": 73,
+        "name": "Shaymin cielo",
+        "library": "pkmshaymin2",
+        "weight": 4,
+        "rarity": "Muy raro",
+        "biomes": [
+            "forest",
+            "woodland"
+        ],
+        "hours": [
+            6,
+            18
+        ]
+    },
+    {
+        "type": 75,
+        "name": "Squirtle",
+        "library": "squirtle",
+        "weight": 12,
+        "rarity": "Muy raro",
+        "biomes": [
+            "park",
+            "meadow"
+        ],
+        "hours": [
+            6,
+            18
+        ]
+    }
+]

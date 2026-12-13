@@ -1,0 +1,779 @@
+/* ==========================================================================
+   HITY MMORPG - WORLD OF WARCRAFT & HABBO HYBRID AUTH & SHOWCASE STYLES
+   ========================================================================== */
+
+:root {
+  --mmo-gold-light: #f7e4b8;
+  --mmo-gold: #c59d51;
+  --mmo-gold-dark: #826023;
+  --mmo-border-gold: 3px ridge #c59d51;
+  --mmo-dark-bg: #11171d;
+  --mmo-panel-bg: linear-gradient(145deg, #1a232b 0%, #121920 60%, #1b252e 100%);
+  --mmo-slate-dark: #0d1217;
+  --mmo-amber-btn: linear-gradient(180deg, #b88636 0%, #e0aa46 45%, #8f621f 100%);
+  --mmo-amber-hover: linear-gradient(180deg, #cfa044 0%, #f0be57 45%, #a87627 100%);
+  --mmo-green-btn: linear-gradient(180deg, #2b7a4c 0%, #3aa163 45%, #1e5a35 100%);
+  --mmo-green-hover: linear-gradient(180deg, #34915b 0%, #47be76 45%, #257042 100%);
+  --mmo-parchment: #e2cca0;
+}
+
+/* Page reset & layout wrapper */
+.hityMmoPage {
+  position: relative;
+  width: 100%;
+  min-height: calc(100vh - 70px);
+  padding: 18px 12px 40px;
+  box-sizing: border-box;
+  font-family: "Ubuntu X", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: #e6dfcf;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Background atmospheric effect */
+.webBody {
+  background: radial-gradient(circle at 50% 20%, #1c2733 0%, #0c1015 70%, #070a0e 100%) !important;
+  background-attachment: fixed !important;
+}
+
+.webBody::before {
+  opacity: 0.12 !important;
+}
+
+/* Realm Status Ribbon (WoW style) */
+.hityRealmRibbon {
+  width: 100%;
+  max-width: 1220px;
+  background: linear-gradient(90deg, rgba(20, 27, 34, 0) 0%, rgba(26, 36, 45, 0.95) 15%, rgba(26, 36, 45, 0.95) 85%, rgba(20, 27, 34, 0) 100%);
+  border-top: 1px solid rgba(197, 157, 81, 0.35);
+  border-bottom: 1px solid rgba(197, 157, 81, 0.35);
+  padding: 8px 16px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  box-sizing: border-box;
+}
+
+.hityRealmInfo {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.hityRealmBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: #0d1217;
+  padding: 5px 12px;
+  border: 1px solid var(--mmo-gold-dark);
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  color: var(--mmo-gold-light);
+  text-shadow: 0 1px 2px #000;
+}
+
+.hityStatusGem {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #00ff66;
+  box-shadow: 0 0 8px #00ff66, 0 0 14px rgba(0, 255, 102, 0.6);
+  animation: hityGemPulse 2s infinite ease-in-out;
+}
+
+@keyframes hityGemPulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.75; transform: scale(0.9); }
+}
+
+.hityRealmTags {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: #ad9a7a;
+}
+
+.hityRealmTags span {
+  background: rgba(13, 18, 23, 0.6);
+  padding: 3px 8px;
+  border-radius: 3px;
+  border: 1px solid rgba(197, 157, 81, 0.2);
+}
+
+/* Split Grid Container */
+.hityMainGrid {
+  width: 100%;
+  max-width: 1220px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(360px, 0.95fr);
+  gap: 24px;
+  align-items: start;
+  box-sizing: border-box;
+}
+
+/* ==========================================================================
+   LEFT COLUMN: MMO WORLD SHOWCASE & LORE
+   ========================================================================== */
+
+.hityShowcaseSide {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.hityWoWFrame {
+  position: relative;
+  background: var(--mmo-panel-bg);
+  border: var(--mmo-border-gold);
+  border-radius: 8px;
+  box-shadow: inset 0 0 0 2px #0a0e12, inset 0 0 30px rgba(0,0,0,0.7), 0 12px 35px rgba(0, 0, 0, 0.75);
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+/* WoW Metallic Corner Rivets */
+.hityWoWFrame::before,
+.hityWoWFrame::after {
+  content: "";
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 1px solid #ffd875;
+  background: radial-gradient(circle at 35% 30%, #fff0ba, #ac7a2e 55%, #34220e);
+  box-shadow: 0 1px 3px rgba(0,0,0,0.8);
+  pointer-events: none;
+  z-index: 5;
+}
+
+.hityWoWFrame::before {
+  top: 4px;
+  left: 4px;
+}
+
+.hityWoWFrame::after {
+  top: 4px;
+  right: 4px;
+}
+
+.hityShowcaseHeader {
+  padding: 16px 20px 14px;
+  background: linear-gradient(180deg, #2d3844 0%, #1a222a 100%);
+  border-bottom: 2px ridge var(--mmo-gold-dark);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.hityShowcaseTitleBox h1 {
+  font-family: Georgia, "Ubuntu X", serif;
+  font-size: 23px;
+  font-weight: bold;
+  color: var(--mmo-gold-light);
+  margin: 0 0 4px;
+  text-shadow: 0 2px 4px #000, 0 0 10px rgba(197, 157, 81, 0.4);
+  letter-spacing: 0.5px;
+}
+
+.hityShowcaseTitleBox p {
+  margin: 0;
+  font-size: 13px;
+  color: #bfa980;
+}
+
+.hityMmoEmblem {
+  width: 44px;
+  height: 44px;
+  image-rendering: pixelated;
+  filter: drop-shadow(0 2px 5px rgba(0,0,0,0.8));
+}
+
+/* Showcase Display Area */
+.hityShowcaseBody {
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.hitySceneDisplay {
+  position: relative;
+  width: 100%;
+  height: 320px;
+  border-radius: 6px;
+  border: 2px ridge var(--mmo-gold-dark);
+  background: #090d11;
+  overflow: hidden;
+  box-shadow: inset 0 0 20px #000, 0 4px 15px rgba(0,0,0,0.6);
+}
+
+.hitySceneImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  image-rendering: pixelated;
+  transition: transform 0.4s ease, opacity 0.3s ease;
+  display: block;
+}
+
+.hitySceneOverlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(180deg, rgba(13, 18, 23, 0) 0%, rgba(13, 18, 23, 0.85) 30%, rgba(13, 18, 23, 0.98) 100%);
+  padding: 20px 18px 14px;
+  color: #fff;
+  border-top: 1px solid rgba(197, 157, 81, 0.3);
+}
+
+.hitySceneTag {
+  display: inline-block;
+  background: linear-gradient(180deg, #7a5a22 0%, #4f3914 100%);
+  border: 1px solid var(--mmo-gold);
+  border-radius: 3px;
+  padding: 2px 7px;
+  font-size: 10px;
+  font-weight: bold;
+  color: #fff0ba;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  margin-bottom: 6px;
+}
+
+.hitySceneHeading {
+  font-family: Georgia, serif;
+  font-size: 19px;
+  font-weight: bold;
+  color: var(--mmo-gold-light);
+  margin: 0 0 5px;
+  text-shadow: 0 2px 3px #000;
+}
+
+.hitySceneDesc {
+  font-size: 13px;
+  line-height: 1.45;
+  color: #d1c4aa;
+  margin: 0;
+}
+
+/* Scene Navigation Buttons / Carousel Nav */
+.hitySceneThumbRow {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+}
+
+.hitySceneThumbBtn {
+  background: linear-gradient(180deg, #242e38 0%, #151c23 100%);
+  border: 1px solid rgba(197, 157, 81, 0.35);
+  border-radius: 5px;
+  padding: 6px 4px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  transition: all 0.2s ease;
+  color: #ab9b7d;
+  font-size: 11px;
+  text-align: center;
+}
+
+.hitySceneThumbBtn:hover {
+  border-color: var(--mmo-gold);
+  background: linear-gradient(180deg, #303d4a 0%, #1c2630 100%);
+  color: #fff;
+}
+
+.hitySceneThumbBtn.active {
+  border: 2px ridge var(--mmo-gold-light);
+  background: linear-gradient(180deg, #3a4b5b 0%, #1e2832 100%);
+  color: var(--mmo-gold-light);
+  font-weight: bold;
+  box-shadow: 0 0 10px rgba(197, 157, 81, 0.35);
+}
+
+.hitySceneThumbIcon {
+  width: 24px;
+  height: 24px;
+  border-radius: 3px;
+  object-fit: cover;
+  image-rendering: pixelated;
+  border: 1px solid rgba(255,255,255,0.15);
+}
+
+/* Biome & Feature Highlights Grid */
+.hityFeaturesGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.hityFeatureBox {
+  background: rgba(13, 18, 23, 0.7);
+  border: 1px solid rgba(197, 157, 81, 0.3);
+  border-radius: 5px;
+  padding: 10px 12px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.hityFeatureIcon {
+  font-size: 22px;
+  line-height: 1;
+}
+
+.hityFeatureContent h4 {
+  margin: 0 0 2px;
+  font-size: 13px;
+  color: var(--mmo-gold-light);
+  font-weight: bold;
+}
+
+.hityFeatureContent p {
+  margin: 0;
+  font-size: 11px;
+  color: #a49479;
+}
+
+/* ==========================================================================
+   RIGHT COLUMN: AUTHENTICATION CARD & TAB SWITCHER
+   ========================================================================== */
+
+.hityAuthSide {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.hityAuthCard {
+  padding-bottom: 24px;
+}
+
+/* Tab Switcher Header (WoW Beveled Buttons) */
+.hityAuthTabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #0d1217;
+  border-bottom: 3px ridge var(--mmo-gold-dark);
+}
+
+.hityTabBtn {
+  padding: 15px 12px;
+  background: linear-gradient(180deg, #1c252d 0%, #12181f 100%);
+  border: none;
+  border-right: 1px solid rgba(197, 157, 81, 0.25);
+  color: #a69880;
+  font-family: Georgia, "Ubuntu X", serif;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: all 0.25s ease;
+  letter-spacing: 0.5px;
+  text-shadow: 0 1px 2px #000;
+}
+
+.hityTabBtn:last-child {
+  border-right: none;
+}
+
+.hityTabBtn:hover {
+  background: linear-gradient(180deg, #26333f 0%, #171f27 100%);
+  color: #f7e4b8;
+}
+
+.hityTabBtn.active {
+  background: linear-gradient(180deg, #374655 0%, #1d2731 100%);
+  color: var(--mmo-gold-light);
+  box-shadow: inset 0 -3px 0 var(--mmo-gold), inset 0 1px 1px rgba(255, 255, 255, 0.15);
+  text-shadow: 0 0 8px rgba(247, 228, 184, 0.5);
+}
+
+/* Card Content Body */
+.hityAuthBody {
+  padding: 24px 24px 0;
+}
+
+/* Dynamic Avatar Preview Frame */
+.hityAvatarHeader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.hityAvatarGildedCircle {
+  position: relative;
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  border: 3px ridge var(--mmo-gold);
+  background: radial-gradient(circle at 50% 30%, #303f4f, #10161d 75%);
+  box-shadow: 0 0 14px rgba(197, 157, 81, 0.3), inset 0 2px 6px #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 8px;
+  overflow: hidden;
+}
+
+.hityAvatarHead {
+  width: 64px;
+  height: 64px;
+  background-position: center -8px;
+  background-repeat: no-repeat;
+  image-rendering: pixelated;
+  transition: opacity 0.2s ease;
+}
+
+.hityAvatarSubtitle {
+  font-size: 13px;
+  color: #bfa980;
+  margin: 0;
+  text-align: center;
+}
+
+/* Alert Notification Inside Card */
+.hityAuthAlert {
+  display: none;
+  padding: 10px 14px;
+  border-radius: 4px;
+  font-size: 13px;
+  line-height: 1.4;
+  margin-bottom: 18px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.hityAuthAlert.error {
+  display: block;
+  background: linear-gradient(180deg, rgba(148, 38, 28, 0.85) 0%, rgba(94, 21, 15, 0.95) 100%);
+  border: 2px ridge #d9534f;
+  color: #ffdede;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.6);
+  text-shadow: 0 1px 2px #000;
+}
+
+.hityAuthAlert.success {
+  display: block;
+  background: linear-gradient(180deg, rgba(38, 120, 56, 0.85) 0%, rgba(20, 75, 33, 0.95) 100%);
+  border: 2px ridge #5cb85c;
+  color: #eaffea;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.6);
+  text-shadow: 0 1px 2px #000;
+}
+
+/* Forms container & transitions */
+.hityFormPanel {
+  display: none;
+  animation: hityFadeIn 0.3s ease-out;
+}
+
+.hityFormPanel.active {
+  display: block;
+}
+
+@keyframes hityFadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Inputs & Form Fields */
+.hityFormGroup {
+  margin-bottom: 16px;
+}
+
+.hityFieldLabel {
+  display: block;
+  font-size: 12px;
+  font-weight: bold;
+  color: #c4b08d;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.hityInputWrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background: #0a0e13;
+  border: 1px solid rgba(197, 157, 81, 0.45);
+  border-radius: 5px;
+  box-shadow: inset 0 2px 5px rgba(0,0,0,0.8);
+  transition: all 0.2s ease;
+}
+
+.hityInputWrap:focus-within {
+  border-color: var(--mmo-gold-light);
+  box-shadow: inset 0 2px 5px rgba(0,0,0,0.8), 0 0 8px rgba(197, 157, 81, 0.4);
+}
+
+.hityInputIcon {
+  width: 20px;
+  height: 20px;
+  margin-left: 12px;
+  margin-right: 4px;
+  image-rendering: pixelated;
+  opacity: 0.8;
+}
+
+.hityInput {
+  flex: 1;
+  background: transparent;
+  border: none;
+  padding: 12px 14px;
+  font-size: 15px;
+  color: #fff;
+  font-family: inherit;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.hityInput::placeholder {
+  color: #636f7a;
+}
+
+/* Gender Selector in Registration */
+.hityGenderWrap {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.hityGenderOption {
+  background: linear-gradient(180deg, #1b252e 0%, #11171d 100%);
+  border: 1px solid rgba(197, 157, 81, 0.35);
+  border-radius: 5px;
+  padding: 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: all 0.2s ease;
+  color: #bfb095;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.hityGenderOption:hover {
+  border-color: var(--mmo-gold);
+  background: linear-gradient(180deg, #25333f 0%, #161f26 100%);
+  color: #fff;
+}
+
+.hityGenderOption.active {
+  border: 2px ridge var(--mmo-gold-light);
+  background: linear-gradient(180deg, #2c3e4e 0%, #19242d 100%);
+  color: var(--mmo-gold-light);
+  box-shadow: 0 0 10px rgba(197, 157, 81, 0.4);
+}
+
+.hityGenderOption img {
+  image-rendering: pixelated;
+  width: 24px;
+  height: 24px;
+}
+
+/* Links & Checkboxes */
+.hityExtraRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  font-size: 13px;
+}
+
+.hityForgotLink {
+  color: #c4b08d;
+  text-decoration: underline;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.hityForgotLink:hover {
+  color: #fff;
+}
+
+.hityCheckboxRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+  font-size: 12px;
+  color: #c4b08d;
+}
+
+.hityCheckboxRow input[type="checkbox"] {
+  accent-color: var(--mmo-gold);
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.hityCheckboxRow a {
+  color: var(--mmo-gold-light);
+  text-decoration: underline;
+}
+
+/* WoW Epic Action Buttons */
+.hityMmoBtn {
+  width: 100%;
+  padding: 14px 18px;
+  border-radius: 6px;
+  font-family: Georgia, "Ubuntu X", serif;
+  font-size: 18px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  cursor: pointer;
+  border: 3px ridge var(--mmo-gold-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  text-shadow: 0 2px 4px #000;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.6), inset 0 1px 1px rgba(255,255,255,0.3);
+  transition: all 0.2s ease;
+  box-sizing: border-box;
+}
+
+/* Login Action Button (Golden Forge) */
+.hityBtnLogin {
+  background: var(--mmo-amber-btn);
+  color: #fff8e8;
+}
+
+.hityBtnLogin:hover {
+  background: var(--mmo-amber-hover);
+  box-shadow: 0 0 18px rgba(224, 170, 70, 0.6), 0 4px 12px rgba(0,0,0,0.8);
+  transform: translateY(-1px);
+}
+
+.hityBtnLogin:active {
+  transform: translateY(1px);
+}
+
+/* Register Action Button (Emerald Victory) */
+.hityBtnRegister {
+  background: var(--mmo-green-btn);
+  color: #f2fff7;
+}
+
+.hityBtnRegister:hover {
+  background: var(--mmo-green-hover);
+  box-shadow: 0 0 18px rgba(58, 161, 99, 0.6), 0 4px 12px rgba(0,0,0,0.8);
+  transform: translateY(-1px);
+}
+
+.hityBtnRegister:active {
+  transform: translateY(1px);
+}
+
+.hityBtnLoading {
+  opacity: 0.75;
+  pointer-events: none;
+}
+
+/* Footer / Switch hint */
+.hitySwitchFooter {
+  margin-top: 18px;
+  text-align: center;
+  font-size: 13px;
+  color: #9e8d72;
+}
+
+.hitySwitchFooter a {
+  color: var(--mmo-gold-light);
+  font-weight: bold;
+  cursor: pointer;
+  margin-left: 4px;
+}
+
+.hitySwitchFooter a:hover {
+  text-decoration: underline;
+}
+
+/* ==========================================================================
+   RESPONSIVE DESIGN
+   ========================================================================== */
+
+@media (max-width: 960px) {
+  .hityMainGrid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  /* On smaller screens, auth card appears on top for convenience */
+  .hityAuthSide {
+    order: 1;
+  }
+
+  .hityShowcaseSide {
+    order: 2;
+  }
+
+  .hitySceneDisplay {
+    height: 260px;
+  }
+
+  .hitySceneThumbRow {
+    gap: 6px;
+  }
+
+  .hitySceneThumbBtn {
+    padding: 4px 2px;
+    font-size: 10px;
+  }
+
+  .hityFeaturesGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .hityMmoPage {
+    padding: 10px 8px 30px;
+  }
+
+  .hityShowcaseTitleBox h1 {
+    font-size: 19px;
+  }
+
+  .hitySceneDisplay {
+    height: 220px;
+  }
+
+  .hitySceneHeading {
+    font-size: 16px;
+  }
+
+  .hitySceneDesc {
+    font-size: 12px;
+  }
+
+  .hityTabBtn {
+    font-size: 14px;
+    padding: 12px 8px;
+  }
+
+  .hityAuthBody {
+    padding: 16px 14px 0;
+  }
+}

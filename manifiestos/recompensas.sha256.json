@@ -1,0 +1,27 @@
+{
+  "module": "recompensas",
+  "algorithm": "SHA-256",
+  "files": {
+    "cliente-nitro/assets/js/volt-reward-track.js": "91bfa16316aeaf0ef231c934b77962cf099b334ddde8b403624d31dfc9c01dbf",
+    "cms/reward-track.php": "36bc366f66ba9d724a09aca99e225e7f2a66f11f7fca242ca1c1d7453674dfe2",
+    "emulador/plugins/wired-recompensas-emoticonos/definitions.json": "2b5e208af75db6e37227e2707971ea6da7c16e7faf8e61473b727a97320167dd",
+    "emulador/plugins/wired-recompensas-emoticonos/plugin.json": "7bbdebb41faba71bc0c372a748630829af6e066017e50942bf2f9c4deb732225",
+    "emulador/plugins/wired-recompensas-emoticonos/src/com/hitty/volt/VoltBridgePlugin.java": "ca1579ef33457aa80b533058dbf279dbf05592158ea822bf126898d031197e85",
+    "emulador/plugins/wired-recompensas-emoticonos/src/com/hitty/volt/VoltState.java": "e3be65b1f8f91e98f1ebd305021c97772c9a1bdf1689dcbc6e2d26121202dd9d",
+    "emulador/plugins/recompensas/plugin.json": "18f45d12e38d9573a5cecd13828ef75e92cb0792c71f2440fdd5def5183b6ff3",
+    "emulador/plugins/recompensas/src/com/hitty/rewards/RewardTrackPlugin.java": "0c68350961bf778b84619a11cf00f9b70700c8fe1013cd286f00742c031498a1"
+  },
+  "release_artifact": {
+    "release": "web-v2",
+    "archive": "hitty-arcturus.tar.gz",
+    "path": "Pack Habboworld/Arcturus EMU 3.5.4 FR 2025/plugins/HittyRewardTrack.jar",
+    "sha256": "fa852e5541a10da99730f9378f9c4166a09d963cdbd6924d822036d8a97a2dbb"
+  },
+  "shared_artifact": {
+    "release": "web-v2",
+    "archive": "hitty-arcturus.tar.gz",
+    "path": "Pack Habboworld/Arcturus EMU 3.5.4 FR 2025/plugins/HittyVoltBridge.jar",
+    "sha256": "16a61afa7c56445c1cbec6c82df9d32cdf0241ccb6fcce7d5deebda2518c1b68"
+  },
+  "source_release": "web-v2"
+}

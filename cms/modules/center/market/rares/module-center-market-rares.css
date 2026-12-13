@@ -1,0 +1,152 @@
+.moduleCenterMarketRare {
+    height: 100%;
+    width: 100%;
+    background: var(--white);
+    overflow: auto;
+    margin-top: 10px;
+}
+
+.moduleCenterMarketRareContainer {
+    margin-left: 12px;
+}
+
+.moduleCenterMarketRareBubbles {
+    position: relative;
+    width: calc(33.333% - 10px);
+    background: var(--grey);
+    border-radius: 17px;
+    margin-right: 10px;
+    margin-bottom: 20px;
+}
+
+.moduleCenterMarketRareBubbles:hover {
+    opacity: 0.7;
+    cursor: pointer;
+}
+
+.moduleCenterMarketRareTitleBox {
+    height: 40px;
+}
+
+.moduleCenterMarketRareIcon {
+    height: 20px;
+    width: 20px;
+    position: absolute;
+    border-radius: 50%;
+    background: rgb(217, 217, 217);
+    padding: 3px;
+    top: 7px;
+    left: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.moduleCenterMarketRareTitle {
+    position: absolute;
+    font-size: 118%;
+    left: 40px;
+    width: 150px;
+    top: 8px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.moduleCenterMarketRareImageBox {
+}
+
+.moduleCenterMarketRareImage {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.moduleCenterMarketRareValuesBox {
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.moduleCenterMarketRareValues {
+    height: 33px;
+    width: 180px;
+    background: var(--grey-dark);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+}
+
+.moduleCenterMarketRareValuesText {
+    color: #929292;
+    font-size: 105%;
+    margin-left: 12px;
+}
+
+.moduleCenterMarketRareValuesIcon {
+    height: 22px;
+    width: 22px;
+    margin-right: 8px;
+    margin-left: auto;
+    background: url(../../../../assets/img/center/diamonds.png) no-repeat;
+    background-size: contain;
+}
+
+.moduleCenterMarketRareValuesPrice {
+    font-size: 124%;
+    margin-right: 10px;
+}
+
+.moduleCenterMarketRarePriceBox {
+    position: relative;
+    top: 8px;
+    height: 44px;
+    background: #A1E477;
+    border-width: 1px 0 4px 0;
+    border-style: solid;
+    border-color: rgba(0, 0, 0, 0.2);
+    border-radius: 0 0 13px 13px;
+    display: flex;
+    align-items: center;
+}
+
+.moduleCenterMarketRarePriceIcon {
+    height: 24px;
+    width: 24px;
+    margin-left: 16px;
+    background: url(../../../../assets/img/center/diamonds24.png) no-repeat;
+    background-size: contain;
+    image-rendering: pixelated;
+}
+
+.moduleCenterMarketRarePrice {
+    font-size: 130%;
+    margin-left: 8px;
+    color: var(--white-forced);
+    text-shadow: 1px 0 #67924C, -1px 0 #67924C, 0 2px #67924C, -1px 0 #67924C, 1px 1px #67924C, 0 -1px #67924C, 1px 2px #67924C, -1px -1px #67924C, 1px -1px #67924C, -1px 2px #67924C, -1px 1px #67924C;
+}
+
+.moduleCenterMarketRareNumberBox {
+    height: 25px;
+    width: 30px;
+    border-radius: 5px;
+    background: rgba(0, 0, 0, 0.23);
+    margin-left: auto;
+    margin-right: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.moduleCenterMarketRareNumber {
+    font-size: 110%;
+    color: var(--white-forced);
+}
+
+@media (min-width: 1330px) {
+    .webContainer .moduleCenterMarketRareBubbles {
+        width: calc(20% - 12px);
+        margin-right: 12px;
+    }
+}

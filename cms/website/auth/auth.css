@@ -1,0 +1,96 @@
+.pinCenter {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    width: 100% !important;
+}
+
+.pin {
+    width: 458px;
+    border-radius: 20px;
+    padding: 20px;
+    border: 2px solid var(--city-grey-contour);
+    background: var(--city-white);
+    display: flex;
+    flex-direction: column;
+}
+
+.pinInput {
+    border: 1px solid var(--city-grey-dark);
+    padding: 10px;
+    font-size: 16px;
+    color: black;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    font-family: 'Ubuntu X', sans-serif !important;
+}
+
+.pinTitle {
+    font-size: 20px;
+    margin: 10px 0;
+}
+
+.pinLabel {
+    margin-bottom: 8px;
+}
+
+.pinLabelRed {
+    background: #ff5252;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.pinSecret {
+    background: var(--city-grey);
+    width: fit-content;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.pinBanner {
+    width: 100%;
+    height: 78px;
+    border-radius: 15px;
+    background: #0095F6;
+    display: flex;
+}
+
+.pinButton {
+    background: #0095F6;
+    color: white;
+    padding: 10px;
+    width: fit-content;
+    margin-left: auto;
+    border-radius: 10px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.pinButton:hover {
+    background: #0075c1;
+}
+
+.pinBannerLeft {
+    width: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pinBannerIcon {
+    height: 51px;
+    width: 40px;
+    background: url(../../assets/img/pin/icon_pin.png) no-repeat;
+    background-size: contain;
+}
+
+.pinBannerRight {
+    width: calc(100% - 80px);
+    color: white;
+    font-size: 24px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}

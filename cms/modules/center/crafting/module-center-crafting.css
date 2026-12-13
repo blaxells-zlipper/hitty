@@ -1,0 +1,226 @@
+.moduleCenterCrafting {
+    position: relative;
+    height: 100%;
+    padding: 20px 0;
+}
+
+.moduleCenterCraftingInfo {
+    padding: 15px 30px 15px 150px;
+    background: #84a8b9;
+    border-radius: 15px;
+    color: var(--white-forced);
+    font-size: 1.25em;
+    line-height: 1.25em;
+    margin: 0 20px 20px 20px;
+}
+
+.moduleCenterCraftingInfo::before {
+    position: absolute;
+    top: 10px;
+    left: 40px;
+    width: 114px;
+    height: 102px;
+    background: url(../../../assets/img/center/craft/crafting.png) no-repeat;
+    image-rendering: pixelated;
+    display: block;
+    content: '';
+}
+
+.moduleCenterCraftingContainer {
+    height: calc(100% - 130px);
+    overflow: auto;
+}
+
+.moduleCenterCraftingRecipe {
+    margin: 0 20px 20px 20px;
+    padding-bottom: 20px;
+    display: flex;
+    border-bottom: 1px solid #c3c3c3;
+}
+
+.moduleCenterCraftingRecipe:last-child {
+    border-bottom: none;
+    margin-bottom: 10px;
+}
+
+.moduleCenterCraftingRecipeIngredients {
+    padding-top: 10px;
+    margin-right: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.moduleCenterCraftingRecipeIngredients > .moduleCenterCraftingRecipeIngredientsTitle {
+    font-size: 1.5em;
+    display: block;
+    margin-bottom: 15px;
+    flex-basis: 100%;
+}
+
+.moduleCenterCraftingRecipeIngredientsRares {
+    flex-basis: calc(100% / 4);
+    width: 80px;
+    height: 80px;
+    display: inline-block;
+    background-color: #ff9a15;
+    border: 3px solid #e26a12;
+    border-radius: 15px;
+    position: relative;
+}
+
+.moduleCenterCraftingRecipeIngredientsRares:nth-child(-n+3) {
+    margin-bottom: 20px;
+}
+
+.moduleCenterCraftingRecipeIngredientsRares:hover .moduleCenterCraftingRecipeIngredientsRaresName {
+    display: block;
+}
+
+.moduleCenterCraftingRecipeIngredientsRaresName {
+    display: none;
+    position: absolute;
+    padding: 10px;
+    background: var(--white);
+    width: 270px;
+    text-align: center;
+    left: 0;
+    z-index: 9;
+    border-radius: 10px;
+    font-size: 120%;
+    top: -34px;
+    box-shadow: 0 0 10px #0000001f;
+}
+
+.moduleCenterCraftingRecipeIngredientsRaresImg {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    -webkit-filter: drop-shadow(1.5px 1px 0 #fff) drop-shadow(-1px 1px 0 #fff) drop-shadow(0 -1px 0px #fff);
+    overflow: hidden;
+    image-rendering: pixelated;
+}
+
+.moduleCenterCraftingRecipeIngredientsRaresImg:hover {
+    opacity: 0.7;
+    cursor: pointer;
+}
+
+.moduleCenterCraftingRecipeIngredientsRaresPts {
+    position: absolute;
+    right: -10px;
+    height: 35px;
+    width: 35px;
+    background: url(../../../assets/img/center/craft/craft_pt.png);
+    image-rendering: pixelated;
+    font-size: 20px;
+    color: var(--white-forced);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2;
+    bottom: -15px;
+}
+
+.moduleCenterCraftingRecipeIngredientsRares:nth-child(even) {
+    background-color: #3ba3c2;
+    border: 3px solid #35ddeb;
+}
+
+.moduleCenterCraftingRecipeIngredientsRares:last-child {
+    margin-right: 0;
+}
+
+.moduleCenterCraftingResult {
+    border-left: 1px solid #c3c3c3;
+    padding-left: 25px;
+    flex: 0.9;
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    align-content: center;
+    justify-content: center;
+}
+
+.moduleCenterCraftingResultEx {
+    border-radius: 8px;
+    font-size: 1.25em;
+    color: var(--white);
+    z-index: 2;
+    background-color: #ed1c24;
+    position: absolute;
+    top: 0;
+    right: 0;
+    padding: 5px 10px;
+}
+
+.moduleCenterCraftingResultImg {
+    position: relative;
+    width: 106px;
+    height: 90px;
+    margin: 0 auto;
+    background-image: url(../../../assets/img/center/craft/craft_rare_bg.png);
+    image-rendering: pixelated;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.moduleCenterCraftingResultName {
+    width: 100%;
+    font-size: 1.25em;
+    text-align: center;
+    margin: 5px auto 20px;
+}
+
+.moduleCenterCraftingBtn {
+    width: 150px;
+    line-height: 30px;
+    position: relative;
+    height: 35px;
+    text-align: center;
+    padding: 7px 13px 0;
+    border-radius: 8px;
+    border-width: 1px 1px 4px 1px;
+    color: var(--white-forced);
+    text-shadow: 1px 0 #67924C, -1px 0 #67924C, 0 2px #67924C, -1px 0 #67924C, 1px 1px #67924C, 0 -1px #67924C, 1px 2px #67924C, -1px -1px #67924C, 1px -1px #67924C, -1px 2px #67924C, -1px 1px #67924C;
+    border-style: solid;
+    border-color: rgba(0, 0, 0, 0.2);
+    background: #A1E477;
+}
+
+.moduleCenterCraftingBtn:hover {
+    cursor: pointer;
+    user-select: none;
+    opacity: 0.75;
+}
+
+.moduleCenterCraftingBtnText {
+    float: left;
+    position: relative;
+    margin-left: 5px;
+    font-size: 1.25em;
+}
+
+.moduleCenterCraftingBtnImg {
+    position: absolute;
+    right: -5px;
+    top: -15px;
+    height: 65px;
+    width: 65px;
+    background: url(../../../assets/img/center/craft/craft_hammer.png) no-repeat;
+    image-rendering: pixelated;
+}
+
+.moduleCenterCraftingBtnReflection {
+    position: absolute;
+    height: 100%;
+    width: 0;
+    background: #00000029;
+    transition: 2s;
+    top: 0;
+    left: 0;
+    border-radius: 5px;
+}

@@ -1,0 +1,84 @@
+.moduleCenterInventoryBanner {
+    height: calc(100% - 12px);
+    overflow: auto;
+    margin-top: 10px;
+}
+
+.moduleCenterInventoryBannerContainer {
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-left: 12px;
+    display: flex;
+    margin-bottom: 4px;
+}
+
+.moduleCenterInventoryBannerBubble {
+    width: calc(24% - 3px);
+    height: 235px;
+    border-radius: 13px;
+    background-color: var(--grey);
+    display: flex;
+    flex-direction: column;
+}
+
+.moduleCenterInventoryBannerBubbleImg {
+    height: 183px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.moduleCenterInventoryBannerBubbleAction {
+    height: 52px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.moduleCenterInventoryBannerBubbleActionButtonCarry {
+    height: 38px;
+    width: 88%;
+    background: #A1E477;
+    border-width: 0 0 4px 0;
+    border-style: solid;
+    border-color: rgba(0, 0, 0, 0.2);
+    border-radius: 13px 13px 13px 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.moduleCenterInventoryBannerBubbleActionButtonCarry:hover {
+    cursor: pointer;
+    opacity: 0.7;
+}
+
+.moduleCenterInventoryBannerBubbleActionButtonCarryText {
+    font-size: 125%;
+    color: var(--white-forced);
+    text-shadow: rgb(103 146 76) 1px 0px, rgb(103 146 76) -1px 0px, rgb(103 146 76) 0px 2px, rgb(103 146 76) -1px 0px, rgb(103 146 76) 1px 1px, rgb(103 146 76) 0px -1px, rgb(103 146 76) 1px 2px, rgb(103 146 76) -1px -1px, rgb(103 146 76) 1px -1px, rgb(103 146 76) -1px 2px, rgb(103 146 76) -1px 1px;
+}
+
+.moduleCenterInventoryBannerBubbleActionButtonDelete {
+    height: 38px;
+    width: 88%;
+    background: #fd3a3a;
+    border-width: 1px 0 4px 0;
+    border-style: solid;
+    border-color: rgba(0, 0, 0, 0.2);
+    border-radius: 13px 13px 13px 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.moduleCenterInventoryBannerBubbleActionButtonDelete:hover {
+    cursor: pointer;
+    opacity: 0.7;
+}
+
+.moduleCenterInventoryBannerBubbleActionButtonDeleteText {
+    font-size: 125%;
+    color: var(--white-forced);
+    text-shadow: rgb(179 1 1) 1px 0px, rgb(179 1 1) -1px 0px, rgb(179 1 1) 0px 2px, rgb(179 1 1) -1px 0px, rgb(179 1 1) 1px 1px, rgb(179 1 1) 0px -1px, rgb(179 1 1) 1px 2px, rgb(179 1 1) -1px -1px, rgb(179 1 1) 1px -1px, rgb(179 1 1) -1px 2px, rgb(179 1 1) -1px 1px;
+}

@@ -1,0 +1,13 @@
+{
+  "source": "comet-hotel\\client\\src\\assets\\index.ef193516.css",
+  "sourceSha256": "37239d7363aeb743615f6ba66bba453d7c02cd93d60cf8ada71b17733c8790fd",
+  "assetUrls": {
+    "/src/assets/Ubuntu-R.a1abfe46.ttf": "/hotel/art/comet/Ubuntu-R.a1abfe46.ttf",
+    "/src/assets/Ubuntu-b.5271d2d7.ttf": "/hotel/art/comet/Ubuntu-b.5271d2d7.ttf",
+    "/src/assets/Ubuntu-i.b74f8db1.ttf": "/hotel/art/comet/Ubuntu-i.b74f8db1.ttf",
+    "/src/assets/Ubuntu-ib.b71428cb.ttf": "/hotel/art/comet/Ubuntu-ib.b71428cb.ttf",
+    "/assets/nitro-n-light.cec88d81.svg": "/hotel/art/comet/nitro-n-light.cec88d81.svg",
+    "/assets/nitro-n-dark.ec9e366c.svg": "/hotel/art/comet/nitro-n-dark.ec9e366c.svg"
+  },
+  "note": "All skin declarations are copied verbatim from the published Comet client; only local asset URLs change."
+}
